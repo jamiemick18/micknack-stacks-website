@@ -35,11 +35,15 @@
   // "Join our email list", Jamie's wording: plainer than "Drop alerts" and it
   // says the one thing a visitor actually wants to know before clicking —
   // that this is email, not another part of the shop.
+  //
+  // The 5% is named here and in the footer and popup copy. The CODE itself is
+  // not: it is only ever in the welcome email. So the offer is advertised and
+  // the code still has to be given, which is the way Jamie runs them.
   const browseLinks = document.querySelector(".nav-main");
   if (browseLinks && document.querySelector("[data-newsletter]")) {
     const link = document.createElement("a");
     link.href = "#newsletter";
-    link.textContent = "Join our email list";
+    link.textContent = "Join our email list — 5% off";
     browseLinks.appendChild(link);
   }
 
@@ -48,12 +52,13 @@
     host.className = "newsletter";
     host.innerHTML = `
       <h2>Join the Micknack Stack Society <span aria-hidden="true">✨</span></h2>
-      <p class="newsletter-pitch">New drops, tiny treasures, and first word when something lands.</p>
+      <p class="newsletter-pitch"><strong>5% off your first order</strong> when you join — plus new drops,
+         tiny treasures and first word when something lands.</p>
       <form class="newsletter-form" novalidate>
         <input type="email" name="${config.emailField || "email"}" placeholder="your@email.com" aria-label="Email address" autocomplete="email" required />
         <button type="submit" class="btn btn-primary">Let me in</button>
       </form>
-      <p class="newsletter-fine">New releases, restocks &amp; the occasional subscriber-only code. Unsubscribe anytime.</p>
+      <p class="newsletter-fine">Your code arrives in the welcome email. Unsubscribe anytime.</p>
       <p class="newsletter-msg" role="status" hidden></p>`;
 
     const form = host.querySelector("form");

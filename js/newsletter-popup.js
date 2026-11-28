@@ -65,7 +65,8 @@
       <button type="button" class="pop-close" aria-label="Close">&times;</button>
       <p class="pop-eyebrow">Micknack Stacks</p>
       <h2 id="pop-title">Join the Micknack Stack Society <span aria-hidden="true">✨</span></h2>
-      <p class="pop-pitch">New drops, tiny treasures, and subscriber-only treats. Be first to know when something lands.</p>
+      <p class="pop-pitch"><strong>5% off your first order</strong> when you join — plus new drops,
+         tiny treasures and subscriber-only treats.</p>
       <form class="pop-form" novalidate>
         <input type="email" name="${config.emailField || "email"}" placeholder="your@email.com"
                aria-label="Email address" autocomplete="email" required />
@@ -73,7 +74,8 @@
       </form>
       <p class="pop-msg" role="status" hidden></p>
       <button type="button" class="pop-skip">Skip for now</button>
-      <p class="pop-fine">Unsubscribe anytime. Your address goes nowhere else.</p>`;
+      <p class="pop-fine">Your code arrives in the welcome email. Unsubscribe anytime,
+         and your address goes nowhere else.</p>`;
 
     backdrop.appendChild(box);
     return backdrop;
