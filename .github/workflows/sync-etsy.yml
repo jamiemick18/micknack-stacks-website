@@ -69,6 +69,12 @@ jobs:
       - name: Build the share pages
         run: node scripts/build-share-pages.js
 
+      # Tells Google the new piece exists. Must come after the share pages:
+      # it takes its list of product URLs from the p/ folder they were just
+      # written to, so a piece listed today is in the sitemap today.
+      - name: Build the sitemap
+        run: node scripts/build-sitemap.js
+
       # A piece listed on Etsy arrives here with no way to buy it until a
       # Stripe price exists for it, which used to mean someone running this
       # by hand and four pieces sitting there unsellable until they did.
@@ -102,15 +108,16 @@ jobs:
         run: |
           git config user.name "micknack-stacks-bot"
           git config user.email "actions@users.noreply.github.com"
-          # Everything the sync is allowed to write: the data folder and the
-          # share pages. Deliberately NOT a list of filenames — that list was
-          # wrong twice. A file the sync writes but nobody staged is left
-          # behind as a local change, and the rebase below then refuses to
-          # run, failing the whole job while every useful step had succeeded.
+          # Everything the sync is allowed to write: the data folder, the
+          # share pages, and the sitemap built from them. Deliberately NOT a
+          # list of filenames — that list was wrong twice. A file the sync
+          # writes but nobody staged is left behind as a local change, and
+          # the rebase below then refuses to run, failing the whole job while
+          # every useful step had succeeded.
           #
           # The private files (stock counts, which orders have gone out) are
           # gitignored, so this cannot publish them.
-          git add -A data p
+          git add -A data p sitemap.xml
           if git diff --cached --quiet; then
             echo "No listing changes — nothing to commit."
           else

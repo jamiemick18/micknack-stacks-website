@@ -45,7 +45,7 @@
 
   function row(piece) {
     return `
-      <a class="loved-row" href="product.html?id=${encodeURIComponent(piece.id)}">
+      <a class="loved-row" href="p/${encodeURIComponent(piece.id)}.html">
         <img src="${escapeHtml(piece.image)}" alt="" loading="lazy" />
         <span class="loved-text">
           <span class="loved-name">${escapeHtml(name(piece.title))}</span>

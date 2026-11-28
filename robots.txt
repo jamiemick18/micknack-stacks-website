@@ -1,0 +1,27 @@
+# Micknack Stacks — https://micknackstacks.com
+#
+# Crawl the shop freely. The only closed doors are the pages that are not
+# the shop: the HUB (Jamie's own admin app), the Etsy sign-in hand-off, and
+# the steps in buying something, which carry a noindex tag of their own.
+#
+# css/, js/, data/ and assets/ are deliberately NOT blocked. The grid and
+# every product page are drawn by JavaScript reading data/*.js, so a crawler
+# denied those folders would fetch the pages and find them empty.
+
+User-agent: *
+Allow: /
+
+Disallow: /hub.html
+Disallow: /hub-sw.js
+Disallow: /hub.webmanifest
+Disallow: /oauth.html
+Disallow: /cart.html
+Disallow: /saved.html
+Disallow: /thanks.html
+
+# product.html is NOT blocked here on purpose. It is the template the
+# per-piece pages are built from, and it carries a noindex tag instead:
+# blocking it would stop Google reading that tag, and the favorites rail
+# links through it, so a block would show up as a crawl error as well.
+
+Sitemap: https://micknackstacks.com/sitemap.xml
