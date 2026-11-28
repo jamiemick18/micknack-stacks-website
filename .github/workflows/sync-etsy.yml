@@ -69,6 +69,12 @@ jobs:
       - name: Build the share pages
         run: node scripts/build-share-pages.js
 
+      # Links a crawler can actually walk, in the homepage HTML. Most
+      # crawlers are not Google and do not run the script that draws the
+      # grid, so without this they fetch the shop and find it empty.
+      - name: Build the product index
+        run: node scripts/build-product-index.js
+
       # Tells Google the new piece exists. Must come after the share pages:
       # it takes its list of product URLs from the p/ folder they were just
       # written to, so a piece listed today is in the sitemap today.
@@ -117,7 +123,7 @@ jobs:
           #
           # The private files (stock counts, which orders have gone out) are
           # gitignored, so this cannot publish them.
-          git add -A data p sitemap.xml
+          git add -A data p sitemap.xml index.html
           if git diff --cached --quiet; then
             echo "No listing changes — nothing to commit."
           else
