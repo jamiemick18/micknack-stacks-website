@@ -26,10 +26,13 @@ window.MICKNACK_INVENTORY = {
   "4573481130": { sold_out: true },
   "4573613361": { sold_out: true },
   "4573651300": { sold_out: true },
+  "midnight-amethyst-ear-chain-connector": { sold_out: true },
+  "pear-cz-ear-connector-chain-33mm": { sold_out: true },
+  "periodt-green-cz-ear-connector-chain": { sold_out: true },
+  "sweet-little-thing-pink-cz-ear-chain": { sold_out: true },
+  "test-purchase": { hidden: true },
   // Out of stock
   "4573638523": { sold_out: true },
-  // SLIMED Apple Green CZ Ear Chain: restocked 10 November 2026.
-  "4579741852": { back_at: "2026-11-10T20:14:16.868Z" },
   // Summit Ride Huggie Earrings: retired, left Etsy 2 October 2026 and no longer sold here either.
   "4573433368": { hidden: true },
 };
