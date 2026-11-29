@@ -4,14 +4,6 @@
 window.MICKNACK_FAVORITES = {
  "events": [
   {
-   "id": "4596333038",
-   "title": "Golden Hour Ear Chain | Champagne & Clear CZ Earring Connector | Gold Cartilage Chain | Dainty Curated Ear Jewelry",
-   "image": "https://i.etsystatic.com/67609393/r/il/7af1d9/8685010060/il_fullxfull.8685010060_6un0.jpg",
-   "gained": 1,
-   "total": 14,
-   "at": "2026-10-30T15:43:22.439Z"
-  },
-  {
    "id": "4574722466",
    "title": "Pink Poppies 18K Gold-Plated Ear Chain | Pink Synthetic Corundum Sapphire Connector Chain | Dainty Gold Ear Stack Jewelry",
    "image": "https://i.etsystatic.com/67609393/r/il/b9c543/8519229418/il_fullxfull.8519229418_4nel.jpg",
@@ -1562,7 +1554,23 @@ window.MICKNACK_FAVORITES = {
    "gained": 1,
    "total": 17,
    "at": "2026-11-29T08:26:38.420Z"
+  },
+  {
+   "id": "4573616908",
+   "title": "Little Orbit Threadless Flatback Earring | Gold Celestial Cartilage Stud | ASTM F136 G23 Implant Grade Titanium  | Dainty CZ Helix Jewelry",
+   "image": "https://i.etsystatic.com/67609393/r/il/12b397/8558847219/il_fullxfull.8558847219_78so.jpg",
+   "gained": 2,
+   "total": 27,
+   "at": "2026-11-29T17:31:11.646Z"
+  },
+  {
+   "id": "4615185157",
+   "title": "Pearly Palomino Clear AB Ear Chain | 40mm 18K Gold Plated Chain | 6 Iridescent CZ Earring Connector | Curated Ear Jewelry",
+   "image": "https://i.etsystatic.com/67609393/r/il/d8ede2/8840852328/il_fullxfull.8840852328_m53s.jpg",
+   "gained": 1,
+   "total": 2,
+   "at": "2026-11-29T17:31:11.646Z"
   }
  ],
- "updated_at": "2026-11-29T08:26:38.420Z"
+ "updated_at": "2026-11-29T17:31:11.646Z"
 };
