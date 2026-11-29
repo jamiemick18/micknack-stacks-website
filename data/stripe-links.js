@@ -3,7 +3,7 @@
 // from test links on localhost only. Live links show everywhere.
 window.MICKNACK_STRIPE_LINKS = {
   "mode": "live",
-  "generated_at": "2026-11-29T01:27:19.339Z",
+  "generated_at": "2026-11-29T22:16:37.695Z",
   "links": {
     "4584458361": {
       "url": "https://buy.stripe.com/7sYeV66b7dTZf09dZGaZi1s",
@@ -547,7 +547,7 @@ window.MICKNACK_STRIPE_LINKS = {
     },
     "4613750630": {
       "url": "https://buy.stripe.com/5kQ7sE5735nt19jaNuaZi25",
-      "name": "Leaf Me Alone 18G Threadless Flatback Earring | Clear Marquise CZ Leaf Stud | G23 ASTM F136 Titanium Cartilage Jewelry",
+      "name": "Leaf Me Alone 18G Threadless Flatback Earring | Clear Marquise CZ Leaf Stud | G23 ASTM F136 Gold Plated Titanium Cartilage Jewelry",
       "price": "25.00",
       "shipping_cents": 500,
       "config": 2,
@@ -735,15 +735,65 @@ window.MICKNACK_STRIPE_LINKS = {
       "price_id": "price_1UekBH680JvUCS8JBEclQ67t",
       "product_id": "prod_Vg6ONiNz5zPFE4"
     },
-    "test-purchase": {
-      "url": "https://buy.stripe.com/bJe5kw1UReY35pz6xeaZi2q",
-      "name": "Test Purchase",
-      "price": "0.01",
+    "4628507262": {
+      "url": "https://buy.stripe.com/fZu8wI9njcPV4lvg7OaZi2s",
+      "name": "Free Rein Horse 18G Threadless Flatback Earring | G23 ASTM F136 Titanium | Tiny Gold Horse Stud | Equestrian Cartilage Jewelry",
+      "price": "25.00",
       "shipping_cents": 500,
       "config": 2,
-      "link_id": "plink_1Ugwtd680JvUCS8JcxirseO1",
-      "price_id": "price_1Ugwtc680JvUCS8Jwzn7JmKl",
-      "product_id": "prod_ViNeA7KifMIGR4"
+      "link_id": "plink_1UhGOa680JvUCS8JD15wDspM",
+      "price_id": "price_1UhGOa680JvUCS8JymgkQZM1",
+      "product_id": "prod_VihowmYLN7vEsR"
+    },
+    "4628487769": {
+      "url": "https://buy.stripe.com/cNi6oAarn7vBbNX7BiaZi2t",
+      "name": "Snow Bunnies Gold Snowflake Threadless Flatback | Clear CZ G23 ASTM F136 Titanium Earring | 6mm or 8mm Post | Winter Cartilage Jewelry",
+      "price": "25.00",
+      "shipping_cents": 500,
+      "config": 2,
+      "link_id": "plink_1UhGOb680JvUCS8Jx7EDgryy",
+      "price_id": "price_1UhGOb680JvUCS8JvSKbAvEQ",
+      "product_id": "prod_VihoqND7TbuUcM"
+    },
+    "4628479771": {
+      "url": "https://buy.stripe.com/4gM3co5734jp3hr6xeaZi2u",
+      "name": "Pawfect Silver Paw Threadless Flatback Earring | Clear CZ Paw Stud | G23 ASTM F136 Titanium | Pet Lover Cartilage Jewelry",
+      "price": "25.00",
+      "shipping_cents": 500,
+      "config": 2,
+      "link_id": "plink_1UhGOc680JvUCS8JBQ2HBtuh",
+      "price_id": "price_1UhGOc680JvUCS8JGnmY06Pq",
+      "product_id": "prod_VihoQSXd0fWA2w"
+    },
+    "4628478494": {
+      "url": "https://buy.stripe.com/fZu28k7fbbLR5pz4p6aZi2v",
+      "name": "Little Peak 18G Threadless Flatback Earring | Clear CZ Mountain Stud | G23 Titanium Gold Plated | 6mm or 8mm Cartilage Jewelry",
+      "price": "25.00",
+      "shipping_cents": 500,
+      "config": 2,
+      "link_id": "plink_1UhGOd680JvUCS8J2KcQHge2",
+      "price_id": "price_1UhGOc680JvUCS8JWBQWg1Iv",
+      "product_id": "prod_VihoII1VobpjqD"
+    },
+    "4628472270": {
+      "url": "https://buy.stripe.com/bJe8wI8jfcPV7xHaNuaZi2w",
+      "name": "Little Peak 18G Threadless Flatback Earring | Clear CZ Mountain Stud | G23 Titanium Silver | 6mm or 8mm Cartilage Jewelry",
+      "price": "25.00",
+      "shipping_cents": 500,
+      "config": 2,
+      "link_id": "plink_1UhGOe680JvUCS8JBXaHltOB",
+      "price_id": "price_1UhGOd680JvUCS8J0rpELm8b",
+      "product_id": "prod_VihoLTm4LKZ11a"
+    },
+    "4628462874": {
+      "url": "https://buy.stripe.com/00wfZa8jfbLR6tDg7OaZi2x",
+      "name": "Leaf Me Alone 18G Threadless Flatback Earring | Clear Marquise CZ Leaf Stud | G23 ASTM F136 Silver Titanium Cartilage Jewelry",
+      "price": "25.00",
+      "shipping_cents": 500,
+      "config": 2,
+      "link_id": "plink_1UhGOf680JvUCS8JQrxVTqem",
+      "price_id": "price_1UhGOe680JvUCS8JwqgX8LLd",
+      "product_id": "prod_VihoHOOC97op5F"
     }
   }
 };
