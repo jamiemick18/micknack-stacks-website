@@ -1,5 +1,5 @@
 // ============================================================================
-// NEWSLETTER — where the "Join the Micknack Stack Society" signup sends emails.
+// NEWSLETTER — where the "Micknack Stacks Subscriber List" signup sends emails.
 // ============================================================================
 //
 // Create a free account with an email service (Buttondown, MailerLite, Mailchimp,

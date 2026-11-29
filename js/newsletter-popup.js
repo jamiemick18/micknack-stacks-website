@@ -1,4 +1,4 @@
-// The welcome popup: one invitation to the Stack Society, shortly after arriving.
+// The welcome popup: one invitation to the subscriber list, shortly after arriving.
 //
 // Rules it follows, so it stays an invitation rather than a nuisance:
 //   - once per person, not once per page. Dismiss it and it stays away for a
@@ -64,7 +64,7 @@
     box.innerHTML = `
       <button type="button" class="pop-close" aria-label="Close">&times;</button>
       <p class="pop-eyebrow">Micknack Stacks</p>
-      <h2 id="pop-title">Join the Micknack Stack Society <span aria-hidden="true">✨</span></h2>
+      <h2 id="pop-title">Join the Micknack Stacks Subscriber List&nbsp;<span aria-hidden="true">✨</span></h2>
       <p class="pop-pitch"><strong>5% off your first order</strong> when you join — plus new drops,
          tiny treasures and subscriber-only treats.</p>
       <form class="pop-form" novalidate>

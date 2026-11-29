@@ -1,4 +1,4 @@
-// The "Join the Micknack Stack Society" email signup, shared by every page.
+// The "Micknack Stacks Subscriber List" email signup, shared by every page.
 //
 // Any element with data-newsletter gets the form. The form posts to the URL in
 // data/newsletter.js. Email services don't allow cross-site reads, so the
@@ -51,7 +51,7 @@
     host.id = "newsletter";
     host.className = "newsletter";
     host.innerHTML = `
-      <h2>Join the Micknack Stack Society <span aria-hidden="true">✨</span></h2>
+      <h2>Join the Micknack Stacks Subscriber List&nbsp;<span aria-hidden="true">✨</span></h2>
       <p class="newsletter-pitch"><strong>5% off your first order</strong> when you join — plus new drops,
          tiny treasures and first word when something lands.</p>
       <form class="newsletter-form" novalidate>
