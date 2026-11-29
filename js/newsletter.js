@@ -15,6 +15,15 @@
     if (!config.action) throw new Error("not_configured");
     const body = new FormData();
     body.append(fieldName || config.emailField || "email", email);
+
+    // Some providers will not accept a bare email. MailerLite's own embed
+    // posts two hidden fields alongside it and rejects the submission
+    // without them — and "no-cors" means the browser hides the response, so
+    // a rejection here looks exactly like a success to the person typing.
+    // config.extra carries whatever the provider's form carries.
+    const extra = config.extra || {};
+    for (const key of Object.keys(extra)) body.append(key, extra[key]);
+
     await fetch(config.action, { method: "POST", mode: "no-cors", body });
     try {
       // So the popup never interrupts someone who has already signed up.
