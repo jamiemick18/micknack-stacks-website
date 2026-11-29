@@ -81,7 +81,7 @@ window.MICKNACK_REVIEWS = {
       "rating": 5,
       "text": "Such a beautiful piece! She even gave me a free chain that is literally adorable! Thank you so much!",
       "listing_id": "4566919003",
-      "piece": "Triple Drip Earring Connector Chain, 18K Gold Plated Non Tarnish Ear Chain, 40mm",
+      "piece": "Triple Drip Earring Connector Chain, 18K Gold Plated Tarnish Resistant Ear Chain, 40mm",
       "date": "2026-10-10"
     },
     {

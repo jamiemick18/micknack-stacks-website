@@ -343,7 +343,7 @@ window.MICKNACK_STRIPE_LINKS = {
       "link_id": "plink_1ULSdB680JvUCS8J872i5Ghh",
       "price_id": "price_1ULSdB680JvUCS8JXyBeW7Nu",
       "product_id": "prod_VMAzf88msgh2YY",
-      "name": "Triple Drip Earring Connector Chain, 18K Gold Plated Non Tarnish Ear Chain, 40mm"
+      "name": "Triple Drip Earring Connector Chain, 18K Gold Plated Tarnish Resistant Ear Chain, 40mm"
     },
     "4566277207": {
       "url": "https://buy.stripe.com/fZu4gsfLH6rx05f3l2aZi2j",

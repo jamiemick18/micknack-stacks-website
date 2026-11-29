@@ -181,7 +181,7 @@ window.MICKNACK_FAVORITES = {
   },
   {
    "id": "4566919003",
-   "title": "Triple Drip Earring Connector Chain, 18K Gold Plated Non Tarnish Ear Chain, 40mm",
+   "title": "Triple Drip Earring Connector Chain, 18K Gold Plated Tarnish Resistant Ear Chain, 40mm",
    "image": "https://i.etsystatic.com/67609393/r/il/f4861b/8463678850/il_fullxfull.8463678850_svri.jpg",
    "gained": 2,
    "total": 15,
@@ -301,7 +301,7 @@ window.MICKNACK_FAVORITES = {
   },
   {
    "id": "4566919003",
-   "title": "Triple Drip Earring Connector Chain, 18K Gold Plated Non Tarnish Ear Chain, 40mm",
+   "title": "Triple Drip Earring Connector Chain, 18K Gold Plated Tarnish Resistant Ear Chain, 40mm",
    "image": "https://i.etsystatic.com/67609393/r/il/f4861b/8463678850/il_fullxfull.8463678850_svri.jpg",
    "gained": 1,
    "total": 16,
@@ -557,7 +557,7 @@ window.MICKNACK_FAVORITES = {
   },
   {
    "id": "4566919003",
-   "title": "Triple Drip Earring Connector Chain, 18K Gold Plated Non Tarnish Ear Chain, 40mm",
+   "title": "Triple Drip Earring Connector Chain, 18K Gold Plated Tarnish Resistant Ear Chain, 40mm",
    "image": "https://i.etsystatic.com/67609393/r/il/f4861b/8463678850/il_fullxfull.8463678850_svri.jpg",
    "gained": 1,
    "total": 17,
@@ -741,7 +741,7 @@ window.MICKNACK_FAVORITES = {
   },
   {
    "id": "4566919003",
-   "title": "Triple Drip Earring Connector Chain, 18K Gold Plated Non Tarnish Ear Chain, 40mm",
+   "title": "Triple Drip Earring Connector Chain, 18K Gold Plated Tarnish Resistant Ear Chain, 40mm",
    "image": "https://i.etsystatic.com/67609393/r/il/f4861b/8463678850/il_fullxfull.8463678850_svri.jpg",
    "gained": 1,
    "total": 18,
@@ -789,7 +789,7 @@ window.MICKNACK_FAVORITES = {
   },
   {
    "id": "4566919003",
-   "title": "Triple Drip Earring Connector Chain, 18K Gold Plated Non Tarnish Ear Chain, 40mm",
+   "title": "Triple Drip Earring Connector Chain, 18K Gold Plated Tarnish Resistant Ear Chain, 40mm",
    "image": "https://i.etsystatic.com/67609393/r/il/f4861b/8463678850/il_fullxfull.8463678850_svri.jpg",
    "gained": 1,
    "total": 19,
@@ -877,7 +877,7 @@ window.MICKNACK_FAVORITES = {
   },
   {
    "id": "4566919003",
-   "title": "Triple Drip Earring Connector Chain, 18K Gold Plated Non Tarnish Ear Chain, 40mm",
+   "title": "Triple Drip Earring Connector Chain, 18K Gold Plated Tarnish Resistant Ear Chain, 40mm",
    "image": "https://i.etsystatic.com/67609393/r/il/f4861b/8463678850/il_fullxfull.8463678850_svri.jpg",
    "gained": 1,
    "total": 20,
@@ -1045,7 +1045,7 @@ window.MICKNACK_FAVORITES = {
   },
   {
    "id": "4566919003",
-   "title": "Triple Drip Earring Connector Chain, 18K Gold Plated Non Tarnish Ear Chain, 40mm",
+   "title": "Triple Drip Earring Connector Chain, 18K Gold Plated Tarnish Resistant Ear Chain, 40mm",
    "image": "https://i.etsystatic.com/67609393/r/il/f4861b/8463678850/il_fullxfull.8463678850_svri.jpg",
    "gained": 1,
    "total": 21,
@@ -1189,7 +1189,7 @@ window.MICKNACK_FAVORITES = {
   },
   {
    "id": "4566919003",
-   "title": "Triple Drip Earring Connector Chain, 18K Gold Plated Non Tarnish Ear Chain, 40mm",
+   "title": "Triple Drip Earring Connector Chain, 18K Gold Plated Tarnish Resistant Ear Chain, 40mm",
    "image": "https://i.etsystatic.com/67609393/r/il/f4861b/8463678850/il_fullxfull.8463678850_svri.jpg",
    "gained": 1,
    "total": 22,
@@ -1485,7 +1485,7 @@ window.MICKNACK_FAVORITES = {
   },
   {
    "id": "4566919003",
-   "title": "Triple Drip Earring Connector Chain, 18K Gold Plated Non Tarnish Ear Chain, 40mm",
+   "title": "Triple Drip Earring Connector Chain, 18K Gold Plated Tarnish Resistant Ear Chain, 40mm",
    "image": "https://i.etsystatic.com/67609393/r/il/f4861b/8463678850/il_fullxfull.8463678850_svri.jpg",
    "gained": 1,
    "total": 23,
@@ -1517,7 +1517,7 @@ window.MICKNACK_FAVORITES = {
   },
   {
    "id": "4566919003",
-   "title": "Triple Drip Earring Connector Chain, 18K Gold Plated Non Tarnish Ear Chain, 40mm",
+   "title": "Triple Drip Earring Connector Chain, 18K Gold Plated Tarnish Resistant Ear Chain, 40mm",
    "image": "https://i.etsystatic.com/67609393/r/il/f4861b/8463678850/il_fullxfull.8463678850_svri.jpg",
    "gained": 1,
    "total": 24,

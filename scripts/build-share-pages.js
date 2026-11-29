@@ -49,7 +49,7 @@ function escapeAttr(value) {
 // half the pieces — a correct description that wastes most of the space it is
 // given, and often too little to say what the thing is.
 const FALLBACK_BLURB =
-  "Your ear stack's bad influence. Dainty ear chains, comfortable flatbacks and a bit of sparkly chaos, made in Colorado.";
+  "Your ear stack's bad influence. Dainty ear chains, comfortable flatbacks and a bit of sparkly chaos, with love from Colorado.";
 
 function blurb(piece) {
   const text = String(piece.description || "")

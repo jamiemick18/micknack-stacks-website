@@ -227,17 +227,51 @@ function loadListedOverrides() {
   }
 }
 
+// ----------------------------------------------------------------------------
+// Claims the shop does not want to make.
+// ----------------------------------------------------------------------------
+//
+// Jamie's Etsy listings say "non tarnish", which is an absolute promise about
+// plated metal that nothing can actually keep. "Tarnish resistant" is what is
+// true. This rewrites it as the listing comes in, so the website is accurate
+// whatever the Etsy copy says, and stays accurate after the next sync.
+//
+// It is NOT applied to reviews: a buyer's own words are theirs.
+//
+// The Etsy listings themselves are untouched, and Etsy is where most people
+// read these words — that side is Jamie's to edit.
+const CLAIM_FIXES = [
+  [/\bnon[-\s]?tarnish(?:ing|able)?\b/gi, "tarnish resistant"],
+  [/\btarnish[-\s]?free\b/gi, "tarnish resistant"],
+];
+
+// Keeps the shape of the original: TITLE CASE, Title Case or lower case.
+function fixClaims(text) {
+  if (!text) return text;
+  let out = String(text);
+  for (const [pattern, replacement] of CLAIM_FIXES) {
+    out = out.replace(pattern, (match) => {
+      if (match === match.toUpperCase() && /[A-Z]/.test(match)) return replacement.toUpperCase();
+      if (/^[A-Z]/.test(match)) {
+        return replacement.replace(/\b\w/g, (c) => c.toUpperCase());
+      }
+      return replacement;
+    });
+  }
+  return out;
+}
+
 function normalizeListing(listing, images, video) {
   return {
     listing_id: String(listing.listing_id),
-    title: fromHtml(listing.title),
+    title: fixClaims(fromHtml(listing.title)),
     price: (listing.price.amount / listing.price.divisor).toFixed(2),
     currency_code: listing.price.currency_code,
     url: listing.url,
-    description: fromHtml(listing.description),
+    description: fixClaims(fromHtml(listing.description)),
     images: images.length ? images : ["assets/products/placeholder.svg"],
     video: video || "",
-    tags: listing.tags || [],
+    tags: (listing.tags || []).map(fixClaims),
     // Etsy's own stock count, so the private dashboard can start from it
     // instead of you counting everything by hand.
     quantity: typeof listing.quantity === "number" ? listing.quantity : null,
