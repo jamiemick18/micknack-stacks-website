@@ -11,7 +11,7 @@
 // time rather than failing on the day.
 //
 // Nothing here ever sees an Etsy password: the approval happens on Etsy's own
-// site, and what comes back only reads listings.
+// site.
 
 import { createHash, randomBytes } from "node:crypto";
 import { readFileSync, writeFileSync, existsSync } from "node:fs";
@@ -25,9 +25,22 @@ const REDIRECT_URI = "https://micknackstacks.com/oauth.html";
 // listings_r reads the shop's own listings, including the view counts and
 // option drop-downs that the public API will not give out. transactions_r
 // reads the orders, which is how the shop knows which states it has shipped
-// to — the question sales tax turns on. Both are read-only: nothing here can
-// change a listing, refund an order or message a buyer.
-const SCOPE = "listings_r transactions_r";
+// to — the question sales tax turns on. Both are read-only.
+//
+// listings_w was added on 2026-11-29, at Jamie's request, so corrections can
+// be applied to the listings in bulk rather than by hand. Be clear-eyed about
+// it: Etsy has no narrower write permission, so this one token can edit,
+// deactivate and DELETE any listing in the shop. There is no scope that only
+// allows editing tags.
+//
+// Nothing in this repo deletes a listing, and nothing should. Any script that
+// writes to Etsy should read the listing first, change only the field it means
+// to, print what it is about to do, and leave everything else alone.
+//
+// If the write access is no longer wanted, set SCOPE back to
+// "listings_r transactions_r" and run this again: the new token replaces the
+// old one and the shop drops back to read-only.
+const SCOPE = "listings_r listings_w transactions_r";
 
 function env() {
   const path = join(ROOT, ".env");
@@ -67,7 +80,14 @@ function start(clientId) {
 
   console.log("\n1. Open this link while signed in to Etsy:\n");
   console.log(url);
-  console.log("\n2. Check it asks only to READ your listings and orders, then click Allow.");
+  console.log("");
+  console.log("2. Etsy will list what it is granting. It should say it can");
+  console.log("   read your listings and orders AND update your listings.");
+  console.log("   That write permission is deliberate - it is what lets");
+  console.log("   corrections be applied in bulk - but it also means this");
+  console.log("   token could change or remove a listing. Only click Allow");
+  console.log("   if you meant to grant it.");
+  console.log("");
   console.log("3. Copy the code from the page you land on, then run:\n");
   console.log("   node scripts/etsy-connect.js <code>\n");
 }
