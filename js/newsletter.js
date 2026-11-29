@@ -52,7 +52,13 @@
   if (browseLinks && document.querySelector("[data-newsletter]")) {
     const link = document.createElement("a");
     link.href = "#newsletter";
-    link.textContent = "Join our email list — 5% off";
+    // On a phone the full wording takes a header row to itself, and the
+    // header is sticky, so that row is gone from every screenful all
+    // visit. The short label still names the offer, which is the part
+    // that earns the tap.
+    link.textContent = window.matchMedia("(max-width: 700px)").matches
+      ? "Get 5% off"
+      : "Join our email list — 5% off";
     browseLinks.appendChild(link);
   }
 

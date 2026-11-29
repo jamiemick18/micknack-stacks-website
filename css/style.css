@@ -2281,6 +2281,56 @@ img {
   }
 }
 
+/* ---------- The header on a phone ----------
+   It is sticky, so whatever height it has is taken off every screenful for
+   the whole visit. At 375px it had grown to 249px — 31% of the screen gone
+   before a single piece could be seen, and it followed the shopper down the
+   page. This brings it back to roughly a third of that.
+
+   The custom-pieces band goes entirely. It is a lovely invitation on a
+   desktop and 66px of a phone screen that a shopper has not asked for; the
+   same offer is in the footer and on every product page. */
+@media (max-width: 700px) {
+  .custom-band { display: none; }
+
+  .site-header .wrap {
+    padding-top: 9px;
+    padding-bottom: 9px;
+    gap: 6px;
+  }
+
+  .site-header .brand {
+    font-size: 1.18rem;
+    letter-spacing: 0.06em;
+  }
+
+  /* Tighter rows, so the links wrap to two lines instead of three. */
+  .site-header nav,
+  .nav-main,
+  .nav-utility {
+    gap: 6px 12px;
+  }
+
+  .site-header nav a,
+  .nav-social-toggle {
+    font-size: 0.68rem;
+    letter-spacing: 0.06em;
+  }
+
+  .nav-cart,
+  .nav-saved {
+    padding: 5px 11px !important;
+  }
+
+  /* The anchors below are offset by the header's height; it is smaller now. */
+  #shop,
+  #reviews,
+  #about,
+  #newsletter {
+    scroll-margin-top: 108px;
+  }
+}
+
 /* ---------- Newsletter signup ---------- */
 
 .newsletter {
