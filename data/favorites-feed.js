@@ -4,38 +4,6 @@
 window.MICKNACK_FAVORITES = {
  "events": [
   {
-   "id": "4599803201",
-   "title": "Green With Envy G23 Titanium Labret to Ear GOLD Filled Chain | ASTM F136 Threadless Connector | 40mm Emerald Green CZ Dangle",
-   "image": "https://i.etsystatic.com/67609393/r/il/9ca196/8714086152/il_fullxfull.8714086152_8ky9.jpg",
-   "gained": 1,
-   "total": 3,
-   "at": "2026-10-29T19:51:07.524Z"
-  },
-  {
-   "id": "4576665382",
-   "title": "Sugar Sweet Baby Pink Ear Chain | 30mm Gold Connector Chain | 4mm Amethyst CZ Dangles | Dainty Draped Ear Stack Jewelry",
-   "image": "https://i.etsystatic.com/67609393/r/il/74a9f5/8533758408/il_fullxfull.8533758408_s7uv.jpg",
-   "gained": 2,
-   "total": 10,
-   "at": "2026-10-29T19:51:07.524Z"
-  },
-  {
-   "id": "4575212975",
-   "title": "G23 Titanium Clicker Hoop, 18G 6mm Silver Cartilage Ring, Tiny Hinged Hoop for Helix, Tragus, Daith or Septum Piercing",
-   "image": "https://i.etsystatic.com/67609393/r/il/89cd3e/8570981975/il_fullxfull.8570981975_bgd0.jpg",
-   "gained": 1,
-   "total": 2,
-   "at": "2026-10-29T19:51:07.524Z"
-  },
-  {
-   "id": "4573613361",
-   "title": "Cherry Crush Threadless Flatback Earring | Pink & Clear Heart CZ Stud | Gold Bow Cartilage Earring | Titanium Labret Post",
-   "image": "https://i.etsystatic.com/67609393/r/il/0dd077/8559046031/il_fullxfull.8559046031_qz6r.jpg",
-   "gained": 1,
-   "total": 8,
-   "at": "2026-10-29T19:51:07.524Z"
-  },
-  {
    "id": "4596333038",
    "title": "Golden Hour Ear Chain | Champagne & Clear CZ Earring Connector | Gold Cartilage Chain | Dainty Curated Ear Jewelry",
    "image": "https://i.etsystatic.com/67609393/r/il/7af1d9/8685010060/il_fullxfull.8685010060_6un0.jpg",
@@ -1602,7 +1570,15 @@ window.MICKNACK_FAVORITES = {
    "gained": 1,
    "total": 7,
    "at": "2026-11-28T09:58:23.883Z"
+  },
+  {
+   "id": "4573616908",
+   "title": "Little Orbit Threadless Flatback Earring | Gold Celestial Cartilage Stud | ASTM F136 G23 Implant Grade Titanium  | Dainty CZ Helix Jewelry",
+   "image": "https://i.etsystatic.com/67609393/r/il/12b397/8558847219/il_fullxfull.8558847219_78so.jpg",
+   "gained": 1,
+   "total": 25,
+   "at": "2026-11-29T00:17:36.961Z"
   }
  ],
- "updated_at": "2026-11-28T18:07:00.662Z"
+ "updated_at": "2026-11-29T00:17:36.961Z"
 };
