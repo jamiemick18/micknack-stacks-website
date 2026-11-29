@@ -4,14 +4,6 @@
 window.MICKNACK_FAVORITES = {
  "events": [
   {
-   "id": "4574722466",
-   "title": "Pink Poppies 18K Gold-Plated Ear Chain | Pink Synthetic Corundum Sapphire Connector Chain | Dainty Gold Ear Stack Jewelry",
-   "image": "https://i.etsystatic.com/67609393/r/il/b9c543/8519229418/il_fullxfull.8519229418_4nel.jpg",
-   "gained": 1,
-   "total": 16,
-   "at": "2026-10-30T20:34:53.851Z"
-  },
-  {
    "id": "4596333038",
    "title": "Golden Hour Ear Chain | Champagne & Clear CZ Earring Connector | Gold Cartilage Chain | Dainty Curated Ear Jewelry",
    "image": "https://i.etsystatic.com/67609393/r/il/7af1d9/8685010060/il_fullxfull.8685010060_6un0.jpg",
@@ -1570,7 +1562,47 @@ window.MICKNACK_FAVORITES = {
    "gained": 1,
    "total": 2,
    "at": "2026-11-29T17:31:11.646Z"
+  },
+  {
+   "id": "4608450426",
+   "title": "Stack Staple - 18K Gold Plated Huggie Earrings Pair | Clear Marquise CZ Dangles | Everyday Ear Stack Earrings | Dainty Stacking Jewelry",
+   "image": "https://i.etsystatic.com/67609393/r/il/124e06/8834008575/il_fullxfull.8834008575_1z3i.jpg",
+   "gained": 1,
+   "total": 8,
+   "at": "2026-11-29T22:08:51.464Z"
+  },
+  {
+   "id": "4576033359",
+   "title": "Lilac Drop Ear Chain | 30mm Gold Connector Chain | 4mm Amethyst CZ Dangles | Dainty Draped Ear Stack Jewelry",
+   "image": "https://i.etsystatic.com/67609393/r/il/3f3f24/8577000729/il_fullxfull.8577000729_f2zn.jpg",
+   "gained": 1,
+   "total": 8,
+   "at": "2026-11-29T22:08:51.464Z"
+  },
+  {
+   "id": "4576742876",
+   "title": "Alpenglow Ear Chain | 30mm Gold Connector Chain | 4mm Amethyst CZ Dangles | Dainty Draped Ear Stack Jewelry",
+   "image": "https://i.etsystatic.com/67609393/r/il/af4b6c/8534298038/il_fullxfull.8534298038_jq78.jpg",
+   "gained": 1,
+   "total": 22,
+   "at": "2026-11-29T22:08:51.464Z"
+  },
+  {
+   "id": "4573594151",
+   "title": "Lotus Glow Threadless Flatback Earring | Gold Lotus Cartilage Stud | Titanium Labret Post | Dainty Marquise CZ Jewelry",
+   "image": "https://i.etsystatic.com/67609393/r/il/c181d3/8558805011/il_fullxfull.8558805011_n75x.jpg",
+   "gained": 1,
+   "total": 5,
+   "at": "2026-11-29T22:08:51.464Z"
+  },
+  {
+   "id": "4568279074",
+   "title": "Double Dewdrop, 30mm earring connector with 2 CZ stones, minimal styled chain 2mm",
+   "image": "https://i.etsystatic.com/67609393/r/il/0ef10e/8520941987/il_fullxfull.8520941987_qdsu.jpg",
+   "gained": 1,
+   "total": 6,
+   "at": "2026-11-29T22:08:51.464Z"
   }
  ],
- "updated_at": "2026-11-29T17:31:11.646Z"
+ "updated_at": "2026-11-29T22:08:51.464Z"
 };
