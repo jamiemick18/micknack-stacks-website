@@ -6,7 +6,7 @@
 // put corrections in data/category-overrides.json, which wins over the
 // titles and survives the next sync.
 //
-// Last worked out: 2026-11-29T00:17:36.961Z
+// Last worked out: 2026-11-29T08:26:38.420Z
 
 window.MICKNACK_CATEGORIES = [
   {
@@ -23,6 +23,7 @@ window.MICKNACK_CATEGORIES = [
   }
 ];
 window.MICKNACK_CATEGORY_OF = {
+  "4566277207": "chains",
   "4566919003": "chains",
   "4571571883": "chains",
   "4623368643": "studs",
@@ -43,7 +44,6 @@ window.MICKNACK_CATEGORY_OF = {
   "4601246993": "chains",
   "4599803201": "chains",
   "4608450426": "hoops",
-  "4566277207": "chains",
   "4576033359": "chains",
   "4571494427": "chains",
   "4596333038": "chains",
@@ -89,6 +89,7 @@ window.MICKNACK_CATEGORY_OF = {
   "4573651300": "studs",
   "4573638523": "studs",
   "4573433368": "hoops",
+  "test-purchase": "chains",
   "starfall-double-drape-ear-chain-1-5mm-gold-cable": "chains",
   "starfall-cz-ear-chain-45mm-18k-gold-pvd-satellit": "chains",
   "pear-cz-ear-connector-chain-33mm": "chains",

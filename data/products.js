@@ -2,8 +2,41 @@
 window.MICKNACK_PRODUCTS = {
   "shop_name": "MicknackStacks",
   "shop_url": "https://www.etsy.com/shop/MicknackStacks",
-  "synced_at": "2026-11-29T00:17:36.961Z",
+  "synced_at": "2026-11-29T08:26:38.420Z",
   "listings": [
+    {
+      "listing_id": "4566277207",
+      "title": "Midnight Ember Black CZ Ear Chain | 32mm Gold Earring Connector | 4mm Black CZ Dangles | 3mm End Loops | Curated Ear Jewelry",
+      "price": "25.00",
+      "currency_code": "USD",
+      "url": "https://www.etsy.com/listing/4566277207/18k-gold-plated-earring-connecting-chain",
+      "description": "Midnight Ember 🖤✨\n\nDark little stones with a flicker of gold.\n\nwww.micknackstacks.com\n\nMidnight Ember is a petite 32 mm ear chain featuring two deep black 4 mm CZ stones mixed with tiny geometric accents. The contrast gives it that perfect dark and delicate feel.. moody at first glance, with little flashes of warmth when the light hits.\n\nThe chain is finished with 3 mm connector loops on each end, making it easy to work into a compatible ear stack without overwhelming the jewelry around it.\n\nDetails:\n32 mm chain length\n3 mm connector loops on both ends\nTwo 4 mm black CZ stones\nGold-toned geometric charms\nDelicate dangling movement\nChain connector only\nPetite, lightweight design\n\nStyle it your way\nDrape Midnight Ember between two compatible earrings for a dark little line of movement, pair it with simple gold pieces, or tuck it into a more layered stack when you want something moody without going heavy.\n\nThe black-and-gold contrast makes it especially good for alternative, gothic, and celestial-inspired stacks.\n\nPerfect for:\nHelix-to-lobe styling • Double lobes • Dark ear stacks • Black and gold jewelry • Alternative jewelry • Curated ears\n\nDark as midnight. Warm as an ember. 🖤✨\n\nMicknack Stacks\nCurated ear jewelry with love from Colorado.",
+      "images": [
+        "https://i.etsystatic.com/67609393/r/il/bc8166/8870820040/il_fullxfull.8870820040_88ej.jpg"
+      ],
+      "video": "https://v.etsystatic.com/e/videos/7313/107d0d1c-7755-4759-a783-8d1050fe8f14/vid_v1.mp4",
+      "tags": [
+        "earring chain",
+        "earring connector",
+        "ear chain connector",
+        "connecting chain",
+        "earring stack chain",
+        "flatback chain",
+        "threadless earring",
+        "ear stack jewelry",
+        "curated ear jewelry",
+        "gold earring chain",
+        "flatback earrings",
+        "piercing chain",
+        "ear piercing chain"
+      ],
+      "quantity": 3,
+      "created": "2026-11-16T00:00:00.000Z",
+      "views": 66,
+      "num_favorers": 2,
+      "etsy_active": true,
+      "added_at": "2026-09-30T19:35:47.289Z"
+    },
     {
       "listing_id": "4566919003",
       "title": "Triple Drip Earring Connector Chain, 18K Gold Plated Non Tarnish Ear Chain, 40mm",
@@ -32,7 +65,7 @@ window.MICKNACK_PRODUCTS = {
       ],
       "quantity": 1,
       "created": "2026-09-01T21:11:50.000Z",
-      "views": 235,
+      "views": 240,
       "num_favorers": 24,
       "etsy_active": true,
       "added_at": "2026-09-30T19:35:47.289Z"
@@ -67,7 +100,7 @@ window.MICKNACK_PRODUCTS = {
       ],
       "quantity": 4,
       "created": "2026-09-08T22:16:35.000Z",
-      "views": 113,
+      "views": 115,
       "num_favorers": 10,
       "etsy_active": true,
       "added_at": "2026-09-30T19:35:47.289Z"
@@ -97,7 +130,7 @@ window.MICKNACK_PRODUCTS = {
       ],
       "quantity": 4,
       "created": "2026-11-22T21:15:38.000Z",
-      "views": 11,
+      "views": 13,
       "num_favorers": 0,
       "etsy_active": true,
       "added_at": "2026-11-22T21:30:13.545Z"
@@ -220,7 +253,7 @@ window.MICKNACK_PRODUCTS = {
       ],
       "quantity": 1,
       "created": "2026-09-11T22:21:13.000Z",
-      "views": 235,
+      "views": 253,
       "num_favorers": 25,
       "etsy_active": true,
       "added_at": "2026-09-30T19:35:47.289Z"
@@ -309,7 +342,7 @@ window.MICKNACK_PRODUCTS = {
       ],
       "quantity": 4,
       "created": "2026-11-13T00:44:35.000Z",
-      "views": 0,
+      "views": 3,
       "num_favorers": 0,
       "etsy_active": true,
       "added_at": "2026-11-13T05:50:33.701Z"
@@ -385,7 +418,7 @@ window.MICKNACK_PRODUCTS = {
       ],
       "quantity": 5,
       "created": "2026-11-11T22:39:37.000Z",
-      "views": 2,
+      "views": 4,
       "num_favorers": 1,
       "etsy_active": true,
       "added_at": "2026-11-12T01:24:08.882Z"
@@ -428,7 +461,7 @@ window.MICKNACK_PRODUCTS = {
       "tags": [],
       "quantity": 5,
       "created": "2026-11-10T21:33:23.000Z",
-      "views": 5,
+      "views": 6,
       "num_favorers": 0,
       "etsy_active": true,
       "added_at": "2026-11-10T21:58:04.731Z"
@@ -448,7 +481,7 @@ window.MICKNACK_PRODUCTS = {
       "tags": [],
       "quantity": 4,
       "created": "2026-11-10T03:03:13.000Z",
-      "views": 5,
+      "views": 6,
       "num_favorers": 0,
       "etsy_active": true,
       "added_at": "2026-11-10T09:28:47.828Z"
@@ -468,7 +501,7 @@ window.MICKNACK_PRODUCTS = {
       "tags": [],
       "quantity": 3,
       "created": "2026-11-09T23:42:00.000Z",
-      "views": 79,
+      "views": 80,
       "num_favorers": 8,
       "etsy_active": true,
       "added_at": "2026-11-10T01:55:33.616Z"
@@ -534,7 +567,7 @@ window.MICKNACK_PRODUCTS = {
       ],
       "quantity": 3,
       "created": "2026-10-20T23:20:39.000Z",
-      "views": 39,
+      "views": 44,
       "num_favorers": 5,
       "etsy_active": true,
       "added_at": "2026-10-21T14:19:56.913Z"
@@ -570,43 +603,10 @@ window.MICKNACK_PRODUCTS = {
       ],
       "quantity": 9,
       "created": "2026-11-02T19:50:28.000Z",
-      "views": 66,
+      "views": 71,
       "num_favorers": 7,
       "etsy_active": true,
       "added_at": "2026-11-02T20:06:49.958Z"
-    },
-    {
-      "listing_id": "4566277207",
-      "title": "Midnight Ember Black CZ Ear Chain | 32mm Gold Earring Connector | 4mm Black CZ Dangles | 3mm End Loops | Curated Ear Jewelry",
-      "price": "25.00",
-      "currency_code": "USD",
-      "url": "https://www.etsy.com/listing/4566277207/18k-gold-plated-earring-connecting-chain",
-      "description": "Midnight Ember 🖤✨\n\nDark little stones with a flicker of gold.\n\nwww.micknackstacks.com\n\nMidnight Ember is a petite 32 mm ear chain featuring two deep black 4 mm CZ stones mixed with tiny geometric accents. The contrast gives it that perfect dark and delicate feel.. moody at first glance, with little flashes of warmth when the light hits.\n\nThe chain is finished with 3 mm connector loops on each end, making it easy to work into a compatible ear stack without overwhelming the jewelry around it.\n\nDetails:\n32 mm chain length\n3 mm connector loops on both ends\nTwo 4 mm black CZ stones\nGold-toned geometric charms\nDelicate dangling movement\nChain connector only\nPetite, lightweight design\n\nStyle it your way\nDrape Midnight Ember between two compatible earrings for a dark little line of movement, pair it with simple gold pieces, or tuck it into a more layered stack when you want something moody without going heavy.\n\nThe black-and-gold contrast makes it especially good for alternative, gothic, and celestial-inspired stacks.\n\nPerfect for:\nHelix-to-lobe styling • Double lobes • Dark ear stacks • Black and gold jewelry • Alternative jewelry • Curated ears\n\nDark as midnight. Warm as an ember. 🖤✨\n\nMicknack Stacks\nCurated ear jewelry with love from Colorado.",
-      "images": [
-        "https://i.etsystatic.com/67609393/r/il/bc8166/8870820040/il_fullxfull.8870820040_88ej.jpg"
-      ],
-      "video": "https://v.etsystatic.com/e/videos/7313/107d0d1c-7755-4759-a783-8d1050fe8f14/vid_v1.mp4",
-      "tags": [
-        "earring chain",
-        "earring connector",
-        "ear chain connector",
-        "connecting chain",
-        "earring stack chain",
-        "flatback chain",
-        "threadless earring",
-        "ear stack jewelry",
-        "curated ear jewelry",
-        "gold earring chain",
-        "flatback earrings",
-        "piercing chain",
-        "ear piercing chain"
-      ],
-      "quantity": 4,
-      "created": "2026-11-16T00:00:00.000Z",
-      "views": 66,
-      "num_favorers": 2,
-      "etsy_active": true,
-      "added_at": "2026-09-30T19:35:47.289Z"
     },
     {
       "listing_id": "4576033359",
@@ -639,7 +639,7 @@ window.MICKNACK_PRODUCTS = {
       ],
       "quantity": 4,
       "created": "2026-09-15T20:48:41.000Z",
-      "views": 104,
+      "views": 106,
       "num_favorers": 7,
       "etsy_active": true,
       "added_at": "2026-09-30T19:35:47.289Z"
@@ -675,7 +675,7 @@ window.MICKNACK_PRODUCTS = {
       ],
       "quantity": 5,
       "created": "2026-09-08T19:59:35.000Z",
-      "views": 125,
+      "views": 129,
       "num_favorers": 9,
       "etsy_active": true,
       "added_at": "2026-09-30T19:35:47.289Z"
@@ -710,7 +710,7 @@ window.MICKNACK_PRODUCTS = {
       ],
       "quantity": 1,
       "created": "2026-10-15T22:11:01.000Z",
-      "views": 346,
+      "views": 353,
       "num_favorers": 32,
       "etsy_active": true,
       "added_at": "2026-10-16T17:12:22.208Z"
@@ -723,8 +723,8 @@ window.MICKNACK_PRODUCTS = {
       "url": "https://www.etsy.com/listing/4591313547/everyday-g23-astm-f136-titanium-gold",
       "description": "18G Everyday Gold Clicker Hoop ✨\n\nThe little gold hoop that does everything.\nClean, simple, and ridiculously easy to style, these hoops are made from G23 titanium listed by the manufacturer as meeting ASTM F136 implant-grade specifications, then finished in 18K gold PVD for that polished gold look.\n\nWear one alone for a minimal stack, layer several sizes together, or use them as the base for your favorite Micknack chains and removable charms.\n\nAvailable from a tiny 5 mm through 12 mm, giving you plenty of options for different piercing placements and ear anatomy.\n\nWhy G23 ASTM F136 Titanium?\nThe material that actually sits inside your piercing matters.\n✨ Implant-grade titanium: These hoops are made from G23 titanium manufactured to ASTM F136 specifications, a titanium alloy specification widely used for implant applications and quality body jewelry.\n✨ Nickel-conscious: Titanium is a popular option for people who want to avoid jewelry made from nickel-containing alloys.\n✨ Lightweight: Titanium is noticeably lighter than many traditional jewelry metals, making it especially nice for everyday ear stacks.\n✨ Corrosion resistant: Titanium has excellent resistance to corrosion and everyday moisture.\n✨ Comfortable hinged design: The smooth clicker closure eliminates traditional butterfly backs, loose balls, and separate pieces.\n✨ Easy styling: Wear them alone or add compatible chains and charms to completely change the look.\n\nAvailable Sizes\n5 mm • 6 mm • 7 mm • 8 mm • 10 mm • 11 mm • 12 mm\nAs a general styling guide:\n5–6 mm: Extra petite or very snug placements\n7–8 mm: Great for many lobe and helix placements\n10 mm: More room for larger placements\n11 mm: A popular starting point for a closer-fitting conch hoop\n12 mm: Great when you want a little more room around the conch\nFor conch piercings: I’d especially look at 11 mm and 12 mm. An 11 mm hoop may give a more fitted look, while 12 mm offers a little more clearance. Ear anatomy and piercing placement vary, so measurements are always the safest way to choose your fit.\n\nMaterials & Details\nG23 titanium\nASTM F136 implant-grade specification\n18K gold PVD finish\nHinged segment clicker closure\nAvailable in 5, 6, 7, 8, 10, 11 & 12 mm\nSmooth polished finish\nSold individually\n\nPerfect for\nLobe • Helix • Conch • Cartilage • Curated Ear Stacks • Chain & Charm Styling\nThe basic hoop your ear stack will keep finding excuses to use. ✨",
       "images": [
-        "https://i.etsystatic.com/67609393/r/il/e158b3/8645167936/il_fullxfull.8645167936_hbuv.jpg",
-        "https://i.etsystatic.com/67609393/r/il/bda76b/8645133202/il_fullxfull.8645133202_7t5g.jpg"
+        "https://i.etsystatic.com/67609393/r/il/bda76b/8645133202/il_fullxfull.8645133202_7t5g.jpg",
+        "https://i.etsystatic.com/67609393/r/il/e158b3/8645167936/il_fullxfull.8645167936_hbuv.jpg"
       ],
       "video": "",
       "tags": [
@@ -744,8 +744,8 @@ window.MICKNACK_PRODUCTS = {
       ],
       "quantity": 19,
       "created": "2026-10-08T17:47:55.000Z",
-      "views": 91,
-      "num_favorers": 9,
+      "views": 93,
+      "num_favorers": 10,
       "etsy_active": true,
       "added_at": "2026-10-08T19:10:48.816Z"
     },
@@ -913,7 +913,7 @@ window.MICKNACK_PRODUCTS = {
       ],
       "quantity": 3,
       "created": "2026-10-22T21:41:06.000Z",
-      "views": 11,
+      "views": 14,
       "num_favorers": 1,
       "etsy_active": true,
       "added_at": "2026-10-22T22:07:53.714Z"
@@ -1049,7 +1049,7 @@ window.MICKNACK_PRODUCTS = {
       ],
       "quantity": 3,
       "created": "2026-09-21T19:48:13.000Z",
-      "views": 196,
+      "views": 197,
       "num_favorers": 24,
       "etsy_active": true,
       "added_at": "2026-09-30T19:35:47.289Z"
@@ -1113,7 +1113,7 @@ window.MICKNACK_PRODUCTS = {
       ],
       "quantity": 5,
       "created": "2026-10-15T20:06:48.000Z",
-      "views": 53,
+      "views": 55,
       "num_favorers": 6,
       "etsy_active": true,
       "added_at": "2026-10-16T17:12:22.208Z"
@@ -1179,7 +1179,7 @@ window.MICKNACK_PRODUCTS = {
       ],
       "quantity": 1,
       "created": "2026-09-30T21:01:07.000Z",
-      "views": 48,
+      "views": 49,
       "num_favorers": 3,
       "etsy_active": true,
       "added_at": "2026-10-01T13:17:40.579Z"
@@ -1278,7 +1278,7 @@ window.MICKNACK_PRODUCTS = {
       ],
       "quantity": 3,
       "created": "2026-09-16T20:46:30.000Z",
-      "views": 205,
+      "views": 210,
       "num_favorers": 21,
       "etsy_active": true,
       "added_at": "2026-09-30T19:35:47.289Z"
@@ -1378,7 +1378,7 @@ window.MICKNACK_PRODUCTS = {
       ],
       "quantity": 5,
       "created": "2026-11-22T00:00:00.000Z",
-      "views": 22,
+      "views": 25,
       "num_favorers": 1,
       "etsy_active": true,
       "added_at": "2026-09-30T19:35:47.289Z"
@@ -1543,7 +1543,7 @@ window.MICKNACK_PRODUCTS = {
       ],
       "quantity": 1,
       "created": "2026-09-11T22:44:39.000Z",
-      "views": 32,
+      "views": 33,
       "num_favorers": 4,
       "etsy_active": true,
       "added_at": "2026-09-30T19:35:47.289Z"
@@ -1611,7 +1611,7 @@ window.MICKNACK_PRODUCTS = {
       ],
       "quantity": 1,
       "created": "2026-09-11T22:25:35.000Z",
-      "views": 56,
+      "views": 57,
       "num_favorers": 12,
       "etsy_active": true,
       "added_at": "2026-09-30T19:35:47.289Z"
@@ -1644,7 +1644,7 @@ window.MICKNACK_PRODUCTS = {
       ],
       "quantity": 2,
       "created": "2026-09-11T22:07:53.000Z",
-      "views": 76,
+      "views": 77,
       "num_favorers": 4,
       "etsy_active": true,
       "added_at": "2026-09-30T19:35:47.289Z"
@@ -1678,8 +1678,8 @@ window.MICKNACK_PRODUCTS = {
       ],
       "quantity": 1,
       "created": "2026-09-11T17:54:53.000Z",
-      "views": 244,
-      "num_favorers": 16,
+      "views": 247,
+      "num_favorers": 17,
       "etsy_active": true,
       "added_at": "2026-09-30T19:35:47.289Z"
     },
@@ -1778,7 +1778,7 @@ window.MICKNACK_PRODUCTS = {
       ],
       "quantity": 1,
       "created": "2026-09-03T19:48:22.000Z",
-      "views": 49,
+      "views": 54,
       "num_favorers": 5,
       "etsy_active": true,
       "added_at": "2026-09-30T19:35:47.289Z"
