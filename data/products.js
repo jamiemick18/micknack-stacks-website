@@ -2,8 +2,41 @@
 window.MICKNACK_PRODUCTS = {
   "shop_name": "MicknackStacks",
   "shop_url": "https://www.etsy.com/shop/MicknackStacks",
-  "synced_at": "2026-11-29T22:18:01.028Z",
+  "synced_at": "2026-11-29T22:28:19.055Z",
   "listings": [
+    {
+      "listing_id": "4628528680",
+      "title": "December 32mm Blue Ear Chain | Gold Earring Connector | Blue Stone & Gold Ball Dangles | Winter Ear Stack Jewelry | Curated Ear",
+      "price": "25.00",
+      "currency_code": "USD",
+      "url": "https://www.etsy.com/listing/4628528680/december-32mm-blue-ear-chain-gold",
+      "description": "December ❄️💙\n\nCold blue sparkle with one little touch of gold.\n\nwww.micknackstacks.com\n\nDecember is a delicate 32 mm gold ear chain featuring four vivid blue round stones with a tiny polished gold ball charm centered between them.\n\nThe blue has that crisp winter-sky feel, while the warm gold keeps the piece soft and wearable. Each stone hangs individually, giving the chain a little movement and plenty of sparkle without making it feel heavy.\n\nBright winter blue. Tiny golden detail. Very December.\n\nDetails:\n\n32 mm chain length\nFour round blue stones\nOne polished gold ball charm\nDelicate gold-tone chain\nIndividually dangling stones\nPetite, lightweight design\nChain connector only\n\nStyle it your way\n\nDecember was made for cool-weather stacks.\n\nDrape it between two compatible earrings, pair it with simple gold pieces, or work it into a blue-toned stack when you want that icy pop of color without going full snowflake.\n\nPerfect for:\nHelix-to-lobe styling • Double lobes • Blue ear stacks • Winter-inspired jewelry • Gold ear stacks • Curated ears\n\nCold skies. Blue sparkle. December. ❄️💙\n\nMicknack Stacks\nCurated ear jewelry with love from Colorado.",
+      "images": [
+        "https://i.etsystatic.com/67609393/r/il/15f395/8951060824/il_fullxfull.8951060824_5ywg.jpg"
+      ],
+      "video": "https://v.etsystatic.com/e/videos/22e3/960d0ae9-612f-4c6e-8bda-6d043708cdfa/vid_v1.mp4",
+      "tags": [
+        "earring chain",
+        "earring connector",
+        "ear chain connector",
+        "connecting chain",
+        "earring stack chain",
+        "flatback chain",
+        "threadless earring",
+        "ear stack jewelry",
+        "curated ear jewelry",
+        "gold earring chain",
+        "flatback earrings",
+        "piercing chain",
+        "ear piercing chain"
+      ],
+      "quantity": 5,
+      "created": "2026-11-29T22:21:45.000Z",
+      "views": 0,
+      "num_favorers": 0,
+      "etsy_active": true,
+      "added_at": "2026-11-29T22:28:19.055Z"
+    },
     {
       "listing_id": "4628507262",
       "title": "Free Rein Horse 18G Threadless Flatback Earring | G23 ASTM F136 Titanium | Tiny Gold Horse Stud | Equestrian Cartilage Jewelry",
