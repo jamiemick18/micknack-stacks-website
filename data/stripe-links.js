@@ -3,7 +3,7 @@
 // from test links on localhost only. Live links show everywhere.
 window.MICKNACK_STRIPE_LINKS = {
   "mode": "live",
-  "generated_at": "2026-11-29T22:16:37.695Z",
+  "generated_at": "2026-11-29T22:31:13.242Z",
   "links": {
     "4584458361": {
       "url": "https://buy.stripe.com/7sYeV66b7dTZf09dZGaZi1s",
@@ -794,6 +794,16 @@ window.MICKNACK_STRIPE_LINKS = {
       "link_id": "plink_1UhGOf680JvUCS8JQrxVTqem",
       "price_id": "price_1UhGOe680JvUCS8JwqgX8LLd",
       "product_id": "prod_VihoHOOC97op5F"
+    },
+    "4628528680": {
+      "url": "https://buy.stripe.com/7sY5kw0QN17df09aNuaZi2y",
+      "name": "December 32mm Blue Ear Chain | Gold Earring Connector | Blue Stone & Gold Ball Dangles | Winter Ear Stack Jewelry | Curated Ear",
+      "price": "25.00",
+      "shipping_cents": 500,
+      "config": 2,
+      "link_id": "plink_1UhGcn680JvUCS8JmoX7X7oa",
+      "price_id": "price_1UhGcm680JvUCS8J5wLtjqfA",
+      "product_id": "prod_Vii23tbzeSxedv"
     }
   }
 };
