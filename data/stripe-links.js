@@ -3,7 +3,7 @@
 // from test links on localhost only. Live links show everywhere.
 window.MICKNACK_STRIPE_LINKS = {
   "mode": "live",
-  "generated_at": "2026-11-22T23:28:25.279Z",
+  "generated_at": "2026-11-29T01:27:19.339Z",
   "links": {
     "4584458361": {
       "url": "https://buy.stripe.com/7sYeV66b7dTZf09dZGaZi1s",
@@ -496,14 +496,14 @@ window.MICKNACK_STRIPE_LINKS = {
       "name": "Clementine CZ Earring Connector Chain | 40mm Dainty Gold Ear Chain | Gemstone Dangle Chain | Ear Stack Accessory"
     },
     "4601338080": {
-      "url": "https://buy.stripe.com/9B65kw9njdTZ8BLbRyaZi1t",
-      "price": "30.00",
+      "url": "https://buy.stripe.com/eVq6oA9nj4jp9FPcVCaZi2r",
+      "name": "Hot Mess Pink  Corundum Stone Ear Chain | 18K Gold PVD Earring Connector | Hot Pink Marquise Dangle | Dainty Cartilage Chain Jewelry",
+      "price": "25.00",
       "shipping_cents": 500,
       "config": 2,
-      "link_id": "plink_1UTlqG680JvUCS8JJjU9tIAD",
-      "price_id": "price_1UTlqG680JvUCS8JynUGn6EU",
-      "product_id": "prod_VUlNje8KBl7QaQ",
-      "name": "Hot Mess Pink  Corundum Stone Ear Chain | 18K Gold PVD Earring Connector | Hot Pink Marquise Dangle | Dainty Cartilage Chain Jewelry"
+      "link_id": "plink_1Ugwte680JvUCS8JNpYW8vbR",
+      "price_id": "price_1Ugwte680JvUCS8JyVDHrN5R",
+      "product_id": "prod_ViNearbBNGLrYA"
     },
     "4601327168": {
       "url": "https://buy.stripe.com/fZu00cgPLeY3cS12gYaZi1u",
@@ -734,6 +734,16 @@ window.MICKNACK_STRIPE_LINKS = {
       "link_id": "plink_1UekBH680JvUCS8JrXRHxRpI",
       "price_id": "price_1UekBH680JvUCS8JBEclQ67t",
       "product_id": "prod_Vg6ONiNz5zPFE4"
+    },
+    "test-purchase": {
+      "url": "https://buy.stripe.com/bJe5kw1UReY35pz6xeaZi2q",
+      "name": "Test Purchase",
+      "price": "0.01",
+      "shipping_cents": 500,
+      "config": 2,
+      "link_id": "plink_1Ugwtd680JvUCS8JcxirseO1",
+      "price_id": "price_1Ugwtc680JvUCS8Jwzn7JmKl",
+      "product_id": "prod_ViNeA7KifMIGR4"
     }
   }
 };
