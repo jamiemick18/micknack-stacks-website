@@ -365,6 +365,9 @@ export function page() {
       <a class="door out" href="https://dash.cloudflare.com/?to=/:account/workers/services/view/micknack-checkout" target="_blank" rel="noopener">
         <b>Cloudflare &#8599;</b><span>The checkout worker and its logs</span>
       </a>
+      <a class="door out" href="https://dashboard.mailerlite.com/subscribers" target="_blank" rel="noopener">
+        <b>MailerLite &#8599;</b><span>The subscriber list and the welcome email</span>
+      </a>
       <a class="door out" href="https://micknackstacks.com" target="_blank" rel="noopener">
         <b>Your shop &#8599;</b><span>See it the way a customer does</span>
       </a>
