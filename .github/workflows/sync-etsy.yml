@@ -81,6 +81,13 @@ jobs:
       - name: Build the sitemap
         run: node scripts/build-sitemap.js
 
+      # The product feed Pinterest reads to build and update a Product Pin for
+      # every piece. Same reason it comes after the share pages as the sitemap:
+      # it only lists a piece that has a /p/<id>.html page to send clicks to.
+      # Links point at micknackstacks.com, never Etsy.
+      - name: Build the Pinterest feed
+        run: node scripts/build-pinterest-feed.js
+
       # A piece listed on Etsy arrives here with no way to buy it until a
       # Stripe price exists for it, which used to mean someone running this
       # by hand and four pieces sitting there unsellable until they did.
@@ -123,7 +130,7 @@ jobs:
           #
           # The private files (stock counts, which orders have gone out) are
           # gitignored, so this cannot publish them.
-          git add -A data p sitemap.xml index.html
+          git add -A data p sitemap.xml index.html pinterest-feed.csv
           if git diff --cached --quiet; then
             echo "No listing changes — nothing to commit."
           else
