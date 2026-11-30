@@ -9,7 +9,7 @@
 // Stock counts the PIECE, not each option: choosing 6 mm or 8 mm draws on the
 // same count. All options of a piece share its price.
 //
-// Last read from Etsy: 2026-11-29T23:50:14.766Z
+// Last read from Etsy: 2026-11-30T07:11:01.672Z
 
 window.MICKNACK_VARIATIONS = {
   // Free Rein Horse 18G Threadless Flatback Earring | G23 ASTM F

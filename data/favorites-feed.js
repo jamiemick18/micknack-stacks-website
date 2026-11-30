@@ -4,54 +4,6 @@
 window.MICKNACK_FAVORITES = {
  "events": [
   {
-   "id": "4596333038",
-   "title": "Golden Hour Ear Chain | Champagne & Clear CZ Earring Connector | Gold Cartilage Chain | Dainty Curated Ear Jewelry",
-   "image": "https://i.etsystatic.com/67609393/r/il/7af1d9/8685010060/il_fullxfull.8685010060_6un0.jpg",
-   "gained": 1,
-   "total": 15,
-   "at": "2026-10-31T00:34:52.928Z"
-  },
-  {
-   "id": "4577301519",
-   "title": "Purple Problem Triple Ear Chain | 18K PVD Gold Drape Chain | Amethyst & Clear CZ Connector | Curated Ear Jewelry",
-   "image": "https://i.etsystatic.com/67609393/r/il/76221a/8538576258/il_fullxfull.8538576258_aqwo.jpg",
-   "gained": 1,
-   "total": 5,
-   "at": "2026-10-31T00:34:52.928Z"
-  },
-  {
-   "id": "4566277207",
-   "title": "Pear CZ Earring Connector Chain | 33mm Dainty Gold Ear Chain | Double Gemstone Dangle Chain | 2mm Jewelry Chain | Ear Stack Accessory",
-   "image": "https://i.etsystatic.com/67609393/r/il/f5e586/8477015756/il_fullxfull.8477015756_phwu.jpg",
-   "gained": 1,
-   "total": 3,
-   "at": "2026-10-31T06:48:36.908Z"
-  },
-  {
-   "id": "4576742876",
-   "title": "Alpenglow Ear Chain | 30mm Gold Connector Chain | 4mm Amethyst CZ Dangles | Dainty Draped Ear Stack Jewelry",
-   "image": "https://i.etsystatic.com/67609393/r/il/af4b6c/8534298038/il_fullxfull.8534298038_jq78.jpg",
-   "gained": 1,
-   "total": 14,
-   "at": "2026-10-31T06:48:36.908Z"
-  },
-  {
-   "id": "4574696395",
-   "title": "Midnight Amethyst Ear Chain Connector | Purple Synthetic Corundum Sapphire Dangle Chain | Dainty Gold Earring Chain | Ear Stack Jewelry",
-   "image": "https://i.etsystatic.com/67609393/r/il/44be7f/8567054973/il_fullxfull.8567054973_ftoj.jpg",
-   "gained": 1,
-   "total": 1,
-   "at": "2026-10-31T06:48:36.908Z"
-  },
-  {
-   "id": "4571571883",
-   "title": "Sprinkle Chain | 3×5mm Pear CZ Ear Connector Chain | 2mm Dainty Gold Earring Chain | Helix Conch Lobe Ear Stack Jewelry",
-   "image": "https://i.etsystatic.com/67609393/r/il/b6fe06/8496164574/il_fullxfull.8496164574_o4lp.jpg",
-   "gained": 1,
-   "total": 6,
-   "at": "2026-10-31T06:48:36.908Z"
-  },
-  {
    "id": "4601338080",
    "title": "Hot Mess Pink  Corundum Stone Ear Chain | 18K Gold PVD Earring Connector | Hot Pink Marquise Dangle | Dainty Cartilage Chain Jewelry",
    "image": "https://i.etsystatic.com/67609393/r/il/d0159d/8773871911/il_fullxfull.8773871911_5ixs.jpg",
@@ -1602,7 +1554,15 @@ window.MICKNACK_FAVORITES = {
    "gained": 1,
    "total": 6,
    "at": "2026-11-29T22:08:51.464Z"
+  },
+  {
+   "id": "4596333038",
+   "title": "Golden Hour Ear Chain | Champagne & Clear CZ Earring Connector | Gold Cartilage Chain | Dainty Curated Ear Jewelry",
+   "image": "https://i.etsystatic.com/67609393/r/il/7af1d9/8685010060/il_fullxfull.8685010060_6un0.jpg",
+   "gained": 1,
+   "total": 33,
+   "at": "2026-11-30T07:11:01.672Z"
   }
  ],
- "updated_at": "2026-11-29T23:50:14.766Z"
+ "updated_at": "2026-11-30T07:11:01.672Z"
 };
