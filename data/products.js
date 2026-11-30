@@ -2,8 +2,43 @@
 window.MICKNACK_PRODUCTS = {
   "shop_name": "MicknackStacks",
   "shop_url": "https://www.etsy.com/shop/MicknackStacks",
-  "synced_at": "2026-11-30T07:11:01.672Z",
+  "synced_at": "2026-11-30T20:59:04.668Z",
   "listings": [
+    {
+      "listing_id": "4579868601",
+      "title": "Unicorn Chaos Labret to Earring Connector | ASTM F136 G23 Titanium Flatback | AB Stone Ear Chain | Gold Cartilage Connecto",
+      "price": "25.00",
+      "currency_code": "USD",
+      "url": "https://www.etsy.com/listing/4579868601/unicorn-chaos-labret-to-earring",
+      "description": "Unicorn Chaos 🦄✨\n\nTiny rainbows. Maximum ear-stack refraction chaos.\n\nUnicorn Chaos is a playful labret-to-earring connector featuring a delicate 30 mm 18k PVD gold chain and five 3 mm AB stones that flash pink, blue, lavender, and gold depending on the light.\n\nIt’s sparkly, a little magical, and just chaotic enough to make your stack way more fun. Perfect for anyone who likes their jewelry cute, flashy, and impossible to ignore.\n\nWhy you’ll love it:\n30 mm dainty connector chain\nFive 3 mm AB sparkling stones\nIridescent rainbow flash in different lighting\nLabret-to-earring connector design\nAdds movement, texture, and shimmer to your stack\n\nPlayful, colorful, and easy to style\nPerfect for curated ears that need a little extra chaos\n\nWhy the G23 Titanium Labret?\nThe included flatback post is made from ASTM F136 G23 titanium, chosen for its lightweight feel and popularity in body jewelry.\n✨ Lightweight comfort: Titanium is much lighter than many traditional jewelry metals, helping it feel comfortable for everyday wear.\n✨ Popular for sensitive ears: G23 titanium is a go-to choice for people who are mindful about the materials sitting inside the piercing channel.\n✨ Corrosion resistant: Titanium holds up well against moisture and regular wear.\n✨ Smooth flatback design: The flat disk sits comfortably against the back of the piercing without the bulk of a traditional butterfly backing.\n✨ Threadless pushpin style: No exposed external threads pass through the piercing channel during insertion, helping keep the jewelry smooth and easy to wear.\n\nMaterials\nFlatback labret post: G23 titanium\nFinish: 18K Gold PVD\n30 mm gold-tone chain\nFive 3 mm AB stones\nThreadless / pushpin labret\nLabret-to-earring connector design\n\nPerfect for\nHelix-to-lobe styling • Cartilage-to-hoop styling • Curated ear stacks • Colorful chain looks • Statement stacks\n\nCute, chaotic, and catching rainbows from every angle. 🦄✨",
+      "images": [
+        "https://i.etsystatic.com/67609393/r/il/8841bd/8557802610/il_fullxfull.8557802610_oea8.jpg",
+        "https://i.etsystatic.com/67609393/r/il/56c92a/8605662947/il_fullxfull.8605662947_tovz.jpg",
+        "https://i.etsystatic.com/67609393/r/il/3a6072/8557802612/il_fullxfull.8557802612_9huu.jpg"
+      ],
+      "video": "",
+      "tags": [
+        "earring connector",
+        "earring chain",
+        "earring stack",
+        "ear stack jewelry",
+        "chain earring",
+        "piercing chain",
+        "ASTM F136",
+        "G23 Titanium",
+        "Flatback",
+        "G23",
+        "CZ Earring",
+        "Threadless Flatback",
+        "Pushpin"
+      ],
+      "quantity": 1,
+      "created": "2026-09-21T19:48:13.000Z",
+      "views": 198,
+      "num_favorers": 24,
+      "etsy_active": true,
+      "added_at": "2026-09-30T19:35:47.289Z"
+    },
     {
       "listing_id": "4628528680",
       "title": "December 32mm Blue Ear Chain | Gold Earring Connector | Blue Stone & Gold Ball Dangles | Winter Ear Stack Jewelry | Curated Ear",
@@ -478,7 +513,7 @@ window.MICKNACK_PRODUCTS = {
       "quantity": 4,
       "created": "2026-11-11T18:55:30.000Z",
       "views": 45,
-      "num_favorers": 3,
+      "num_favorers": 4,
       "etsy_active": true,
       "added_at": "2026-11-12T01:24:08.882Z"
     },
@@ -1066,7 +1101,7 @@ window.MICKNACK_PRODUCTS = {
         "tarnish resistant jewelry",
         "multiple piercings"
       ],
-      "quantity": 1,
+      "quantity": 3,
       "created": "2026-10-15T22:11:01.000Z",
       "views": 360,
       "num_favorers": 33,
@@ -1376,41 +1411,6 @@ window.MICKNACK_PRODUCTS = {
       "num_favorers": 1,
       "etsy_active": true,
       "added_at": "2026-10-22T21:34:24.555Z"
-    },
-    {
-      "listing_id": "4579868601",
-      "title": "Unicorn Chaos Labret to Earring Connector | ASTM F136 G23 Titanium Flatback | AB Stone Ear Chain | Gold Cartilage Connecto",
-      "price": "25.00",
-      "currency_code": "USD",
-      "url": "https://www.etsy.com/listing/4579868601/unicorn-chaos-labret-to-earring",
-      "description": "Unicorn Chaos 🦄✨\n\nTiny rainbows. Maximum ear-stack refraction chaos.\n\nUnicorn Chaos is a playful labret-to-earring connector featuring a delicate 30 mm 18k PVD gold chain and five 3 mm AB stones that flash pink, blue, lavender, and gold depending on the light.\n\nIt’s sparkly, a little magical, and just chaotic enough to make your stack way more fun. Perfect for anyone who likes their jewelry cute, flashy, and impossible to ignore.\n\nWhy you’ll love it:\n30 mm dainty connector chain\nFive 3 mm AB sparkling stones\nIridescent rainbow flash in different lighting\nLabret-to-earring connector design\nAdds movement, texture, and shimmer to your stack\n\nPlayful, colorful, and easy to style\nPerfect for curated ears that need a little extra chaos\n\nWhy the G23 Titanium Labret?\nThe included flatback post is made from ASTM F136 G23 titanium, chosen for its lightweight feel and popularity in body jewelry.\n✨ Lightweight comfort: Titanium is much lighter than many traditional jewelry metals, helping it feel comfortable for everyday wear.\n✨ Popular for sensitive ears: G23 titanium is a go-to choice for people who are mindful about the materials sitting inside the piercing channel.\n✨ Corrosion resistant: Titanium holds up well against moisture and regular wear.\n✨ Smooth flatback design: The flat disk sits comfortably against the back of the piercing without the bulk of a traditional butterfly backing.\n✨ Threadless pushpin style: No exposed external threads pass through the piercing channel during insertion, helping keep the jewelry smooth and easy to wear.\n\nMaterials\nFlatback labret post: G23 titanium\nFinish: 18K Gold PVD\n30 mm gold-tone chain\nFive 3 mm AB stones\nThreadless / pushpin labret\nLabret-to-earring connector design\n\nPerfect for\nHelix-to-lobe styling • Cartilage-to-hoop styling • Curated ear stacks • Colorful chain looks • Statement stacks\n\nCute, chaotic, and catching rainbows from every angle. 🦄✨",
-      "images": [
-        "https://i.etsystatic.com/67609393/r/il/8841bd/8557802610/il_fullxfull.8557802610_oea8.jpg",
-        "https://i.etsystatic.com/67609393/r/il/56c92a/8605662947/il_fullxfull.8605662947_tovz.jpg",
-        "https://i.etsystatic.com/67609393/r/il/3a6072/8557802612/il_fullxfull.8557802612_9huu.jpg"
-      ],
-      "video": "",
-      "tags": [
-        "earring connector",
-        "earring chain",
-        "earring stack",
-        "ear stack jewelry",
-        "chain earring",
-        "piercing chain",
-        "ASTM F136",
-        "G23 Titanium",
-        "Flatback",
-        "G23",
-        "CZ Earring",
-        "Threadless Flatback",
-        "Pushpin"
-      ],
-      "quantity": 3,
-      "created": "2026-09-21T19:48:13.000Z",
-      "views": 198,
-      "num_favorers": 24,
-      "etsy_active": true,
-      "added_at": "2026-09-30T19:35:47.289Z"
     },
     {
       "listing_id": "4599690242",

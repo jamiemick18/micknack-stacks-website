@@ -4,22 +4,6 @@
 window.MICKNACK_FAVORITES = {
  "events": [
   {
-   "id": "4601338080",
-   "title": "Hot Mess Pink  Corundum Stone Ear Chain | 18K Gold PVD Earring Connector | Hot Pink Marquise Dangle | Dainty Cartilage Chain Jewelry",
-   "image": "https://i.etsystatic.com/67609393/r/il/d0159d/8773871911/il_fullxfull.8773871911_5ixs.jpg",
-   "gained": 1,
-   "total": 2,
-   "at": "2026-10-31T18:22:58.434Z"
-  },
-  {
-   "id": "4571571883",
-   "title": "Sprinkle Chain | 3×5mm Pear CZ Ear Connector Chain | 2mm Dainty Gold Earring Chain | Helix Conch Lobe Ear Stack Jewelry",
-   "image": "https://i.etsystatic.com/67609393/r/il/b6fe06/8496164574/il_fullxfull.8496164574_o4lp.jpg",
-   "gained": 1,
-   "total": 7,
-   "at": "2026-10-31T18:22:58.434Z"
-  },
-  {
    "id": "4571494427",
    "title": "Drizzle Chain Ear Connector | 5A CZ Raindrop Earring Chain | Dainty Gold Ear Chain | Ear Stack Jewelry",
    "image": "https://i.etsystatic.com/67609393/r/il/51e709/8495611182/il_fullxfull.8495611182_5rxg.jpg",
@@ -1562,7 +1546,15 @@ window.MICKNACK_FAVORITES = {
    "gained": 1,
    "total": 33,
    "at": "2026-11-30T07:11:01.672Z"
+  },
+  {
+   "id": "4615037352",
+   "title": "Moonlit Mischief Moonstone AB Ear Chain | 40mm 18K Gold Plated Chain | 6 Iridescent CZ Earring Connector | Curated Ear Jewelry",
+   "image": "https://i.etsystatic.com/67609393/r/il/c64912/8839526634/il_fullxfull.8839526634_6ji8.jpg",
+   "gained": 1,
+   "total": 4,
+   "at": "2026-11-30T20:59:04.668Z"
   }
  ],
- "updated_at": "2026-11-30T07:11:01.672Z"
+ "updated_at": "2026-11-30T20:59:04.668Z"
 };

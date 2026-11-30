@@ -9,9 +9,11 @@
 // Stock counts the PIECE, not each option: choosing 6 mm or 8 mm draws on the
 // same count. All options of a piece share its price.
 //
-// Last read from Etsy: 2026-11-30T07:11:01.672Z
+// Last read from Etsy: 2026-11-30T20:59:04.668Z
 
 window.MICKNACK_VARIATIONS = {
+  // Unicorn Chaos Labret to Earring Connector | ASTM F136 G23 Ti
+  "4579868601": [{ name: "Post Length", options: ["6 mm", "8 mm"] }],
   // Free Rein Horse 18G Threadless Flatback Earring | G23 ASTM F
   "4628507262": [{ name: "Post Length", options: ["6 mm", "8 mm"] }],
   // Snow Bunnies Gold Snowflake Threadless Flatback | Clear CZ G
@@ -50,8 +52,6 @@ window.MICKNACK_VARIATIONS = {
   "4599803201": [{ name: "Post Length", options: ["6 mm", "8 mm"] }],
   // Everyday 18g G23 ASTM F136 Titanium Gold Clicker Hoop | 18K 
   "4591313547": [{ name: "Hoop Diameter", options: ["5 mm", "6 mm", "7 mm", "8 mm", "10 mm", "11 mm", "12 mm"] }],
-  // Unicorn Chaos Labret to Earring Connector | ASTM F136 G23 Ti
-  "4579868601": [{ name: "Post Length", options: ["6 mm", "8 mm"] }],
   // Soft Spark G23 Titanium Labret to Sterling Silver Ear Chain 
   "4599690242": [{ name: "Post Length", options: ["6 mm", "8 mm"] }, { name: "Stone Color", options: ["Baby Pink CZ", "Lavendar CZ", "Crystal Clear CZ"] }],
   // Prism Spell Double Draped Ear Chain | ASTM F136 G23 Titanium
