@@ -2,7 +2,7 @@
 window.MICKNACK_PRODUCTS = {
   "shop_name": "MicknackStacks",
   "shop_url": "https://www.etsy.com/shop/MicknackStacks",
-  "synced_at": "2026-12-01T09:51:57.474Z",
+  "synced_at": "2026-12-01T23:17:25.925Z",
   "listings": [
     {
       "listing_id": "4579868601",
@@ -518,40 +518,6 @@ window.MICKNACK_PRODUCTS = {
       "added_at": "2026-11-12T01:24:08.882Z"
     },
     {
-      "listing_id": "4573616908",
-      "title": "Little Orbit Threadless Flatback Earring | Gold Celestial Cartilage Stud | ASTM F136 G23 Implant Grade Titanium  | Dainty CZ Helix Jewelry",
-      "price": "16.99",
-      "currency_code": "USD",
-      "url": "https://www.etsy.com/listing/4573616908/little-orbit-threadless-flatback-earring",
-      "description": "A tiny little universe for your ear stack.\n\nLittle Orbit features a polished gold center surrounded by a curved cluster of four sparkling CZ stones, creating the look of tiny stars orbiting around their own little golden planet.\n\nPetite, playful, and beautifully minimal, this piece adds just enough celestial sparkle to make your stack interesting without taking over.\n\nWhy you’ll love it\nPetite celestial-inspired design\nPolished gold center\nFour sparkling CZ accents\nDainty, minimal silhouette\nEasy to mix into curated ear stacks\nPerfect for everyday wear\n\nWhy ASTM F136 G23 titanium?\n\n✨ More piercing-friendly: Implant-grade titanium is widely used in professional body jewelry and is a popular choice for people who are sensitive to many traditional jewelry metals.\n\n✨ Nickel-conscious: Titanium is especially popular for those concerned about nickel sensitivity.\n\n✨ Lightweight: Titanium is naturally lightweight, making it comfortable for everyday wear and especially nice for cartilage piercings.\n\n✨ Smooth flatback comfort: No traditional butterfly backing poking behind your ear. The flat disk sits comfortably against the back of the piercing for a smooth, low-profile fit.\n\n✨ Threadless design: The pushpin-style top means there are no external screw threads traveling through the piercing channel during insertion.\n\nMaterials\nImplant-grade titanium\nFinish: Gold PVD\nFour clear CZ stones\nThreadless / pushpin design\nFlatback labret style\nPost Length Options\n6 mm for a more snug fit\n8 mm for a little extra room\n\nBecause everyone’s anatomy and piercing placement are different, the best post length will vary.\n\nPerfect for\n\nHelix • Flat • Lobe • Tragus • Cartilage • Curated Ear Stacks\n\nTiny orbit. Little sparkle. Big ear-stack energy. ✨\n\nMicknack Stacks\nCurated ear jewelry with love from Colorado.",
-      "images": [
-        "https://i.etsystatic.com/67609393/r/il/12b397/8558847219/il_fullxfull.8558847219_78so.jpg",
-        "https://i.etsystatic.com/67609393/r/il/a10d00/8558847061/il_fullxfull.8558847061_siin.jpg"
-      ],
-      "video": "",
-      "tags": [
-        "threadless earring",
-        "push pin earring",
-        "titanium labret",
-        "flatback earring",
-        "cartilage earring",
-        "tragus earring",
-        "hidden helix",
-        "cosmic earring",
-        "star earring",
-        "barely there earring",
-        "minimal flatback",
-        "dainty flatback",
-        "simple ear stack"
-      ],
-      "quantity": 1,
-      "created": "2026-09-11T22:21:13.000Z",
-      "views": 255,
-      "num_favorers": 27,
-      "etsy_active": true,
-      "added_at": "2026-09-30T19:35:47.289Z"
-    },
-    {
       "listing_id": "4584458361",
       "title": "Checkered Black & Clear CZ Ear Chain | 30mm Gold Connector Chain | ASTM F136 Titanium Labret Option | 6mm or 8mm Flatback",
       "price": "25.00",
@@ -891,7 +857,7 @@ window.MICKNACK_PRODUCTS = {
       "quantity": 3,
       "created": "2026-11-09T23:42:00.000Z",
       "views": 81,
-      "num_favorers": 8,
+      "num_favorers": 9,
       "etsy_active": true,
       "added_at": "2026-11-10T01:55:33.616Z"
     },
@@ -2149,6 +2115,42 @@ window.MICKNACK_PRODUCTS = {
       "num_favorers": 6,
       "etsy_active": true,
       "added_at": "2026-09-30T19:35:47.289Z"
+    },
+    {
+      "listing_id": "4573616908",
+      "title": "Little Orbit Threadless Flatback Earring | Gold Celestial Cartilage Stud | ASTM F136 G23 Implant Grade Titanium  | Dainty CZ Helix Jewelry",
+      "price": "16.99",
+      "currency_code": "USD",
+      "url": "https://www.etsy.com/listing/4573616908/little-orbit-threadless-flatback-earring",
+      "description": "A tiny little universe for your ear stack.\n\nLittle Orbit features a polished gold center surrounded by a curved cluster of four sparkling CZ stones, creating the look of tiny stars orbiting around their own little golden planet.\n\nPetite, playful, and beautifully minimal, this piece adds just enough celestial sparkle to make your stack interesting without taking over.\n\nWhy you’ll love it\nPetite celestial-inspired design\nPolished gold center\nFour sparkling CZ accents\nDainty, minimal silhouette\nEasy to mix into curated ear stacks\nPerfect for everyday wear\n\nWhy ASTM F136 G23 titanium?\n\n✨ More piercing-friendly: Implant-grade titanium is widely used in professional body jewelry and is a popular choice for people who are sensitive to many traditional jewelry metals.\n\n✨ Nickel-conscious: Titanium is especially popular for those concerned about nickel sensitivity.\n\n✨ Lightweight: Titanium is naturally lightweight, making it comfortable for everyday wear and especially nice for cartilage piercings.\n\n✨ Smooth flatback comfort: No traditional butterfly backing poking behind your ear. The flat disk sits comfortably against the back of the piercing for a smooth, low-profile fit.\n\n✨ Threadless design: The pushpin-style top means there are no external screw threads traveling through the piercing channel during insertion.\n\nMaterials\nImplant-grade titanium\nFinish: Gold PVD\nFour clear CZ stones\nThreadless / pushpin design\nFlatback labret style\nPost Length Options\n6 mm for a more snug fit\n8 mm for a little extra room\n\nBecause everyone’s anatomy and piercing placement are different, the best post length will vary.\n\nPerfect for\n\nHelix • Flat • Lobe • Tragus • Cartilage • Curated Ear Stacks\n\nTiny orbit. Little sparkle. Big ear-stack energy. ✨\n\nMicknack Stacks\nCurated ear jewelry with love from Colorado.",
+      "images": [
+        "https://i.etsystatic.com/67609393/r/il/12b397/8558847219/il_fullxfull.8558847219_78so.jpg",
+        "https://i.etsystatic.com/67609393/r/il/a10d00/8558847061/il_fullxfull.8558847061_siin.jpg"
+      ],
+      "video": "",
+      "tags": [
+        "threadless earring",
+        "push pin earring",
+        "titanium labret",
+        "flatback earring",
+        "cartilage earring",
+        "tragus earring",
+        "hidden helix",
+        "cosmic earring",
+        "star earring",
+        "barely there earring",
+        "minimal flatback",
+        "dainty flatback",
+        "simple ear stack"
+      ],
+      "quantity": 0,
+      "created": "2026-09-11T22:21:13.000Z",
+      "views": 255,
+      "num_favorers": 27,
+      "etsy_active": false,
+      "added_at": "2026-09-30T19:35:47.289Z",
+      "etsy_state": "sold_out",
+      "left_etsy_at": "2026-12-01T23:17:25.925Z"
     },
     {
       "listing_id": "4575212975",

@@ -4,30 +4,6 @@
 window.MICKNACK_FAVORITES = {
  "events": [
   {
-   "id": "4579868601",
-   "title": "Unicorn Chaos Labret to Earring Connector | ASTM F136 G23 Titanium Flatback | AB Stone Ear Chain | Gold Cartilage Connecto",
-   "image": "https://i.etsystatic.com/67609393/r/il/8841bd/8557802610/il_fullxfull.8557802610_oea8.jpg",
-   "gained": 1,
-   "total": 16,
-   "at": "2026-11-01T16:40:18.454Z"
-  },
-  {
-   "id": "4568279074",
-   "title": "Double Dewdrop, 30mm earring connector with 2 CZ stones, minimal styled chain 2mm",
-   "image": "https://i.etsystatic.com/67609393/r/il/0ef10e/8520941987/il_fullxfull.8520941987_qdsu.jpg",
-   "gained": 1,
-   "total": 6,
-   "at": "2026-11-01T21:01:10.296Z"
-  },
-  {
-   "id": "4599803201",
-   "title": "Green With Envy G23 Titanium Labret to Ear GOLD Filled Chain | ASTM F136 Threadless Connector | 40mm Emerald Green CZ Dangle",
-   "image": "https://i.etsystatic.com/67609393/r/il/9ca196/8714086152/il_fullxfull.8714086152_8ky9.jpg",
-   "gained": 1,
-   "total": 4,
-   "at": "2026-11-01T21:35:27.262Z"
-  },
-  {
    "id": "4601282092",
    "title": "Lavendar CZ Earring Connector Chain | 40mm Dainty Gold Ear Chain | Gemstone Dangle Chain | Ear Stack Accessory",
    "image": "https://i.etsystatic.com/67609393/r/il/6e7507/8773404145/il_fullxfull.8773404145_5r4b.jpg",
@@ -1538,7 +1514,15 @@ window.MICKNACK_FAVORITES = {
    "gained": 1,
    "total": 26,
    "at": "2026-12-01T09:51:57.474Z"
+  },
+  {
+   "id": "4613628567",
+   "title": "Tiny Hummingbird Threadless Flatback Earring | 18G - G23 ASTM F136 Titanium | Dainty CZ Cartilage Stud | 6mm 8mm",
+   "image": "https://i.etsystatic.com/67609393/r/il/4df252/8875945257/il_fullxfull.8875945257_tj6f.jpg",
+   "gained": 1,
+   "total": 9,
+   "at": "2026-12-01T23:17:25.925Z"
   }
  ],
- "updated_at": "2026-12-01T09:51:57.474Z"
+ "updated_at": "2026-12-01T23:17:25.925Z"
 };

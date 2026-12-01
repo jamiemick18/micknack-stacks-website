@@ -9,7 +9,7 @@
 // Stock counts the PIECE, not each option: choosing 6 mm or 8 mm draws on the
 // same count. All options of a piece share its price.
 //
-// Last read from Etsy: 2026-12-01T09:51:57.474Z
+// Last read from Etsy: 2026-12-01T23:17:25.925Z
 
 window.MICKNACK_VARIATIONS = {
   // Unicorn Chaos Labret to Earring Connector | ASTM F136 G23 Ti
@@ -28,8 +28,6 @@ window.MICKNACK_VARIATIONS = {
   "4628462874": [{ name: "Post Length", options: ["8 mm", "6 mm"] }],
   // Love Bug Threadless Flatback Earring | Tiny Heart CZ Titaniu
   "4615880970": [{ name: "Post Length", options: ["8 mm", "6 mm"] }, { name: "Primary color", options: ["Titanium Silver", "18K Gold Plated"] }],
-  // Little Orbit Threadless Flatback Earring | Gold Celestial Ca
-  "4573616908": [{ name: "Post Length", options: ["6 mm", "8 mm"] }],
   // Checkered Black & Clear CZ Ear Chain | 30mm Gold Connector C
   "4584458361": [{ name: "Post Length", options: ["6 mm", "8 mm"] }],
   // The Maddix, Pink Ear Chain with Titanium Labret | Corundum &

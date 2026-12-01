@@ -6,7 +6,7 @@
 // put corrections in data/category-overrides.json, which wins over the
 // titles and survives the next sync.
 //
-// Last worked out: 2026-12-01T09:51:57.474Z
+// Last worked out: 2026-12-01T23:17:25.925Z
 
 window.MICKNACK_CATEGORIES = [
   {
@@ -38,7 +38,6 @@ window.MICKNACK_CATEGORY_OF = {
   "4601255929": "chains",
   "4615880970": "studs",
   "4615037352": "chains",
-  "4573616908": "studs",
   "4584458361": "chains",
   "4616052816": "chains",
   "4616034803": "chains",
@@ -86,6 +85,7 @@ window.MICKNACK_CATEGORY_OF = {
   "4573443165": "studs",
   "4573438832": "studs",
   "4568279074": "chains",
+  "4573616908": "studs",
   "4575212975": "hoops",
   "4576665382": "chains",
   "4573613361": "studs",
