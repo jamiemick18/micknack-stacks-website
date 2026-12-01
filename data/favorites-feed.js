@@ -4,46 +4,6 @@
 window.MICKNACK_FAVORITES = {
  "events": [
   {
-   "id": "4571494427",
-   "title": "Drizzle Chain Ear Connector | 5A CZ Raindrop Earring Chain | Dainty Gold Ear Chain | Ear Stack Jewelry",
-   "image": "https://i.etsystatic.com/67609393/r/il/51e709/8495611182/il_fullxfull.8495611182_5rxg.jpg",
-   "gained": 1,
-   "total": 7,
-   "at": "2026-10-31T22:22:10.028Z"
-  },
-  {
-   "id": "4573481130",
-   "title": "Mini Chic Dangle Threadless Flatback Earring | Dainty Gold Drop Earring | Titanium Labret Post | Minimal Cartilage Jewelry",
-   "image": "https://i.etsystatic.com/67609393/r/il/8bff0f/8510003008/il_fullxfull.8510003008_755c.jpg",
-   "gained": 1,
-   "total": 3,
-   "at": "2026-10-31T22:22:10.028Z"
-  },
-  {
-   "id": "4574722466",
-   "title": "Pink Poppies 18K Gold-Plated Ear Chain | Pink Synthetic Corundum Sapphire Connector Chain | Dainty Gold Ear Stack Jewelry",
-   "image": "https://i.etsystatic.com/67609393/r/il/b9c543/8519229418/il_fullxfull.8519229418_4nel.jpg",
-   "gained": 1,
-   "total": 17,
-   "at": "2026-11-01T09:06:33.328Z"
-  },
-  {
-   "id": "4581913102",
-   "title": "Prism Spell Double Draped Ear Chain | ASTM F136 G23 Titanium Flatback | Gold Labret to Earring Connector | Iridescent AB CZ Jewelry",
-   "image": "https://i.etsystatic.com/67609393/r/il/1b4eef/8573018016/il_fullxfull.8573018016_osqk.jpg",
-   "gained": 1,
-   "total": 1,
-   "at": "2026-11-01T09:06:33.328Z"
-  },
-  {
-   "id": "4573438832",
-   "title": "Alpen Glow Threadless Flatback Earring | Dainty Mountain Stud | Gold Cartilage Earring | Minimal Sparkle Helix Jewelry",
-   "image": "https://i.etsystatic.com/67609393/r/il/84a872/8509707076/il_fullxfull.8509707076_li75.jpg",
-   "gained": 1,
-   "total": 1,
-   "at": "2026-11-01T09:06:33.328Z"
-  },
-  {
    "id": "4579868601",
    "title": "Unicorn Chaos Labret to Earring Connector | ASTM F136 G23 Titanium Flatback | AB Stone Ear Chain | Gold Cartilage Connecto",
    "image": "https://i.etsystatic.com/67609393/r/il/8841bd/8557802610/il_fullxfull.8557802610_oea8.jpg",
@@ -1554,7 +1514,31 @@ window.MICKNACK_FAVORITES = {
    "gained": 1,
    "total": 4,
    "at": "2026-11-30T20:59:04.668Z"
+  },
+  {
+   "id": "4615037352",
+   "title": "Moonlit Mischief Moonstone AB Ear Chain | 40mm 18K Gold Plated Chain | 6 Iridescent CZ Earring Connector | Curated Ear Jewelry",
+   "image": "https://i.etsystatic.com/67609393/r/il/c64912/8839526634/il_fullxfull.8839526634_6ji8.jpg",
+   "gained": 1,
+   "total": 5,
+   "at": "2026-12-01T09:51:57.474Z"
+  },
+  {
+   "id": "4608450426",
+   "title": "Stack Staple - 18K Gold Plated Huggie Earrings Pair | Clear Marquise CZ Dangles | Everyday Ear Stack Earrings | Dainty Stacking Jewelry",
+   "image": "https://i.etsystatic.com/67609393/r/il/124e06/8834008575/il_fullxfull.8834008575_1z3i.jpg",
+   "gained": 1,
+   "total": 9,
+   "at": "2026-12-01T09:51:57.474Z"
+  },
+  {
+   "id": "4574722466",
+   "title": "Pink Poppies 18K Gold-Plated Ear Chain | Pink Synthetic Corundum Sapphire Connector Chain | Dainty Gold Ear Stack Jewelry",
+   "image": "https://i.etsystatic.com/67609393/r/il/b9c543/8519229418/il_fullxfull.8519229418_4nel.jpg",
+   "gained": 1,
+   "total": 26,
+   "at": "2026-12-01T09:51:57.474Z"
   }
  ],
- "updated_at": "2026-11-30T20:59:04.668Z"
+ "updated_at": "2026-12-01T09:51:57.474Z"
 };
