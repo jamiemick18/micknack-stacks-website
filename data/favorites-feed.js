@@ -4,22 +4,6 @@
 window.MICKNACK_FAVORITES = {
  "events": [
   {
-   "id": "4601282092",
-   "title": "Lavendar CZ Earring Connector Chain | 40mm Dainty Gold Ear Chain | Gemstone Dangle Chain | Ear Stack Accessory",
-   "image": "https://i.etsystatic.com/67609393/r/il/6e7507/8773404145/il_fullxfull.8773404145_5r4b.jpg",
-   "gained": 1,
-   "total": 1,
-   "at": "2026-11-02T01:22:52.179Z"
-  },
-  {
-   "id": "4601255929",
-   "title": "Baby Pink CZ Earring Connector Chain | 40mm Dainty Gold Ear Chain | Gemstone Dangle Chain | Ear Stack Accessory",
-   "image": "https://i.etsystatic.com/67609393/r/il/ada0aa/8773399497/il_fullxfull.8773399497_ysno.jpg",
-   "gained": 1,
-   "total": 1,
-   "at": "2026-11-02T01:22:52.179Z"
-  },
-  {
    "id": "4571494427",
    "title": "Drizzle Chain Ear Connector | 5A CZ Raindrop Earring Chain | Dainty Gold Ear Chain | Ear Stack Jewelry",
    "image": "https://i.etsystatic.com/67609393/r/il/51e709/8495611182/il_fullxfull.8495611182_5rxg.jpg",
@@ -1524,5 +1508,5 @@ window.MICKNACK_FAVORITES = {
    "at": "2026-12-01T23:17:25.925Z"
   }
  ],
- "updated_at": "2026-12-01T23:17:25.925Z"
+ "updated_at": "2026-12-02T07:42:12.579Z"
 };
