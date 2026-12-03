@@ -4,94 +4,6 @@
 window.MICKNACK_FAVORITES = {
  "events": [
   {
-   "id": "4571494427",
-   "title": "Drizzle Chain Ear Connector | 5A CZ Raindrop Earring Chain | Dainty Gold Ear Chain | Ear Stack Jewelry",
-   "image": "https://i.etsystatic.com/67609393/r/il/51e709/8495611182/il_fullxfull.8495611182_5rxg.jpg",
-   "gained": 1,
-   "total": 8,
-   "at": "2026-11-02T09:04:56.137Z"
-  },
-  {
-   "id": "4579868601",
-   "title": "Unicorn Chaos Labret to Earring Connector | ASTM F136 G23 Titanium Flatback | AB Stone Ear Chain | Gold Cartilage Connecto",
-   "image": "https://i.etsystatic.com/67609393/r/il/8841bd/8557802610/il_fullxfull.8557802610_oea8.jpg",
-   "gained": 1,
-   "total": 17,
-   "at": "2026-11-02T09:04:56.137Z"
-  },
-  {
-   "id": "4596333038",
-   "title": "Golden Hour Ear Chain | Champagne & Clear CZ Earring Connector | Gold Cartilage Chain | Dainty Curated Ear Jewelry",
-   "image": "https://i.etsystatic.com/67609393/r/il/7af1d9/8685010060/il_fullxfull.8685010060_6un0.jpg",
-   "gained": 1,
-   "total": 16,
-   "at": "2026-11-02T19:52:31.011Z"
-  },
-  {
-   "id": "4566919003",
-   "title": "Triple Drip Earring Connector Chain, 18K Gold Plated Tarnish Resistant Ear Chain, 40mm",
-   "image": "https://i.etsystatic.com/67609393/r/il/f4861b/8463678850/il_fullxfull.8463678850_svri.jpg",
-   "gained": 2,
-   "total": 15,
-   "at": "2026-11-02T19:52:31.011Z"
-  },
-  {
-   "id": "4576033359",
-   "title": "Lilac Drop Ear Chain | 30mm Gold Connector Chain | 4mm Amethyst CZ Dangles | Dainty Draped Ear Stack Jewelry",
-   "image": "https://i.etsystatic.com/67609393/r/il/3f3f24/8577000729/il_fullxfull.8577000729_f2zn.jpg",
-   "gained": 2,
-   "total": 6,
-   "at": "2026-11-03T02:48:58.838Z"
-  },
-  {
-   "id": "4601338080",
-   "title": "Hot Mess Pink  Corundum Stone Ear Chain | 18K Gold PVD Earring Connector | Hot Pink Marquise Dangle | Dainty Cartilage Chain Jewelry",
-   "image": "https://i.etsystatic.com/67609393/r/il/d0159d/8773871911/il_fullxfull.8773871911_5ixs.jpg",
-   "gained": 1,
-   "total": 3,
-   "at": "2026-11-03T02:48:58.838Z"
-  },
-  {
-   "id": "4601276860",
-   "title": "Clementine CZ Earring Connector Chain | 40mm Dainty Gold Ear Chain | Gemstone Dangle Chain | Ear Stack Accessory",
-   "image": "https://i.etsystatic.com/67609393/r/il/52c9f0/8725531238/il_fullxfull.8725531238_owcc.jpg",
-   "gained": 1,
-   "total": 1,
-   "at": "2026-11-03T02:48:58.838Z"
-  },
-  {
-   "id": "4601250009",
-   "title": "Periodt Green CZ Earring Connector Chain | 40mm Dainty Gold Ear Chain | Gemstone Dangle Chain | Ear Stack Accessory",
-   "image": "https://i.etsystatic.com/67609393/r/il/0dada6/8773351701/il_fullxfull.8773351701_r2eh.jpg",
-   "gained": 1,
-   "total": 1,
-   "at": "2026-11-03T02:48:58.838Z"
-  },
-  {
-   "id": "4579868601",
-   "title": "Unicorn Chaos Labret to Earring Connector | ASTM F136 G23 Titanium Flatback | AB Stone Ear Chain | Gold Cartilage Connecto",
-   "image": "https://i.etsystatic.com/67609393/r/il/8841bd/8557802610/il_fullxfull.8557802610_oea8.jpg",
-   "gained": 1,
-   "total": 18,
-   "at": "2026-11-03T02:48:58.838Z"
-  },
-  {
-   "id": "4573623947",
-   "title": "Honey Bear Threadless Flatback Earring | Gold Bear Cartilage Stud | Titanium Labret Post | Dainty Cute Ear Jewelry",
-   "image": "https://i.etsystatic.com/67609393/r/il/d66115/8559014997/il_fullxfull.8559014997_qk6j.jpg",
-   "gained": 1,
-   "total": 1,
-   "at": "2026-11-03T02:48:58.838Z"
-  },
-  {
-   "id": "4573472494",
-   "title": "Barely There Threadless Flatback Earring | Minimal Gold Cartilage Stud | ASTM F136 G23 Implant Grade Titanium | Dainty Two Stone Earring",
-   "image": "https://i.etsystatic.com/67609393/r/il/3e57de/8557813877/il_fullxfull.8557813877_cfpb.jpg",
-   "gained": 1,
-   "total": 7,
-   "at": "2026-11-03T02:48:58.838Z"
-  },
-  {
    "id": "4601255929",
    "title": "Baby Pink CZ Earring Connector Chain | 40mm Dainty Gold Ear Chain | Gemstone Dangle Chain | Ear Stack Accessory",
    "image": "https://i.etsystatic.com/67609393/r/il/ada0aa/8773399497/il_fullxfull.8773399497_ysno.jpg",
@@ -1506,7 +1418,39 @@ window.MICKNACK_FAVORITES = {
    "gained": 1,
    "total": 9,
    "at": "2026-12-01T23:17:25.925Z"
+  },
+  {
+   "id": "4628507262",
+   "title": "Free Rein Horse 18G Threadless Flatback Earring | G23 ASTM F136 Titanium | Tiny Gold Horse Stud | Equestrian Cartilage Jewelry",
+   "image": "https://i.etsystatic.com/67609393/r/il/b9e0f9/8998698265/il_fullxfull.8998698265_pq5l.jpg",
+   "gained": 1,
+   "total": 1,
+   "at": "2026-12-03T09:59:43.824Z"
+  },
+  {
+   "id": "4566919003",
+   "title": "Triple Drip Earring Connector Chain, 18K Gold Plated Tarnish Resistant Ear Chain, 40mm",
+   "image": "https://i.etsystatic.com/67609393/r/il/f4861b/8463678850/il_fullxfull.8463678850_svri.jpg",
+   "gained": 1,
+   "total": 25,
+   "at": "2026-12-03T09:59:43.824Z"
+  },
+  {
+   "id": "4615185157",
+   "title": "Pearly Palomino Clear AB Ear Chain | 40mm 18K Gold Plated Chain | 6 Iridescent CZ Earring Connector | Curated Ear Jewelry",
+   "image": "https://i.etsystatic.com/67609393/r/il/d8ede2/8840852328/il_fullxfull.8840852328_m53s.jpg",
+   "gained": 1,
+   "total": 3,
+   "at": "2026-12-03T09:59:43.824Z"
+  },
+  {
+   "id": "4574722466",
+   "title": "Pink Poppies 18K Gold-Plated Ear Chain | Pink Synthetic Corundum Sapphire Connector Chain | Dainty Gold Ear Stack Jewelry",
+   "image": "https://i.etsystatic.com/67609393/r/il/b9c543/8519229418/il_fullxfull.8519229418_4nel.jpg",
+   "gained": 1,
+   "total": 27,
+   "at": "2026-12-03T09:59:43.824Z"
   }
  ],
- "updated_at": "2026-12-02T07:42:12.579Z"
+ "updated_at": "2026-12-03T09:59:43.824Z"
 };

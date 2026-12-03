@@ -2,8 +2,42 @@
 window.MICKNACK_PRODUCTS = {
   "shop_name": "MicknackStacks",
   "shop_url": "https://www.etsy.com/shop/MicknackStacks",
-  "synced_at": "2026-12-02T07:42:12.579Z",
+  "synced_at": "2026-12-03T09:59:43.824Z",
   "listings": [
+    {
+      "listing_id": "4596261114",
+      "title": "Sterling Silver Drizzle Ear Chain | 40mm Earring Connector | 3x5mm CZ Drop Dangles | Dainty Cartilage Chain Jewelry",
+      "price": "19.99",
+      "currency_code": "USD",
+      "url": "https://www.etsy.com/listing/4596261114/sterling-silver-drizzle-ear-chain-30mm",
+      "description": "Sterling Silver Drizzle 💧\nA little rainfall for your ear stack.\n\nSterling Silver Drizzle features a delicate 40 mm sterling silver chain finished with five 3 × 5 mm drop-shaped CZ stones that move and catch the light like tiny raindrops.\n\nThe cool silver tone gives this piece a clean, icy feel while the five dangling stones add soft movement and sparkle. It’s delicate enough for an everyday stack, but detailed enough to completely change the look of your earrings.\n\nwww.micknackstacks.com⁠\n\nWhy you’ll love it:\n40 mm ear-chain connector\nDelicate 1.5 mm sterling silver chain\nFive 3 × 5 mm drop-shaped CZ stones\nSterling silver jump rings\nSoft dangling movement\nCool, bright silver finish\nLightweight, delicate \n\nSterling Silver Drizzle is a chain connector only, designed to attach between compatible earrings, hoops, or flatback jewelry you already own.\n\nDrape it between two piercings for a soft waterfall effect, pair it with simple silver hoops for a clean look, or layer it into a more detailed curated stack.\n\nMaterials & Details:\nChain length: 40 mm\nChain width: 1.5 mm\nChain: Sterling silver\nJump rings: Sterling silver\nStones: Five clear CZ\nStone size: 3 × 5 mm\nStone shape: Drop / pear-shaped\nConnector loops at both ends\n\nChain connector only\nEarrings and labret posts not included\n\nPerfect for\nHelix-to-lobe styling • Double-lobe piercings • Cartilage stacks • Silver ear stacks • Curated ears • Dainty chain styling\nFive little drops. Zero chance of staying unnoticed. 💧\n\nMicknack Stacks\nCurated ear jewelry with love from Colorado.",
+      "images": [
+        "https://i.etsystatic.com/67609393/r/il/6f0f7e/8684444088/il_fullxfull.8684444088_n3z3.jpg",
+        "https://i.etsystatic.com/67609393/r/il/7b8a8d/8870071363/il_fullxfull.8870071363_h8d2.jpg"
+      ],
+      "video": "https://v.etsystatic.com/e/videos/0b04/b0854f94-8688-489d-bce7-22a650080aa7/vid_v1.mp4",
+      "tags": [
+        "earring connector",
+        "earring chain",
+        "ear chain connector",
+        "double earring chain",
+        "earring stack",
+        "ear stack jewelry",
+        "chain earring",
+        "double drape chain",
+        "piercing chain",
+        "cartilage chain",
+        "tarnish resistant jewelry",
+        "multiple piercings",
+        "sterling silver"
+      ],
+      "quantity": 4,
+      "created": "2026-10-15T20:06:48.000Z",
+      "views": 66,
+      "num_favorers": 6,
+      "etsy_active": true,
+      "added_at": "2026-10-16T17:12:22.208Z"
+    },
     {
       "listing_id": "4579868601",
       "title": "Unicorn Chaos Labret to Earring Connector | ASTM F136 G23 Titanium Flatback | AB Stone Ear Chain | Gold Cartilage Connecto",
@@ -34,7 +68,7 @@ window.MICKNACK_PRODUCTS = {
       ],
       "quantity": 1,
       "created": "2026-09-21T19:48:13.000Z",
-      "views": 206,
+      "views": 208,
       "num_favorers": 24,
       "etsy_active": true,
       "added_at": "2026-09-30T19:35:47.289Z"
@@ -67,7 +101,7 @@ window.MICKNACK_PRODUCTS = {
       ],
       "quantity": 5,
       "created": "2026-11-29T22:21:45.000Z",
-      "views": 3,
+      "views": 4,
       "num_favorers": 0,
       "etsy_active": true,
       "added_at": "2026-11-29T22:28:19.055Z"
@@ -101,8 +135,8 @@ window.MICKNACK_PRODUCTS = {
       ],
       "quantity": 4,
       "created": "2026-11-29T21:50:19.000Z",
-      "views": 0,
-      "num_favorers": 0,
+      "views": 1,
+      "num_favorers": 1,
       "etsy_active": true,
       "added_at": "2026-11-29T22:08:51.464Z"
     },
@@ -136,7 +170,7 @@ window.MICKNACK_PRODUCTS = {
       ],
       "quantity": 4,
       "created": "2026-11-29T21:36:15.000Z",
-      "views": 1,
+      "views": 3,
       "num_favorers": 0,
       "etsy_active": true,
       "added_at": "2026-11-29T22:08:51.464Z"
@@ -341,8 +375,8 @@ window.MICKNACK_PRODUCTS = {
       ],
       "quantity": 1,
       "created": "2026-09-01T21:11:50.000Z",
-      "views": 255,
-      "num_favorers": 24,
+      "views": 263,
+      "num_favorers": 25,
       "etsy_active": true,
       "added_at": "2026-09-30T19:35:47.289Z"
     },
@@ -443,7 +477,7 @@ window.MICKNACK_PRODUCTS = {
       ],
       "quantity": 4,
       "created": "2026-10-22T21:40:02.000Z",
-      "views": 57,
+      "views": 58,
       "num_favorers": 6,
       "etsy_active": true,
       "added_at": "2026-10-22T22:07:53.714Z"
@@ -478,7 +512,7 @@ window.MICKNACK_PRODUCTS = {
       ],
       "quantity": 3,
       "created": "2026-11-12T20:10:55.000Z",
-      "views": 11,
+      "views": 12,
       "num_favorers": 1,
       "etsy_active": true,
       "added_at": "2026-11-12T20:36:32.110Z"
@@ -512,7 +546,7 @@ window.MICKNACK_PRODUCTS = {
       ],
       "quantity": 4,
       "created": "2026-11-11T18:55:30.000Z",
-      "views": 48,
+      "views": 53,
       "num_favorers": 5,
       "etsy_active": true,
       "added_at": "2026-11-12T01:24:08.882Z"
@@ -547,7 +581,7 @@ window.MICKNACK_PRODUCTS = {
       ],
       "quantity": 2,
       "created": "2026-09-28T18:23:41.000Z",
-      "views": 52,
+      "views": 54,
       "num_favorers": 1,
       "etsy_active": true,
       "added_at": "2026-09-30T19:35:47.289Z"
@@ -580,7 +614,7 @@ window.MICKNACK_PRODUCTS = {
       ],
       "quantity": 4,
       "created": "2026-11-13T00:57:10.000Z",
-      "views": 13,
+      "views": 15,
       "num_favorers": 2,
       "etsy_active": true,
       "added_at": "2026-11-13T05:50:33.701Z"
@@ -684,7 +718,7 @@ window.MICKNACK_PRODUCTS = {
       ],
       "quantity": 4,
       "created": "2026-11-12T20:01:01.000Z",
-      "views": 12,
+      "views": 15,
       "num_favorers": 0,
       "etsy_active": true,
       "added_at": "2026-11-12T20:36:32.110Z"
@@ -718,7 +752,7 @@ window.MICKNACK_PRODUCTS = {
       "quantity": 5,
       "created": "2026-11-11T22:39:37.000Z",
       "views": 4,
-      "num_favorers": 2,
+      "num_favorers": 3,
       "etsy_active": true,
       "added_at": "2026-11-12T01:24:08.882Z"
     },
@@ -788,7 +822,7 @@ window.MICKNACK_PRODUCTS = {
       ],
       "quantity": 5,
       "created": "2026-11-10T21:33:23.000Z",
-      "views": 6,
+      "views": 8,
       "num_favorers": 0,
       "etsy_active": true,
       "added_at": "2026-11-10T21:58:04.731Z"
@@ -856,7 +890,7 @@ window.MICKNACK_PRODUCTS = {
       ],
       "quantity": 3,
       "created": "2026-11-09T23:42:00.000Z",
-      "views": 81,
+      "views": 82,
       "num_favorers": 9,
       "etsy_active": true,
       "added_at": "2026-11-10T01:55:33.616Z"
@@ -892,7 +926,7 @@ window.MICKNACK_PRODUCTS = {
       ],
       "quantity": 2,
       "created": "2026-10-22T21:24:04.000Z",
-      "views": 35,
+      "views": 36,
       "num_favorers": 6,
       "etsy_active": true,
       "added_at": "2026-10-22T21:34:24.555Z"
@@ -926,7 +960,7 @@ window.MICKNACK_PRODUCTS = {
       ],
       "quantity": 3,
       "created": "2026-10-20T23:20:39.000Z",
-      "views": 46,
+      "views": 47,
       "num_favorers": 5,
       "etsy_active": true,
       "added_at": "2026-10-21T14:19:56.913Z"
@@ -962,7 +996,7 @@ window.MICKNACK_PRODUCTS = {
       ],
       "quantity": 9,
       "created": "2026-11-02T19:50:28.000Z",
-      "views": 76,
+      "views": 79,
       "num_favorers": 9,
       "etsy_active": true,
       "added_at": "2026-11-02T20:06:49.958Z"
@@ -998,7 +1032,7 @@ window.MICKNACK_PRODUCTS = {
       ],
       "quantity": 4,
       "created": "2026-09-15T20:48:41.000Z",
-      "views": 107,
+      "views": 108,
       "num_favorers": 8,
       "etsy_active": true,
       "added_at": "2026-09-30T19:35:47.289Z"
@@ -1034,7 +1068,7 @@ window.MICKNACK_PRODUCTS = {
       ],
       "quantity": 5,
       "created": "2026-09-08T19:59:35.000Z",
-      "views": 129,
+      "views": 130,
       "num_favorers": 9,
       "etsy_active": true,
       "added_at": "2026-09-30T19:35:47.289Z"
@@ -1069,7 +1103,7 @@ window.MICKNACK_PRODUCTS = {
       ],
       "quantity": 3,
       "created": "2026-10-15T22:11:01.000Z",
-      "views": 362,
+      "views": 367,
       "num_favorers": 33,
       "etsy_active": true,
       "added_at": "2026-10-16T17:12:22.208Z"
@@ -1103,7 +1137,7 @@ window.MICKNACK_PRODUCTS = {
       ],
       "quantity": 19,
       "created": "2026-10-08T17:47:55.000Z",
-      "views": 94,
+      "views": 98,
       "num_favorers": 10,
       "etsy_active": true,
       "added_at": "2026-10-08T19:10:48.816Z"
@@ -1137,8 +1171,8 @@ window.MICKNACK_PRODUCTS = {
       ],
       "quantity": 2,
       "created": "2026-09-13T21:39:50.000Z",
-      "views": 280,
-      "num_favorers": 26,
+      "views": 285,
+      "num_favorers": 27,
       "etsy_active": true,
       "added_at": "2026-09-30T19:35:47.289Z"
     },
@@ -1407,44 +1441,10 @@ window.MICKNACK_PRODUCTS = {
       ],
       "quantity": 5,
       "created": "2026-10-20T19:38:15.000Z",
-      "views": 42,
+      "views": 43,
       "num_favorers": 2,
       "etsy_active": true,
       "added_at": "2026-10-21T14:19:56.913Z"
-    },
-    {
-      "listing_id": "4596261114",
-      "title": "Sterling Silver Drizzle Ear Chain | 40mm Earring Connector | 3x5mm CZ Drop Dangles | Dainty Cartilage Chain Jewelry",
-      "price": "19.99",
-      "currency_code": "USD",
-      "url": "https://www.etsy.com/listing/4596261114/sterling-silver-drizzle-ear-chain-30mm",
-      "description": "Sterling Silver Drizzle 💧\nA little rainfall for your ear stack.\n\nSterling Silver Drizzle features a delicate 40 mm sterling silver chain finished with five 3 × 5 mm drop-shaped CZ stones that move and catch the light like tiny raindrops.\n\nThe cool silver tone gives this piece a clean, icy feel while the five dangling stones add soft movement and sparkle. It’s delicate enough for an everyday stack, but detailed enough to completely change the look of your earrings.\n\nwww.micknackstacks.com⁠\n\nWhy you’ll love it:\n40 mm ear-chain connector\nDelicate 1.5 mm sterling silver chain\nFive 3 × 5 mm drop-shaped CZ stones\nSterling silver jump rings\nSoft dangling movement\nCool, bright silver finish\nLightweight, delicate \n\nSterling Silver Drizzle is a chain connector only, designed to attach between compatible earrings, hoops, or flatback jewelry you already own.\n\nDrape it between two piercings for a soft waterfall effect, pair it with simple silver hoops for a clean look, or layer it into a more detailed curated stack.\n\nMaterials & Details:\nChain length: 40 mm\nChain width: 1.5 mm\nChain: Sterling silver\nJump rings: Sterling silver\nStones: Five clear CZ\nStone size: 3 × 5 mm\nStone shape: Drop / pear-shaped\nConnector loops at both ends\n\nChain connector only\nEarrings and labret posts not included\n\nPerfect for\nHelix-to-lobe styling • Double-lobe piercings • Cartilage stacks • Silver ear stacks • Curated ears • Dainty chain styling\nFive little drops. Zero chance of staying unnoticed. 💧\n\nMicknack Stacks\nCurated ear jewelry with love from Colorado.",
-      "images": [
-        "https://i.etsystatic.com/67609393/r/il/6f0f7e/8684444088/il_fullxfull.8684444088_n3z3.jpg",
-        "https://i.etsystatic.com/67609393/r/il/7b8a8d/8870071363/il_fullxfull.8870071363_h8d2.jpg"
-      ],
-      "video": "https://v.etsystatic.com/e/videos/0b04/b0854f94-8688-489d-bce7-22a650080aa7/vid_v1.mp4",
-      "tags": [
-        "earring connector",
-        "earring chain",
-        "ear chain connector",
-        "double earring chain",
-        "earring stack",
-        "ear stack jewelry",
-        "chain earring",
-        "double drape chain",
-        "piercing chain",
-        "cartilage chain",
-        "tarnish resistant jewelry",
-        "multiple piercings",
-        "sterling silver"
-      ],
-      "quantity": 5,
-      "created": "2026-10-15T20:06:48.000Z",
-      "views": 59,
-      "num_favorers": 6,
-      "etsy_active": true,
-      "added_at": "2026-10-16T17:12:22.208Z"
     },
     {
       "listing_id": "4589894700",
@@ -1508,7 +1508,7 @@ window.MICKNACK_PRODUCTS = {
       ],
       "quantity": 1,
       "created": "2026-09-30T21:01:07.000Z",
-      "views": 49,
+      "views": 50,
       "num_favorers": 3,
       "etsy_active": true,
       "added_at": "2026-10-01T13:17:40.579Z"
@@ -1611,7 +1611,7 @@ window.MICKNACK_PRODUCTS = {
       ],
       "quantity": 3,
       "created": "2026-09-16T20:46:30.000Z",
-      "views": 213,
+      "views": 216,
       "num_favorers": 22,
       "etsy_active": true,
       "added_at": "2026-09-30T19:35:47.289Z"
@@ -1777,7 +1777,7 @@ window.MICKNACK_PRODUCTS = {
       ],
       "quantity": 2,
       "created": "2026-09-11T23:40:39.000Z",
-      "views": 24,
+      "views": 26,
       "num_favorers": 2,
       "etsy_active": true,
       "added_at": "2026-09-30T19:35:47.289Z"
@@ -1876,7 +1876,7 @@ window.MICKNACK_PRODUCTS = {
       ],
       "quantity": 1,
       "created": "2026-09-11T22:44:39.000Z",
-      "views": 33,
+      "views": 35,
       "num_favorers": 4,
       "etsy_active": true,
       "added_at": "2026-09-30T19:35:47.289Z"
@@ -1944,7 +1944,7 @@ window.MICKNACK_PRODUCTS = {
       ],
       "quantity": 1,
       "created": "2026-09-11T22:25:35.000Z",
-      "views": 61,
+      "views": 62,
       "num_favorers": 12,
       "etsy_active": true,
       "added_at": "2026-09-30T19:35:47.289Z"
@@ -2011,7 +2011,7 @@ window.MICKNACK_PRODUCTS = {
       ],
       "quantity": 1,
       "created": "2026-09-11T17:54:53.000Z",
-      "views": 265,
+      "views": 267,
       "num_favorers": 17,
       "etsy_active": true,
       "added_at": "2026-09-30T19:35:47.289Z"
@@ -2109,12 +2109,14 @@ window.MICKNACK_PRODUCTS = {
         "tarnish resistant jewelry",
         "multiple piercings"
       ],
-      "quantity": 1,
+      "quantity": 0,
       "created": "2026-09-03T19:48:22.000Z",
       "views": 56,
       "num_favorers": 6,
-      "etsy_active": true,
-      "added_at": "2026-09-30T19:35:47.289Z"
+      "etsy_active": false,
+      "added_at": "2026-09-30T19:35:47.289Z",
+      "etsy_state": "sold_out",
+      "left_etsy_at": "2026-12-03T09:59:43.824Z"
     },
     {
       "listing_id": "4573616908",
