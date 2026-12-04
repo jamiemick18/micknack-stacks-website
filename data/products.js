@@ -2,8 +2,42 @@
 window.MICKNACK_PRODUCTS = {
   "shop_name": "MicknackStacks",
   "shop_url": "https://www.etsy.com/shop/MicknackStacks",
-  "synced_at": "2026-12-03T09:59:43.824Z",
+  "synced_at": "2026-12-04T07:07:33.903Z",
   "listings": [
+    {
+      "listing_id": "4628479771",
+      "title": "Pawfect Silver Paw Threadless Flatback Earring | Clear CZ Paw Stud | G23 ASTM F136 Titanium | Pet Lover Cartilage Jewelry",
+      "price": "25.00",
+      "currency_code": "USD",
+      "url": "https://www.etsy.com/listing/4628479771/pawfect-silver-paw-threadless-flatback",
+      "description": "Pawfect Silver Paw 🐾✨\n\nA tiny little paw for the animals lovers.\n\nwww.micknackstacks.com\n\nPawfect Silver Paw is a delicate threadless flatback featuring a petite paw-print shape accented with clear CZ sparkle.\n\nThe entire piece is made from G23 titanium manufactured to ASTM F136 implant-grade specifications with a polished silver finish, giving you a lightweight, corrosion-resistant piece that’s easy to work into an everyday stack.\n\nIt’s small enough to tuck into an existing ear stack, but the tiny paw shape gives it just enough personality to stand out.\n\nSweet, simple, and made for anyone whose heart belongs to something with four paws.\n\nDetails:\n\nG23 titanium\nASTM F136 implant-grade specification\nPolished silver finish\nClear CZ stones\nTiny paw-print design\nThreadless pushpin\nFlatback labret style\nPetite, lightweight design\nSingle earring\n\nStyle it your way\n\nPawfect Silver Paw is an easy little accent for a lobe, helix, flat, or cartilage stack.\n\nPair it with simple silver pieces, tuck it between your favorite sparkly studs, or let the tiny paw be your little everyday nod to the furry ones you love most.\n\nPerfect for:\nPet lovers • Dog moms • Cat moms • Animal lovers • Helix stacks • Cartilage jewelry • Curated ears\n\nTiny paw. Big soft spot. 🐾✨\n\nMicknack Stacks\nCurated ear jewelry with love from Colorado.",
+      "images": [
+        "https://i.etsystatic.com/67609393/r/il/9e6cc0/8950759916/il_fullxfull.8950759916_gkkm.jpg",
+        "https://i.etsystatic.com/67609393/r/il/a92132/8998550901/il_fullxfull.8998550901_70ot.jpg"
+      ],
+      "video": "",
+      "tags": [
+        "threadless earring",
+        "push pin earring",
+        "titanium labret",
+        "flatback earring",
+        "cartilage earring",
+        "tragus earring",
+        "hidden helix",
+        "cosmic earring",
+        "star earring",
+        "barely there earring",
+        "minimal flatback",
+        "dainty flatback",
+        "simple ear stack"
+      ],
+      "quantity": 3,
+      "created": "2026-11-29T21:23:48.000Z",
+      "views": 3,
+      "num_favorers": 0,
+      "etsy_active": true,
+      "added_at": "2026-11-29T22:08:51.464Z"
+    },
     {
       "listing_id": "4596261114",
       "title": "Sterling Silver Drizzle Ear Chain | 40mm Earring Connector | 3x5mm CZ Drop Dangles | Dainty Cartilage Chain Jewelry",
@@ -170,40 +204,6 @@ window.MICKNACK_PRODUCTS = {
       ],
       "quantity": 4,
       "created": "2026-11-29T21:36:15.000Z",
-      "views": 3,
-      "num_favorers": 0,
-      "etsy_active": true,
-      "added_at": "2026-11-29T22:08:51.464Z"
-    },
-    {
-      "listing_id": "4628479771",
-      "title": "Pawfect Silver Paw Threadless Flatback Earring | Clear CZ Paw Stud | G23 ASTM F136 Titanium | Pet Lover Cartilage Jewelry",
-      "price": "25.00",
-      "currency_code": "USD",
-      "url": "https://www.etsy.com/listing/4628479771/pawfect-silver-paw-threadless-flatback",
-      "description": "Pawfect Silver Paw 🐾✨\n\nA tiny little paw for the animals lovers.\n\nwww.micknackstacks.com\n\nPawfect Silver Paw is a delicate threadless flatback featuring a petite paw-print shape accented with clear CZ sparkle.\n\nThe entire piece is made from G23 titanium manufactured to ASTM F136 implant-grade specifications with a polished silver finish, giving you a lightweight, corrosion-resistant piece that’s easy to work into an everyday stack.\n\nIt’s small enough to tuck into an existing ear stack, but the tiny paw shape gives it just enough personality to stand out.\n\nSweet, simple, and made for anyone whose heart belongs to something with four paws.\n\nDetails:\n\nG23 titanium\nASTM F136 implant-grade specification\nPolished silver finish\nClear CZ stones\nTiny paw-print design\nThreadless pushpin\nFlatback labret style\nPetite, lightweight design\nSingle earring\n\nStyle it your way\n\nPawfect Silver Paw is an easy little accent for a lobe, helix, flat, or cartilage stack.\n\nPair it with simple silver pieces, tuck it between your favorite sparkly studs, or let the tiny paw be your little everyday nod to the furry ones you love most.\n\nPerfect for:\nPet lovers • Dog moms • Cat moms • Animal lovers • Helix stacks • Cartilage jewelry • Curated ears\n\nTiny paw. Big soft spot. 🐾✨\n\nMicknack Stacks\nCurated ear jewelry with love from Colorado.",
-      "images": [
-        "https://i.etsystatic.com/67609393/r/il/9e6cc0/8950759916/il_fullxfull.8950759916_gkkm.jpg",
-        "https://i.etsystatic.com/67609393/r/il/a92132/8998550901/il_fullxfull.8998550901_70ot.jpg"
-      ],
-      "video": "",
-      "tags": [
-        "threadless earring",
-        "push pin earring",
-        "titanium labret",
-        "flatback earring",
-        "cartilage earring",
-        "tragus earring",
-        "hidden helix",
-        "cosmic earring",
-        "star earring",
-        "barely there earring",
-        "minimal flatback",
-        "dainty flatback",
-        "simple ear stack"
-      ],
-      "quantity": 4,
-      "created": "2026-11-29T21:23:48.000Z",
       "views": 3,
       "num_favorers": 0,
       "etsy_active": true,
@@ -1172,7 +1172,7 @@ window.MICKNACK_PRODUCTS = {
       "quantity": 2,
       "created": "2026-09-13T21:39:50.000Z",
       "views": 285,
-      "num_favorers": 27,
+      "num_favorers": 28,
       "etsy_active": true,
       "added_at": "2026-09-30T19:35:47.289Z"
     },
@@ -1206,7 +1206,7 @@ window.MICKNACK_PRODUCTS = {
       "quantity": 2,
       "created": "2026-10-22T23:42:27.000Z",
       "views": 49,
-      "num_favorers": 7,
+      "num_favorers": 8,
       "etsy_active": true,
       "added_at": "2026-10-23T01:20:53.342Z"
     },
@@ -2077,7 +2077,7 @@ window.MICKNACK_PRODUCTS = {
       ],
       "quantity": 1,
       "created": "2026-09-11T16:58:37.000Z",
-      "views": 21,
+      "views": 22,
       "num_favorers": 0,
       "etsy_active": true,
       "added_at": "2026-09-30T19:35:47.289Z"

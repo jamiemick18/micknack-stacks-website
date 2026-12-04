@@ -9,17 +9,17 @@
 // Stock counts the PIECE, not each option: choosing 6 mm or 8 mm draws on the
 // same count. All options of a piece share its price.
 //
-// Last read from Etsy: 2026-12-03T09:59:43.824Z
+// Last read from Etsy: 2026-12-04T07:07:33.903Z
 
 window.MICKNACK_VARIATIONS = {
+  // Pawfect Silver Paw Threadless Flatback Earring | Clear CZ Pa
+  "4628479771": [{ name: "Post Length", options: ["6 mm", "8 mm"] }],
   // Unicorn Chaos Labret to Earring Connector | ASTM F136 G23 Ti
   "4579868601": [{ name: "Post Length", options: ["6 mm", "8 mm"] }],
   // Free Rein Horse 18G Threadless Flatback Earring | G23 ASTM F
   "4628507262": [{ name: "Post Length", options: ["6 mm", "8 mm"] }],
   // Snow Bunnies Gold Snowflake Threadless Flatback | Clear CZ G
   "4628487769": [{ name: "Post Length", options: ["6 mm", "8 mm"] }],
-  // Pawfect Silver Paw Threadless Flatback Earring | Clear CZ Pa
-  "4628479771": [{ name: "Post Length", options: ["6 mm", "8 mm"] }],
   // Little Peak 18G Threadless Flatback Earring | Clear CZ Mount
   "4628478494": [{ name: "Post Length", options: ["8 mm", "6 mm"] }],
   // Little Peak 18G Threadless Flatback Earring | Clear CZ Mount
