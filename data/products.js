@@ -2,8 +2,42 @@
 window.MICKNACK_PRODUCTS = {
   "shop_name": "MicknackStacks",
   "shop_url": "https://www.etsy.com/shop/MicknackStacks",
-  "synced_at": "2026-12-04T16:43:48.223Z",
+  "synced_at": "2026-12-04T23:42:04.103Z",
   "listings": [
+    {
+      "listing_id": "4579741852",
+      "title": "SLIMED Green CZ Ear Chain | 40mm Apple Green Marquise Cartilage Chain Connector",
+      "price": "25.00",
+      "currency_code": "USD",
+      "url": "https://www.etsy.com/listing/4579741852/slimed-apple-green-cz-ear-chain-g23",
+      "description": "SLIMED 💚✨\n\nLooks toxic. Is actually just really cute.\n\nSLIMED features a delicate 40 mm gold chain finished with five bright apple-green marquise CZ stones. Each stone hangs individually from the chain, giving the piece plenty of movement while the sharp marquise shape makes that electric green color hit even harder.\n\nMore styles and options available on\nwww.micknackstacks.com\n\nThe chain gives a little radioactive-looking chaos to your stack. Bright, sharp, and absolutely not interested in blending in. 💚\n\nWhy you’ll love it:\n40 mm earring chain\nFive apple-green marquise CZ stones\n3 × 5 mm stones\nIndividually dangling CZs for movement\nBright electric green color\nEasy way to add a bold pop of color to a curated ear stack.\n\nWear it from helix to lobe, cartilage to hoop, or anywhere your piercing placement allows for a soft 40 mm drape.\n\nThe vivid green stones make it an easy statement piece, while the delicate chain keeps the overall look light and wearable.\n\nPerfect for:\nHelix-to-lobe styling • Cartilage stacks • Green ear stacks • Alt jewelry • Curated ears • Statement chain styling\n\nFive little drops of radioactive bad decisions. 💚✨\n\nMicknack Stacks\nCurated ear jewelry with love from Colorado.",
+      "images": [
+        "https://i.etsystatic.com/67609393/r/il/be1136/8822145238/il_fullxfull.8822145238_t7lq.jpg",
+        "https://i.etsystatic.com/67609393/r/il/83621e/8604612151/il_fullxfull.8604612151_8yxk.jpg"
+      ],
+      "video": "https://v.etsystatic.com/e/videos/ed49/a71df198-bf5d-4e42-b7b9-5376283860a0/vid_v1.mp4",
+      "tags": [
+        "earring connector",
+        "earring chain",
+        "ear chain connector",
+        "double earring chain",
+        "earring stack",
+        "ear stack jewelry",
+        "chain earring",
+        "piercing chain",
+        "ASTM F136",
+        "G23 Titanium",
+        "Threadless flatback",
+        "Pushpin",
+        "Flatback"
+      ],
+      "quantity": 4,
+      "created": "2026-09-21T16:04:05.000Z",
+      "views": 44,
+      "num_favorers": 2,
+      "etsy_active": true,
+      "added_at": "2026-09-30T19:35:47.289Z"
+    },
     {
       "listing_id": "4628479771",
       "title": "Pawfect Silver Paw Threadless Flatback Earring | Clear CZ Paw Stud | G23 ASTM F136 Titanium | Pet Lover Cartilage Jewelry",
@@ -547,7 +581,7 @@ window.MICKNACK_PRODUCTS = {
       "quantity": 4,
       "created": "2026-11-11T18:55:30.000Z",
       "views": 53,
-      "num_favorers": 5,
+      "num_favorers": 6,
       "etsy_active": true,
       "added_at": "2026-11-12T01:24:08.882Z"
     },
@@ -752,7 +786,7 @@ window.MICKNACK_PRODUCTS = {
       "quantity": 5,
       "created": "2026-11-11T22:39:37.000Z",
       "views": 4,
-      "num_favorers": 3,
+      "num_favorers": 4,
       "etsy_active": true,
       "added_at": "2026-11-12T01:24:08.882Z"
     },
@@ -927,7 +961,7 @@ window.MICKNACK_PRODUCTS = {
       "quantity": 2,
       "created": "2026-10-22T21:24:04.000Z",
       "views": 36,
-      "num_favorers": 6,
+      "num_favorers": 7,
       "etsy_active": true,
       "added_at": "2026-10-22T21:34:24.555Z"
     },
@@ -961,7 +995,7 @@ window.MICKNACK_PRODUCTS = {
       "quantity": 3,
       "created": "2026-10-20T23:20:39.000Z",
       "views": 48,
-      "num_favorers": 5,
+      "num_favorers": 6,
       "etsy_active": true,
       "added_at": "2026-10-21T14:19:56.913Z"
     },
@@ -997,7 +1031,7 @@ window.MICKNACK_PRODUCTS = {
       "quantity": 9,
       "created": "2026-11-02T19:50:28.000Z",
       "views": 84,
-      "num_favorers": 9,
+      "num_favorers": 10,
       "etsy_active": true,
       "added_at": "2026-11-02T20:06:49.958Z"
     },
@@ -1033,7 +1067,7 @@ window.MICKNACK_PRODUCTS = {
       "quantity": 4,
       "created": "2026-09-15T20:48:41.000Z",
       "views": 109,
-      "num_favorers": 8,
+      "num_favorers": 9,
       "etsy_active": true,
       "added_at": "2026-09-30T19:35:47.289Z"
     },
@@ -1374,7 +1408,7 @@ window.MICKNACK_PRODUCTS = {
       "quantity": 5,
       "created": "2026-11-22T00:00:00.000Z",
       "views": 30,
-      "num_favorers": 2,
+      "num_favorers": 3,
       "etsy_active": true,
       "added_at": "2026-10-22T21:34:24.555Z"
     },
@@ -1509,7 +1543,7 @@ window.MICKNACK_PRODUCTS = {
       "quantity": 1,
       "created": "2026-09-30T21:01:07.000Z",
       "views": 50,
-      "num_favorers": 3,
+      "num_favorers": 4,
       "etsy_active": true,
       "added_at": "2026-10-01T13:17:40.579Z"
     },
@@ -1617,40 +1651,6 @@ window.MICKNACK_PRODUCTS = {
       "added_at": "2026-09-30T19:35:47.289Z"
     },
     {
-      "listing_id": "4579741852",
-      "title": "SLIMED Green CZ Ear Chain | 40mm Apple Green Marquise Cartilage Chain Connector",
-      "price": "25.00",
-      "currency_code": "USD",
-      "url": "https://www.etsy.com/listing/4579741852/slimed-apple-green-cz-ear-chain-g23",
-      "description": "SLIMED 💚✨\n\nLooks toxic. Is actually just really cute.\n\nSLIMED features a delicate 40 mm gold chain finished with five bright apple-green marquise CZ stones. Each stone hangs individually from the chain, giving the piece plenty of movement while the sharp marquise shape makes that electric green color hit even harder.\n\nMore styles and options available on\nwww.micknackstacks.com\n\nThe chain gives a little radioactive-looking chaos to your stack. Bright, sharp, and absolutely not interested in blending in. 💚\n\nWhy you’ll love it:\n40 mm earring chain\nFive apple-green marquise CZ stones\n3 × 5 mm stones\nIndividually dangling CZs for movement\nBright electric green color\nEasy way to add a bold pop of color to a curated ear stack.\n\nWear it from helix to lobe, cartilage to hoop, or anywhere your piercing placement allows for a soft 40 mm drape.\n\nThe vivid green stones make it an easy statement piece, while the delicate chain keeps the overall look light and wearable.\n\nPerfect for:\nHelix-to-lobe styling • Cartilage stacks • Green ear stacks • Alt jewelry • Curated ears • Statement chain styling\n\nFive little drops of radioactive bad decisions. 💚✨\n\nMicknack Stacks\nCurated ear jewelry with love from Colorado.",
-      "images": [
-        "https://i.etsystatic.com/67609393/r/il/be1136/8822145238/il_fullxfull.8822145238_t7lq.jpg",
-        "https://i.etsystatic.com/67609393/r/il/83621e/8604612151/il_fullxfull.8604612151_8yxk.jpg"
-      ],
-      "video": "https://v.etsystatic.com/e/videos/ed49/a71df198-bf5d-4e42-b7b9-5376283860a0/vid_v1.mp4",
-      "tags": [
-        "earring connector",
-        "earring chain",
-        "ear chain connector",
-        "double earring chain",
-        "earring stack",
-        "ear stack jewelry",
-        "chain earring",
-        "piercing chain",
-        "ASTM F136",
-        "G23 Titanium",
-        "Threadless flatback",
-        "Pushpin",
-        "Flatback"
-      ],
-      "quantity": 5,
-      "created": "2026-09-21T16:04:05.000Z",
-      "views": 44,
-      "num_favorers": 1,
-      "etsy_active": true,
-      "added_at": "2026-09-30T19:35:47.289Z"
-    },
-    {
       "listing_id": "4577301519",
       "title": "Lime Light Neon Green 32mm Ear Chain | Gold Earring Connector | Bright Green Stone & Gold Charm Dangles | Curated Ear Jewelry",
       "price": "25.00",
@@ -1679,7 +1679,7 @@ window.MICKNACK_PRODUCTS = {
       "quantity": 5,
       "created": "2026-11-22T00:00:00.000Z",
       "views": 69,
-      "num_favorers": 6,
+      "num_favorers": 7,
       "etsy_active": true,
       "added_at": "2026-09-30T19:35:47.289Z"
     },

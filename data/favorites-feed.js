@@ -4,22 +4,6 @@
 window.MICKNACK_FAVORITES = {
  "events": [
   {
-   "id": "4596333038",
-   "title": "Golden Hour Ear Chain | Champagne & Clear CZ Earring Connector | Gold Cartilage Chain | Dainty Curated Ear Jewelry",
-   "image": "https://i.etsystatic.com/67609393/r/il/7af1d9/8685010060/il_fullxfull.8685010060_6un0.jpg",
-   "gained": 1,
-   "total": 17,
-   "at": "2026-11-04T20:46:29.879Z"
-  },
-  {
-   "id": "4591313547",
-   "title": "Everyday 18g G23 ASTM F136 Titanium Gold Clicker Hoop | 18K PVD Implant Grade Cartilage Ring | Helix Conch Lobe 5mm–12mm",
-   "image": "https://i.etsystatic.com/67609393/r/il/e158b3/8645167936/il_fullxfull.8645167936_hbuv.jpg",
-   "gained": 1,
-   "total": 3,
-   "at": "2026-11-04T20:46:29.879Z"
-  },
-  {
    "id": "4574722466",
    "title": "Pink Poppies 18K Gold-Plated Ear Chain | Pink Synthetic Corundum Sapphire Connector Chain | Dainty Gold Ear Stack Jewelry",
    "image": "https://i.etsystatic.com/67609393/r/il/b9c543/8519229418/il_fullxfull.8519229418_4nel.jpg",
@@ -1434,7 +1418,87 @@ window.MICKNACK_FAVORITES = {
    "gained": 1,
    "total": 8,
    "at": "2026-12-04T07:07:33.903Z"
+  },
+  {
+   "id": "4579741852",
+   "title": "SLIMED Green CZ Ear Chain | 40mm Apple Green Marquise Cartilage Chain Connector",
+   "image": "https://i.etsystatic.com/67609393/r/il/be1136/8822145238/il_fullxfull.8822145238_t7lq.jpg",
+   "gained": 1,
+   "total": 2,
+   "at": "2026-12-04T23:42:04.103Z"
+  },
+  {
+   "id": "4615037352",
+   "title": "Moonlit Mischief Moonstone AB Ear Chain | 40mm 18K Gold Plated Chain | 6 Iridescent CZ Earring Connector | Curated Ear Jewelry",
+   "image": "https://i.etsystatic.com/67609393/r/il/c64912/8839526634/il_fullxfull.8839526634_6ji8.jpg",
+   "gained": 1,
+   "total": 6,
+   "at": "2026-12-04T23:42:04.103Z"
+  },
+  {
+   "id": "4615185157",
+   "title": "Pearly Palomino Clear AB Ear Chain | 40mm 18K Gold Plated Chain | 6 Iridescent CZ Earring Connector | Curated Ear Jewelry",
+   "image": "https://i.etsystatic.com/67609393/r/il/d8ede2/8840852328/il_fullxfull.8840852328_m53s.jpg",
+   "gained": 1,
+   "total": 4,
+   "at": "2026-12-04T23:42:04.103Z"
+  },
+  {
+   "id": "4601246993",
+   "title": "Cherry Juice CZ Earring Connector Chain | 40mm Dainty Gold Ear Chain | Gemstone Dangle Chain | Ear Stack Accessory",
+   "image": "https://i.etsystatic.com/67609393/r/il/c1cc04/8858822615/il_fullxfull.8858822615_b8u1.jpg",
+   "gained": 1,
+   "total": 7,
+   "at": "2026-12-04T23:42:04.103Z"
+  },
+  {
+   "id": "4599803201",
+   "title": "Green With Envy G23 Titanium Labret to Ear Chain | ASTM F136 Threadless Connector | 40mm Emerald Green CZ Dangle",
+   "image": "https://i.etsystatic.com/67609393/r/il/9ca196/8714086152/il_fullxfull.8714086152_8ky9.jpg",
+   "gained": 1,
+   "total": 6,
+   "at": "2026-12-04T23:42:04.103Z"
+  },
+  {
+   "id": "4608450426",
+   "title": "Stack Staple - 18K Gold Plated Huggie Earrings Pair | Clear Marquise CZ Dangles | Everyday Ear Stack Earrings | Dainty Stacking Jewelry",
+   "image": "https://i.etsystatic.com/67609393/r/il/124e06/8834008575/il_fullxfull.8834008575_1z3i.jpg",
+   "gained": 1,
+   "total": 10,
+   "at": "2026-12-04T23:42:04.103Z"
+  },
+  {
+   "id": "4576033359",
+   "title": "Lilac Drop Ear Chain | 30mm Gold Connector Chain | 4mm Amethyst CZ Dangles | Dainty Draped Ear Stack Jewelry",
+   "image": "https://i.etsystatic.com/67609393/r/il/3f3f24/8577000729/il_fullxfull.8577000729_f2zn.jpg",
+   "gained": 1,
+   "total": 9,
+   "at": "2026-12-04T23:42:04.103Z"
+  },
+  {
+   "id": "4601250009",
+   "title": "Geode Dust 32mm AB CZ Ear Chain | Gold Earring Connector | Iridescent Stone & Geometric Charm Dangles | Curated Ear Jewelry",
+   "image": "https://i.etsystatic.com/67609393/r/il/c50ae7/8909245982/il_fullxfull.8909245982_fjp9.jpg",
+   "gained": 1,
+   "total": 3,
+   "at": "2026-12-04T23:42:04.103Z"
+  },
+  {
+   "id": "4586013046",
+   "title": "Badd Mommi Black CZ Ear Chain | 1.5mm Gold Earring Connector | 4mm Black Stone Cartilage Chain | Edgy Curated Ear Jewelry",
+   "image": "https://i.etsystatic.com/67609393/r/il/05859e/8651994183/il_fullxfull.8651994183_4av3.jpg",
+   "gained": 1,
+   "total": 4,
+   "at": "2026-12-04T23:42:04.103Z"
+  },
+  {
+   "id": "4577301519",
+   "title": "Lime Light Neon Green 32mm Ear Chain | Gold Earring Connector | Bright Green Stone & Gold Charm Dangles | Curated Ear Jewelry",
+   "image": "https://i.etsystatic.com/67609393/r/il/7037ce/8956596675/il_fullxfull.8956596675_ed3k.jpg",
+   "gained": 1,
+   "total": 7,
+   "at": "2026-12-04T23:42:04.103Z"
   }
  ],
- "updated_at": "2026-12-04T16:43:48.223Z"
+ "updated_at": "2026-12-04T23:42:04.103Z"
 };
