@@ -9,7 +9,7 @@
 // Stock counts the PIECE, not each option: choosing 6 mm or 8 mm draws on the
 // same count. All options of a piece share its price.
 //
-// Last read from Etsy: 2026-12-04T07:07:33.903Z
+// Last read from Etsy: 2026-12-04T16:43:48.223Z
 
 window.MICKNACK_VARIATIONS = {
   // Pawfect Silver Paw Threadless Flatback Earring | Clear CZ Pa
