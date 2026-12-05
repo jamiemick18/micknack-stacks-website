@@ -9,7 +9,7 @@
 // Stock counts the PIECE, not each option: choosing 6 mm or 8 mm draws on the
 // same count. All options of a piece share its price.
 //
-// Last read from Etsy: 2026-12-05T06:51:13.288Z
+// Last read from Etsy: 2026-12-05T16:12:37.433Z
 
 window.MICKNACK_VARIATIONS = {
   // SLIMED Green CZ Ear Chain | 40mm Apple Green Marquise Cartil
