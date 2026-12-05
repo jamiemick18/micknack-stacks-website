@@ -86,11 +86,29 @@ export function tidyChoice(value) {
 // Etsy describes a listing as every sellable combination: a piece with two
 // lengths is two products, each carrying its own property values. The site
 // wants the reverse — each property once, with its choices in Etsy's order.
+// A combination Etsy is not selling is skipped. Turning an option off is how
+// Etsy is told to stop offering it — the option stays on the listing, so it
+// still arrives here, and copying it anyway puts a choice on the site that
+// the shop cannot fulfil. That is not hypothetical: SLIMED is a chain with no
+// post, its 6 mm and 8 mm offerings were disabled on Etsy, and somebody had
+// already ordered an 8 mm post for a piece that is only a chain.
+//
+// is_enabled is Jamie's switch. A sold-out combination is deliberately NOT
+// treated the same way: the site counts stock per piece rather than per
+// option, so dropping an option that is merely out of stock would quietly
+// reshape the drop-down every time something ran low.
+function sellable(product) {
+  const offerings = product.offerings;
+  if (!Array.isArray(offerings) || !offerings.length) return true;
+  return offerings.some((offering) => offering.is_enabled !== false);
+}
+
 export function optionsFromInventory(inventory) {
   if (!inventory || !Array.isArray(inventory.products)) return [];
 
   const byName = new Map();
   for (const product of inventory.products) {
+    if (!sellable(product)) continue;
     for (const value of product.property_values || []) {
       const name = (value.property_name || "").trim();
       if (!name) continue;

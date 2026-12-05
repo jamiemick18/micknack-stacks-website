@@ -9,7 +9,7 @@
 // Stock counts the PIECE, not each option: choosing 6 mm or 8 mm draws on the
 // same count. All options of a piece share its price.
 //
-// Last read from Etsy: 2026-12-05T19:16:32.034Z
+// Last read from Etsy: 2026-12-05T19:35:27.978Z
 
 window.MICKNACK_VARIATIONS = {
   // Everyday 18g G23 ASTM F136 Titanium Gold Clicker Hoop | 18K 
@@ -17,7 +17,7 @@ window.MICKNACK_VARIATIONS = {
   // Cloud Candy 35mm Pink Corundum & Clear AB CZ Ear Chain | G23
   "4633123478": [{ name: "Post Length", options: ["6 mm", "8 mm"] }],
   // SLIMED Green CZ Ear Chain | 40mm Apple Green Marquise Cartil
-  "4579741852": [{ name: "Post Length", options: ["Chain Only", "6 mm", "8 mm"] }],
+  "4579741852": [{ name: "Post Length", options: ["Chain Only"] }],
   // Pawfect Silver Paw Threadless Flatback Earring | Clear CZ Pa
   "4628479771": [{ name: "Post Length", options: ["6 mm", "8 mm"] }],
   // Unicorn Chaos Labret to Earring Connector | ASTM F136 G23 Ti
