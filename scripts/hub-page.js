@@ -374,6 +374,9 @@ export function page() {
       <a class="door out" href="https://linktr.ee/micknackstacks" target="_blank" rel="noopener">
         <b>Linktree &#8599;</b><span>The link in your bio</span>
       </a>
+      <a class="door out" href="https://business.facebook.com/latest/posts/scheduled_posts?asset_id=1374105775794535&amp;business_id=187398142455939" target="_blank" rel="noopener">
+        <b>Facebook &amp; Instagram posts &#8599;</b><span>Business Suite: what is scheduled, and the composer</span>
+      </a>
     </div>
   </section>
 
