@@ -639,6 +639,12 @@ function writeCategories(listings, now) {
 // A failure here is reported but not fatal: losing tonight.s options is a far
 // smaller problem than losing tonight.s listings and photos.
 async function syncVariations(listings, now, accessToken) {
+  // Changes in how many of each size Etsy has, for push-stock.js to hand to
+  // the worker. Emptied first, so a run that cannot read Etsy's options never
+  // leaves last time's changes lying about to be applied a second time.
+  const variantDeltaPath = join(ROOT, "data", "etsy-variant-deltas.json");
+  writeFileSync(variantDeltaPath, JSON.stringify({ deltas: {}, computed_at: now }, null, 2));
+
   if (!accessToken) {
     // Already warned about at sign-in; say what it costs and move on.
     console.log("Not signed in to Etsy, so data/variations.js is unchanged.");
@@ -649,15 +655,39 @@ async function syncVariations(listings, now, accessToken) {
   const active = listings.filter((listing) => listing.etsy_active);
 
   try {
+    const variantStock = {};
     const variations = await fetchVariations(
       active.map((listing) => listing.listing_id),
-      { clientId, apiKey: API_KEY, accessToken, log: (message) => console.log(message) }
+      { clientId, apiKey: API_KEY, accessToken, log: (message) => console.log(message), variantStock }
     );
 
     const titles = Object.fromEntries(active.map((listing) => [listing.listing_id, listing.title]));
     const path = join(ROOT, "data", "variations.js");
     writeFileSync(path, renderVariationsFile(variations, titles, { syncedAt: now }));
     console.log(`Wrote options for ${Object.keys(variations).length} piece(s) to ${path}`);
+
+    // How far each size's Etsy count moved since the last sync. A size seen
+    // for the first time has no change to describe; push-stock.js gives the
+    // worker its first count instead.
+    const stockPath = join(ROOT, "data", "variant-stock.json");
+    let before = {};
+    try {
+      before = existsSync(stockPath) ? JSON.parse(readFileSync(stockPath, "utf8")).stock || {} : {};
+    } catch (err) {
+      before = {};
+    }
+    const variantDeltas = {};
+    for (const [pieceId, sizes] of Object.entries(variantStock)) {
+      for (const [key, qty] of Object.entries(sizes)) {
+        const prior = before[pieceId] && before[pieceId][key];
+        if (typeof prior !== "number" || prior === qty) continue;
+        (variantDeltas[pieceId] = variantDeltas[pieceId] || {})[key] = qty - prior;
+      }
+    }
+    writeFileSync(stockPath, JSON.stringify({ stock: variantStock, synced_at: now }, null, 2));
+    writeFileSync(variantDeltaPath, JSON.stringify({ deltas: variantDeltas, computed_at: now }, null, 2));
+    const counted = Object.keys(variantStock).length;
+    if (counted) console.log(`${counted} piece(s) have a separate count for each size on Etsy.`);
   } catch (err) {
     console.log(`::warning::Could not read Etsy options: ${err.message}`);
     console.log("data/variations.js was left as it is.");

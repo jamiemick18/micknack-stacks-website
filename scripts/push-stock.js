@@ -73,12 +73,36 @@ async function main() {
   // all, which the worker reads as "always available" — fine for a piece sold
   // only on Etsy, wrong for one now buyable here.
   let tracked = {};
+  let trackedSizes = null; // null: could not be read, so no first size counts go out
   try {
     const res = await fetch(`${workerUrl}/stock`, { cache: "no-store" });
-    if (res.ok) tracked = (await res.json()).stock || {};
-    else console.log(`::warning::Could not read current stock (HTTP ${res.status}); no first counts will be sent.`);
+    if (res.ok) {
+      const data = await res.json();
+      tracked = data.stock || {};
+      trackedSizes = data.variants || {};
+    } else console.log(`::warning::Could not read current stock (HTTP ${res.status}); no first counts will be sent.`);
   } catch (err) {
     console.log(`::warning::Could not reach the worker to read stock: ${err.message}`);
+  }
+
+  // Pieces whose sizes Etsy counts separately. The changes go over as changes;
+  // a size the worker has no count for yet gets Etsy's number once, and only
+  // once — after that the worker's own count is the one that counts, since it
+  // goes down with every sale made here.
+  const variantDeltas = readJson("data/etsy-variant-deltas.json", { deltas: {} }).deltas || {};
+  const etsySizes = readJson("data/variant-stock.json", { stock: {} }).stock || {};
+  const variantQuantities = {};
+  let firstSizes = 0;
+  if (trackedSizes) {
+    for (const [pieceId, sizes] of Object.entries(etsySizes)) {
+      // Only pieces that can be bought here: the rest are sold on Etsy alone.
+      if (!Object.values(prices).includes(String(pieceId))) continue;
+      for (const [key, qty] of Object.entries(sizes)) {
+        if (trackedSizes[pieceId] && typeof trackedSizes[pieceId][key] === "number") continue;
+        (variantQuantities[pieceId] = variantQuantities[pieceId] || {})[key] = qty;
+        firstSizes++;
+      }
+    }
   }
 
   const quantities = {};
@@ -130,11 +154,15 @@ async function main() {
   }
 
   const payload = { prices, deltas, quantities };
+  if (Object.keys(variantDeltas).length) payload.variant_deltas = variantDeltas;
+  if (firstSizes) payload.variant_quantities = variantQuantities;
   if (etsyViews !== undefined) payload.etsy_views = etsyViews;
   console.log(
     `Sending ${Object.keys(prices).length} price mapping(s), ` +
       `${Object.keys(deltas).length} stock change(s), ` +
-      `${Object.keys(quantities).length} first count(s)` +
+      `${Object.keys(quantities).length} first count(s), ` +
+      `${Object.keys(variantDeltas).length} piece(s) with size changes, ` +
+      `${firstSizes} first size count(s)` +
       (etsyViews === undefined ? "." : `, ${etsyViews} Etsy view(s).`)
   );
   for (const [id, qty] of Object.entries(quantities)) {

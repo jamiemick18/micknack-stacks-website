@@ -120,6 +120,50 @@ async function allStock(env) {
   return out;
 }
 
+// A piece whose sizes Etsy counts separately also gets a count per size:
+//   vqty:<piece id>|<Name=Value|Name=Value>   how many of that size are left
+// The option part is the buyer's choices sorted by name, the same way the cart
+// builds a line id, so the site and the worker always spell a size alike. A
+// piece with no vqty keys is counted as a whole, exactly as before.
+
+function variantKey(options) {
+  if (!options || typeof options !== "object") return "";
+  return Object.keys(options)
+    .sort()
+    .map((name) => `${name}=${options[name]}`)
+    .join("|");
+}
+
+async function readVariantQty(env, pieceId, key) {
+  const raw = await env.STOCK.get(`vqty:${pieceId}|${key}`);
+  if (raw === null || raw === undefined || raw === "") return null;
+  const n = Number(raw);
+  return Number.isFinite(n) ? n : null;
+}
+
+async function pieceHasVariantStock(env, pieceId) {
+  const page = await env.STOCK.list({ prefix: `vqty:${pieceId}|`, limit: 1 });
+  return page.keys.length > 0;
+}
+
+async function allVariantStock(env) {
+  const out = {};
+  let cursor;
+  do {
+    const page = await env.STOCK.list({ prefix: "vqty:", cursor });
+    for (const entry of page.keys) {
+      const rest = entry.name.slice(5);
+      const cut = rest.indexOf("|");
+      if (cut < 0) continue;
+      const value = await env.STOCK.get(entry.name);
+      (out[rest.slice(0, cut)] = out[rest.slice(0, cut)] || {})[rest.slice(cut + 1)] = Number(value);
+    }
+    cursor = page.cursor;
+    if (page.list_complete) break;
+  } while (cursor);
+  return out;
+}
+
 // --------------------------------------------------------------- webhook ----
 
 function hexToBytes(hex) {
@@ -191,6 +235,26 @@ async function handleWebhook(request, env) {
     await env.STOCK.put(`qty:${pieceId}`, String(next));
   }
 
+  // The size each line was bought in rides on the session as line_<n>, put
+  // there at checkout. Stripe's own line items do not say which size, so this
+  // is the only way to count the right size down.
+  const metadata = event.data.object.metadata || {};
+  for (const [name, value] of Object.entries(metadata)) {
+    if (!name.startsWith("line_")) continue;
+    let pieceId, key, quantity;
+    try {
+      [pieceId, key, quantity] = JSON.parse(value);
+    } catch (err) {
+      continue;
+    }
+    const current = await readVariantQty(env, pieceId, key);
+    if (current === null) continue; // this size is not counted separately
+    await env.STOCK.put(
+      `vqty:${pieceId}|${key}`,
+      String(Math.max(0, current - (Number(quantity) || 1)))
+    );
+  }
+
   // Etsy and Stripe both email about an order already, but the phone HUB
   // is where she works, so it says so too.
   await notifyPhone(env, "order");
@@ -228,6 +292,32 @@ async function handleAdmin(request, env, cors) {
     if (current === null) continue; // untracked piece: leave it alone
     await env.STOCK.put(`qty:${pieceId}`, String(Math.max(0, current + amount)));
     written++;
+  }
+
+  // The same two ways for sizes: a first count set outright, then changes.
+  // Both are { piece id: { "Name=Value": n } }.
+  const variantQuantities = body.variant_quantities || {};
+  const variantDeltas = body.variant_deltas || {};
+
+  for (const [pieceId, sizes] of Object.entries(variantQuantities)) {
+    for (const [key, qty] of Object.entries(sizes || {})) {
+      await env.STOCK.put(
+        `vqty:${pieceId}|${key}`,
+        String(Math.max(0, Math.floor(Number(qty) || 0)))
+      );
+      written++;
+    }
+  }
+
+  for (const [pieceId, sizes] of Object.entries(variantDeltas)) {
+    for (const [key, change] of Object.entries(sizes || {})) {
+      const amount = Math.floor(Number(change) || 0);
+      if (!amount) continue;
+      const current = await readVariantQty(env, pieceId, key);
+      if (current === null) continue; // not counted here yet: leave it alone
+      await env.STOCK.put(`vqty:${pieceId}|${key}`, String(Math.max(0, current + amount)));
+      written++;
+    }
   }
 
   if (typeof etsyViews === "number" && etsyViews >= 0) {
@@ -1455,6 +1545,17 @@ async function handleHub(request, env, cors) {
     return json({ ok: true, qty }, 200, cors);
   }
 
+  // One size of a piece, set outright: { piece, key: "Hoop Diameter=5 mm", qty }.
+  if (action === "setvqty") {
+    const piece = cleanText(body.piece, 64);
+    if (!HEART_ID.test(piece)) return json({ error: "Not a piece we know." }, 400, cors);
+    const key = cleanText(body.key, 200);
+    if (!key) return json({ error: "Which size?" }, 400, cors);
+    const qty = Math.max(0, Math.floor(Number(body.qty) || 0));
+    await env.STOCK.put(`vqty:${piece}|${key}`, String(qty));
+    return json({ ok: true, qty }, 200, cors);
+  }
+
   if (action === "hide") {
     const piece = cleanText(body.piece, 64);
     if (!HEART_ID.test(piece)) return json({ error: "Not a piece we know." }, 400, cors);
@@ -1541,6 +1642,28 @@ async function handleCheckout(request, env, cors, origin) {
     if (left < wanted) unavailable.push({ id: pieceId, left: Math.max(0, left), wanted });
   }
 
+  // A piece whose sizes are counted separately is also held to the count of the
+  // size chosen: 12 of one size is no use when only 10 of that size are left,
+  // even if the piece as a whole has plenty. Lines of the same size are added
+  // together first, for the same reason as above.
+  const wantedPerSize = new Map();
+  for (const line of requested) {
+    const pieceId = await pieceForPrice(env, line.price);
+    if (!pieceId || !(await pieceHasVariantStock(env, pieceId))) continue;
+    const key = variantKey(line.options);
+    const id = `${pieceId}|${key}`;
+    const entry = wantedPerSize.get(id) || { pieceId, key, wanted: 0 };
+    entry.wanted += line.quantity;
+    wantedPerSize.set(id, entry);
+  }
+  for (const { pieceId, key, wanted } of wantedPerSize.values()) {
+    const left = await readVariantQty(env, pieceId, key);
+    // A size the worker has no count for is not one this piece offers.
+    if (left === null || left < wanted) {
+      unavailable.push({ id: pieceId, size: key, left: Math.max(0, left || 0), wanted });
+    }
+  }
+
   if (unavailable.length) {
     return json(
       {
@@ -1568,6 +1691,18 @@ async function handleCheckout(request, env, cors, origin) {
     if (!chosen) continue;
     const pieceId = (await pieceForPrice(env, line.price)) || line.price;
     metadata[`opt_${String(pieceId).slice(0, 36)}`] = chosen.slice(0, 500);
+  }
+
+  // One entry per line, so the webhook can count the right size down. Stripe
+  // allows 50 keys; the cart is capped at 40 lines, and opt_ keys are at most
+  // one per piece, so the two together can't pass it by much — lines beyond
+  // the limit simply aren't counted per size.
+  let lineNumber = 0;
+  for (const line of requested) {
+    const pieceId = await pieceForPrice(env, line.price);
+    if (!pieceId || !(await pieceHasVariantStock(env, pieceId))) continue;
+    if (Object.keys(metadata).length >= 50) break;
+    metadata[`line_${lineNumber++}`] = JSON.stringify([pieceId, variantKey(line.options), line.quantity]).slice(0, 500);
   }
 
   try {
@@ -1622,8 +1757,12 @@ export default {
       // Hidden pieces ride along with the counts: the shop asks this once on
       // every page, and hiding something from a phone has to reach shoppers
       // as fast as selling the last one does.
-      const [stock, hidden] = await Promise.all([allStock(env), readHidden(env)]);
-      return json({ stock, hidden: Object.keys(hidden) }, 200, {
+      const [stock, hidden, variants] = await Promise.all([
+        allStock(env),
+        readHidden(env),
+        allVariantStock(env),
+      ]);
+      return json({ stock, variants, hidden: Object.keys(hidden) }, 200, {
         ...cors,
         "Cache-Control": "no-store",
       });

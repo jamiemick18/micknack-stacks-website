@@ -184,7 +184,19 @@ function renderProduct(product) {
                    <select id="${id}" data-option-name="${escapeHtml(variation.name)}">
                      <option value="">Choose ${escapeHtml(variation.name.toLowerCase())}</option>
                      ${(variation.options || [])
-                       .map((opt) => `<option value="${escapeHtml(opt)}">${escapeHtml(opt)}</option>`)
+                       .map((opt) => {
+                         // Like Etsy: a size with none left stays on the list
+                         // but can't be picked. Only worked out when the piece
+                         // has this one option, since that is what the counts
+                         // are kept against.
+                         const size =
+                           variations.length === 1
+                             ? window.MICKNACK_STOCK.sizeOf(product.id, { [variation.name]: opt })
+                             : { soldOut: false };
+                         return size.soldOut
+                           ? `<option value="${escapeHtml(opt)}" disabled>${escapeHtml(opt)} — sold out</option>`
+                           : `<option value="${escapeHtml(opt)}">${escapeHtml(opt)}</option>`;
+                       })
                        .join("")}
                    </select>
                  </div>`;

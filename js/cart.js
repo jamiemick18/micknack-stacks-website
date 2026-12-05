@@ -130,6 +130,17 @@ document.addEventListener("click", (event) => {
     return;
   }
 
+  // A tab left open can still offer a size that has sold out since.
+  const stockApi = window.MICKNACK_STOCK;
+  if (stockApi && stockApi.sizeOf(button.dataset.id, options).soldOut) {
+    const note = optionRoot && optionRoot.querySelector("[data-option-error]");
+    if (note) {
+      note.textContent = "Sorry, that size just sold out.";
+      note.hidden = false;
+    }
+    return;
+  }
+
   Cart.add({
     id: button.dataset.id,
     price_id: button.dataset.priceId,

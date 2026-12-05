@@ -14,6 +14,32 @@ window.MICKNACK_STOCK = {
   // take effect at once, without waiting for anyone to publish a file.
   liveHidden: null,
 
+  // Live counts per size, from the worker, for pieces whose sizes are counted
+  // separately. A piece that is not in here is counted as a whole.
+  liveVariants: null,
+
+  // The key a size is stored under: the choices sorted by option name, joined
+  // as "Name=Value|Name=Value". The cart and the worker spell it the same way.
+  sizeKey(options) {
+    const chosen = options || {};
+    return Object.keys(chosen)
+      .sort()
+      .map((name) => `${name}=${chosen[name]}`)
+      .join("|");
+  },
+
+  /**
+   * How many of one size are left, or null when this piece is not counted by
+   * size (or the worker has not answered). {qty, soldOut, tracked}.
+   */
+  sizeOf(pieceId, options) {
+    const sizes = this.liveVariants && this.liveVariants[String(pieceId)];
+    if (!sizes) return { qty: null, soldOut: false, tracked: false };
+    const qty = sizes[this.sizeKey(options)];
+    if (typeof qty !== "number") return { qty: null, soldOut: false, tracked: false };
+    return { qty, soldOut: qty <= 0, tracked: true };
+  },
+
   async loadLive(endpoint) {
     try {
       const response = await fetch(endpoint, { cache: "no-store" });
@@ -21,6 +47,8 @@ window.MICKNACK_STOCK = {
       const data = await response.json();
       if (!data || typeof data.stock !== "object") return false;
       this.live = data.stock;
+      // Counts per size, for the pieces Etsy counts that way: { piece: { size: n } }.
+      if (data.variants && typeof data.variants === "object") this.liveVariants = data.variants;
       if (Array.isArray(data.hidden)) this.liveHidden = new Set(data.hidden);
       return true;
     } catch (err) {

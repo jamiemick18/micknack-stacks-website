@@ -126,10 +126,51 @@ export function optionsFromInventory(inventory) {
     .map(([name, options]) => ({ name, options }));
 }
 
+// How many of each size Etsy says it has, when Etsy counts sizes separately.
+//
+// Etsy keeps one count for a whole listing unless the listing is set to count
+// by an option (quantity_on_property). Only then is there a number per size to
+// copy, so a listing that isn't set up that way answers null and stays counted
+// as one piece on the site, as it always has.
+//
+// A size is keyed the way the cart and the worker spell it: the choices sorted
+// by option name, "Name=Value", joined with "|".
+export function variantStockFromInventory(inventory) {
+  if (!inventory || !Array.isArray(inventory.products)) return null;
+  const counted = new Set((inventory.quantity_on_property || []).map(Number));
+  if (!counted.size) return null;
+
+  const stock = {};
+  for (const product of inventory.products) {
+    if (!sellable(product)) continue;
+    const values = product.property_values || [];
+    // Counted on only some of its options: the rest share a count we can't
+    // split, so this listing is left as one piece.
+    if (!values.length || !values.every((v) => counted.has(Number(v.property_id)))) return null;
+
+    const parts = values
+      .map((v) => [(v.property_name || "").trim(), tidyChoice((v.values || [])[0] ?? "")])
+      .filter(([name, choice]) => name && choice)
+      .sort((a, b) => (a[0] < b[0] ? -1 : a[0] > b[0] ? 1 : 0))
+      .map(([name, choice]) => `${name}=${choice}`);
+    if (!parts.length) return null;
+
+    const key = parts.join("|");
+    const quantity = (product.offerings || [])
+      .filter((offering) => offering.is_enabled !== false)
+      .reduce((sum, offering) => sum + (Number(offering.quantity) || 0), 0);
+    stock[key] = (stock[key] || 0) + quantity;
+  }
+  return Object.keys(stock).length ? stock : null;
+}
+
 // Ask Etsy for every listing's options. Listings are done one at a time on
 // purpose: in a burst, Etsy starts refusing, and a refused listing would look
 // exactly like a listing with no options and quietly drop its drop-downs.
-export async function fetchVariations(listingIds, { clientId, apiKey, accessToken, log = () => {} }) {
+export async function fetchVariations(
+  listingIds,
+  { clientId, apiKey, accessToken, log = () => {}, variantStock = {} }
+) {
   const headers = { "x-api-key": apiKey, Authorization: `Bearer ${accessToken}` };
   const variations = {};
   let withOptions = 0;
@@ -142,6 +183,9 @@ export async function fetchVariations(listingIds, { clientId, apiKey, accessToke
       variations[id] = options;
       withOptions++;
     }
+    // Filled in for the caller: sizes Etsy counts on their own.
+    const sizes = variantStockFromInventory(inventory);
+    if (sizes) variantStock[id] = sizes;
   }
 
   log(`${withOptions} of ${listingIds.length} listing(s) have options on Etsy.`);
@@ -160,8 +204,9 @@ export function renderVariationsFile(variations, titles, { syncedAt }) {
     "// Do not hand-edit: the next sync overwrites it. Change the options on the",
     "// Etsy listing instead and they appear here.",
     "//",
-    "// Stock counts the PIECE, not each option: choosing 6 mm or 8 mm draws on the",
-    "// same count. All options of a piece share its price.",
+    "// Stock counts the PIECE unless Etsy counts its sizes separately, in which",
+    "// case each size has its own count (see data/variant-stock.json). All options",
+    "// of a piece share its price.",
     "//",
     `// Last read from Etsy: ${syncedAt}`,
     "",

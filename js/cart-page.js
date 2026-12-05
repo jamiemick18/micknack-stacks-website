@@ -14,6 +14,10 @@ const STOCK_ENDPOINT = "https://micknack-checkout.jamie-mick18.workers.dev/stock
 // listed is untracked and always available.
 let stockMap = null;
 
+// piece id -> { size -> how many of that size are left }, for the pieces Etsy
+// counts by size. Null until the worker answers.
+let sizeMap = null;
+
 function escapeHtml(str) {
   const div = document.createElement("div");
   div.textContent = str ?? "";
@@ -44,13 +48,40 @@ function problemLines() {
   return items
     .map((item) => {
       const left = availableFor(item.id);
-      if (left === null) return null;
-      const wanted = wantedPerPiece[item.id];
-      if (left <= 0) return { item, left: 0, wanted, kind: "sold_out" };
-      if (wanted > left) return { item, left, wanted, kind: "too_many" };
+      if (left !== null) {
+        const wanted = wantedPerPiece[item.id];
+        if (left <= 0) return { item, left: 0, wanted, kind: "sold_out" };
+        if (wanted > left) return { item, left, wanted, kind: "too_many" };
+      }
+
+      // The piece has enough, but the size chosen may not. Each size is one
+      // cart line, so there is nothing to add up.
+      const sizeLeft = leftInSize(item);
+      if (sizeLeft !== null) {
+        if (sizeLeft <= 0) return { item, left: 0, wanted: item.quantity, kind: "sold_out", size: true };
+        if (item.quantity > sizeLeft) {
+          return { item, left: sizeLeft, wanted: item.quantity, kind: "too_many", size: true };
+        }
+      }
       return null;
     })
     .filter(Boolean);
+}
+
+// How many of the chosen size are left, or null when the piece isn't counted
+// by size (or the worker hasn't said).
+function leftInSize(item) {
+  const sizes = sizeMap && sizeMap[item.id];
+  if (!sizes) return null;
+  // Spelled the way the worker keys it: choices sorted by name, "Name=Value"
+  // joined with "|". (Kept here because this page does not load stock.js.)
+  const options = item.options || {};
+  const key = Object.keys(options)
+    .sort()
+    .map((name) => `${name}=${options[name]}`)
+    .join("|");
+  const left = sizes[key];
+  return typeof left === "number" ? left : null;
 }
 
 function fixCart() {
@@ -64,7 +95,14 @@ function fixCart() {
 
   // Too many: trim from the last line of that piece backwards until the
   // piece's lines add up to what's in stock.
-  const overPieces = [...new Set(problems.filter((p) => p.kind === "too_many").map((p) => p.item.id))];
+  // A size with too many in the cart is trimmed to what that size has.
+  problems
+    .filter((p) => p.kind === "too_many" && p.size)
+    .forEach((p) => Cart.setQuantity(Cart.lineId(p.item), p.left));
+
+  const overPieces = [
+    ...new Set(problems.filter((p) => p.kind === "too_many" && !p.size).map((p) => p.item.id)),
+  ];
   overPieces.forEach((pieceId) => {
     const left = availableFor(pieceId);
     const lines = Cart.items().filter((item) => item.id === pieceId);
@@ -102,12 +140,14 @@ function renderCartPage() {
   }
 
   const problems = problemLines();
-  const problemIds = new Set(problems.map((p) => p.item.id));
+  // Whole-piece problems flag every line of the piece; a size problem flags
+  // only the line in that size.
+  const problemIds = new Set(problems.map((p) => (p.size ? Cart.lineId(p.item) : p.item.id)));
   const subtotal = Cart.total();
 
   // One entry per piece, not per line: a piece in two options is still one
   // problem to the shopper.
-  const problemsByPiece = [...new Map(problems.map((p) => [p.item.id, p])).values()];
+  const problemsByPiece = [...new Map(problems.map((p) => [p.size ? Cart.lineId(p.item) : p.item.id, p])).values()];
 
   const banner = problems.length
     ? `<div class="cart-alert">
@@ -120,7 +160,9 @@ function renderCartPage() {
            ${problemsByPiece
              .map(
                (p) =>
-                 `<li><strong>${escapeHtml(p.item.title)}</strong> — ${
+                 `<li><strong>${escapeHtml(p.item.title)}</strong>${
+                   p.size ? ` (${escapeHtml(Object.values(p.item.options || {}).join(", "))})` : ""
+                 } — ${
                    p.kind === "sold_out"
                      ? "just sold out"
                      : `only ${p.left} left, your cart has ${p.wanted}${
@@ -147,7 +189,7 @@ function renderCartPage() {
         .map((item) => {
           const line = Cart.lineId(item);
           const left = availableFor(item.id);
-          const flagged = problemIds.has(item.id);
+          const flagged = problemIds.has(item.id) || problemIds.has(Cart.lineId(item));
           const note =
             left !== null && left > 0 && left <= 2 && !flagged
               ? `<span class="cart-flag low">Only ${left} left</span>`
@@ -256,7 +298,14 @@ cartRoot.addEventListener("click", async (event) => {
     if (response.status === 409) {
       stockMap = stockMap || {};
       (data.items || []).forEach((entry) => {
-        stockMap[entry.id] = entry.left;
+        // A size that ran short says which size; it must not overwrite the
+        // count for the whole piece.
+        if (entry.size !== undefined) {
+          sizeMap = sizeMap || {};
+          (sizeMap[entry.id] = sizeMap[entry.id] || {})[entry.size] = entry.left;
+        } else {
+          stockMap[entry.id] = entry.left;
+        }
       });
       renderCartPage();
       const refreshed = document.getElementById("checkout-error");
@@ -286,6 +335,7 @@ fetch(STOCK_ENDPOINT, { cache: "no-store" })
   .then((data) => {
     if (!data || typeof data.stock !== "object") return;
     stockMap = data.stock;
+    if (data.variants && typeof data.variants === "object") sizeMap = data.variants;
     renderCartPage();
   })
   .catch(() => {});
