@@ -382,6 +382,15 @@ async function traffic() {
 // reach the bank, and what the last month took. Anything more belongs in
 // Etsy's and Stripe's own pages, which the Welcome screen links to.
 
+// Two views of every figure: this calendar month, and everything ever.
+function monthStartSeconds() {
+  const now = new Date();
+  return Math.floor(new Date(now.getFullYear(), now.getMonth(), 1).getTime() / 1000);
+}
+
+// All-time figures take a lot of calls, so they are kept for a few minutes.
+let moneyCache = null;
+
 async function stripeMoney() {
   const key = envValue("STRIPE_SECRET_KEY_LIVE");
   if (!key) return { ok: false, why: "no live Stripe key in .env" };
@@ -396,22 +405,28 @@ async function stripeMoney() {
   };
 
   try {
-    const since = Math.floor(Date.now() / 1000) - 30 * 86400;
-    const [balance, payouts, charges] = await Promise.all([
-      get("/balance"),
-      get("/payouts?limit=1"),
-      get(`/charges?limit=100&created[gte]=${since}`),
-    ]);
+    const [balance, payouts] = await Promise.all([get("/balance"), get("/payouts?limit=1")]);
+
+    // Every charge ever, a hundred at a time.
+    const charges = [];
+    let after = "";
+    for (let page = 0; page < 30; page++) {
+      const batch = await get(`/charges?limit=100${after ? "&starting_after=" + after : ""}`);
+      charges.push(...(batch.data || []));
+      if (!batch.has_more || !batch.data.length) break;
+      after = batch.data[batch.data.length - 1].id;
+    }
 
     const sum = (rows) => rows.reduce((total, row) => total + (row.amount || 0), 0);
-    const paid = (charges.data || []).filter((charge) => charge.paid && !charge.refunded);
+    const paid = charges.filter((charge) => charge.paid && !charge.refunded);
+    const thisMonth = paid.filter((charge) => charge.created >= monthStartSeconds());
 
     return {
       ok: true,
       available: sum(balance.available || []),
       pending: sum(balance.pending || []),
-      month_gross: sum(paid),
-      month_orders: paid.length,
+      month: { gross: sum(thisMonth), orders: thisMonth.length },
+      all: { gross: sum(paid), orders: paid.length },
       last_payout: (payouts.data || [])[0]
         ? {
             amount: payouts.data[0].amount,
@@ -443,39 +458,67 @@ async function etsyMoney() {
     const token = await tokenRes.json();
     if (token.error) return { ok: false, why: `Etsy would not sign in (${token.error})` };
 
-    // Etsy refuses a window longer than 31 days, so a month is what it is.
-    const max = Math.floor(Date.now() / 1000);
-    const min = max - 30 * 86400;
     const shopId = envValue("ETSY_SHOP_ID") || "67609393";
-    const res = await fetch(
-      `https://api.etsy.com/v3/application/shops/${shopId}/payment-account/ledger-entries` +
-        `?min_created=${min}&max_created=${max}&limit=100`,
-      { headers: { "x-api-key": apiKey, Authorization: `Bearer ${token.access_token}` } }
-    );
-    if (!res.ok) return { ok: false, why: `Etsy answered ${res.status}` };
-    const ledger = await res.json();
-    const rows = ledger.results || [];
+    const headers = { "x-api-key": apiKey, Authorization: `Bearer ${token.access_token}` };
+
+    // Etsy refuses a window longer than 31 days, so history is read in
+    // 30-day slices walking back from now, each paged through, until three
+    // empty slices in a row say the shop had not started yet.
+    const rows = [];
+    let max = Math.floor(Date.now() / 1000);
+    let empty = 0;
+    for (let slice = 0; slice < 60 && empty < 3; slice++) {
+      const min = max - 30 * 86400;
+      let got = 0;
+      for (let offset = 0; offset < 5000; offset += 100) {
+        const res = await fetch(
+          `https://api.etsy.com/v3/application/shops/${shopId}/payment-account/ledger-entries` +
+            `?min_created=${min}&max_created=${max}&limit=100&offset=${offset}`,
+          { headers }
+        );
+        if (!res.ok) {
+          if (slice === 0) return { ok: false, why: `Etsy answered ${res.status}` };
+          empty = 99; // older history unreadable: keep what we have
+          break;
+        }
+        const page = await res.json();
+        const batch = page.results || [];
+        rows.push(...batch);
+        got += batch.length;
+        if (batch.length < 100) break;
+        await new Promise((r) => setTimeout(r, 250));
+      }
+      empty = got ? 0 : empty + 1;
+      max = min;
+      await new Promise((r) => setTimeout(r, 250));
+    }
 
     // Etsy's ledger is one line per thing that happened: sales positive, its
     // cut and the postage negative. Grouping them is the only way to see what
-    // a month actually left behind.
-    const byType = {};
-    for (const row of rows) byType[row.ledger_type] = (byType[row.ledger_type] || 0) + row.amount;
+    // a period actually left behind.
+    const summarise = (list) => {
+      const byType = {};
+      for (const row of list) byType[row.ledger_type] = (byType[row.ledger_type] || 0) + row.amount;
+      const gross = byType.PAYMENT_GROSS || 0;
+      const fees = Object.entries(byType)
+        .filter(([type, amount]) => amount < 0 && !/^DISBURSE/i.test(type) && type !== "sales_tax")
+        .reduce((total, [, amount]) => total + amount, 0);
+      return {
+        gross,
+        fees,
+        net: gross + fees,
+        paid_out: Math.abs(byType.DISBURSE2 || byType.DISBURSE || 0),
+        entries: list.length,
+      };
+    };
 
-    const gross = byType.PAYMENT_GROSS || 0;
-    const fees = Object.entries(byType)
-      .filter(([type, amount]) => amount < 0 && !/^DISBURSE/i.test(type) && type !== "sales_tax")
-      .reduce((total, [, amount]) => total + amount, 0);
-
+    const newest = rows.reduce((best, row) => (!best || row.create_date > best.create_date ? row : best), null);
+    const start = monthStartSeconds();
     return {
       ok: true,
-      balance: rows.length ? rows[0].balance : 0,
-      gross,
-      fees,
-      net: gross + fees,
-      paid_out: Math.abs(byType.DISBURSE2 || byType.DISBURSE || 0),
-      entries: rows.length,
-      capped: Boolean(ledger.count && ledger.count > rows.length),
+      balance: newest ? newest.balance : 0,
+      month: summarise(rows.filter((row) => row.create_date >= start)),
+      all: summarise(rows),
     };
   } catch (err) {
     return { ok: false, why: err.message };
@@ -1191,8 +1234,11 @@ const server = createServer(async (req, res) => {
     }
 
     if (req.url === "/api/money") {
-      const [etsy, stripe] = await Promise.all([etsyMoney(), stripeMoney()]);
-      return json(200, { etsy, stripe });
+      if (!moneyCache || Date.now() - moneyCache.at > 5 * 60 * 1000) {
+        const [etsy, stripe] = await Promise.all([etsyMoney(), stripeMoney()]);
+        moneyCache = { at: Date.now(), body: { etsy, stripe } };
+      }
+      return json(200, moneyCache.body);
     }
 
     if (req.url === "/api/traffic") return json(200, await traffic());

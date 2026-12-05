@@ -7,7 +7,7 @@
 const cartRoot = document.getElementById("cart-contents");
 document.getElementById("year").textContent = new Date().getFullYear();
 
-const SHIPPING = 5;
+const SHIPPING = 0; // free shipping, matching Etsy
 const STOCK_ENDPOINT = "https://micknack-checkout.jamie-mick18.workers.dev/stock";
 
 // id -> how many are left. Null until the worker answers; a piece that isn't
@@ -224,9 +224,9 @@ function renderCartPage() {
 
     <div class="cart-summary">
       <div class="cart-row"><span>Subtotal</span><span>${money(subtotal)}</span></div>
-      <div class="cart-row"><span>Shipping</span><span>${money(SHIPPING)}</span></div>
+      <div class="cart-row"><span>Shipping</span><span>${SHIPPING ? money(SHIPPING) : "Free"}</span></div>
       <div class="cart-row cart-total"><span>Total</span><span>${money(subtotal + SHIPPING)}</span></div>
-      <p class="cart-note">One flat $5 shipping charge, however many pieces you order. Ships from Colorado.</p>
+      <p class="cart-note">Free shipping on every order. Ships from Colorado.</p>
       <button type="button" class="btn btn-primary btn-lg" id="checkout"${problems.length ? " disabled" : ""}>Checkout</button>
       <p class="cart-error" id="checkout-error" hidden></p>
       <a class="cart-keep" href="index.html#shop">Keep shopping</a>

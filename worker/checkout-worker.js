@@ -31,7 +31,7 @@ const ALLOWED_ORIGINS = [
   "http://localhost:5173",
 ];
 
-const SHIPPING_CENTS = 500; // flat $5.00, charged once per order
+const SHIPPING_CENTS = 0; // free shipping, to match Etsy (was a flat $5.00 per order)
 const MAX_LINES = 40;
 const MAX_QTY = 20;
 
@@ -1722,7 +1722,7 @@ async function handleCheckout(request, env, cors, origin) {
       shipping_options: [
         {
           shipping_rate_data: {
-            display_name: "Shipping",
+            display_name: "Free shipping",
             type: "fixed_amount",
             fixed_amount: { amount: SHIPPING_CENTS, currency: "usd" },
           },

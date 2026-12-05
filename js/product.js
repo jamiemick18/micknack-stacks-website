@@ -11,7 +11,7 @@ const isLocalhost = ["localhost", "127.0.0.1", "[::1]"].includes(location.hostna
 const stripeEnabled =
   stripeData.mode === "live" || (stripeData.mode === "test" && isLocalhost);
 
-const SHIPPING_NOTE = "Flat $5 shipping, ships from Colorado";
+const SHIPPING_NOTE = "Free shipping, ships from Colorado";
 
 function escapeHtml(str) {
   const div = document.createElement("div");

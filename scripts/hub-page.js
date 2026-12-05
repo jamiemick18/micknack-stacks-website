@@ -174,6 +174,7 @@ export function page() {
     gap: 10px; margin-top: 12px; font-size: .86rem; flex-wrap: wrap;
   }
   .ofoot a { color: var(--gold); text-decoration: none; font-size: .78rem; }
+  .pirate-row { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin: 0 0 14px; }
   .ofoot button { padding: 6px 14px; font-size: .78rem; }
   .away {
     font-size: .68rem; letter-spacing: .14em; text-transform: uppercase;
@@ -338,9 +339,11 @@ export function page() {
     <div class="tiles" id="home-tiles"></div>
 
     <h3 class="away">To send out</h3>
+    <p class="pirate-row"><button type="button" id="pirate-btn">Open Pirate Ship</button>
+      <span class="quiet" id="pirate-note"></span></p>
     <div id="home-orders">Checking Etsy and Stripe…</div>
 
-    <h3 class="away">Money, last 30 days</h3>
+    <h3 class="away">Money</h3>
     <div class="money" id="home-money">Asking Etsy and Stripe…</div>
     <div class="doors">
       <a class="door" href="#/inventory"><b>Inventory</b><span>Counts, sold out, hidden</span></a>
@@ -789,6 +792,51 @@ function paintHome() {
 }
 
 /* ---------- orders to send ---------- */
+// The button under "To send out". Pirate Ship cannot be opened with an
+// address already in it, so it copies the address of the next website order
+// waiting and opens Pirate Ship to paste it into. Each press moves on to the
+// next order, so several can be done one after another. With nothing waiting
+// it just opens Pirate Ship.
+var pirateNext = 0;
+function setupPirateButton(siteOrders) {
+  var btn = document.getElementById("pirate-btn");
+  var note = document.getElementById("pirate-note");
+  if (!btn) return;
+  if (pirateNext >= siteOrders.length) pirateNext = 0;
+
+  if (!siteOrders.length) {
+    btn.textContent = "Open Pirate Ship";
+    note.textContent = "No website orders waiting right now.";
+  } else {
+    var who = siteOrders[pirateNext].name || "next order";
+    btn.textContent = "Copy " + who + "’s address & open Pirate Ship";
+    note.textContent = siteOrders.length > 1
+      ? "Order " + (pirateNext + 1) + " of " + siteOrders.length + " — each press moves to the next."
+      : "Paste it into Pirate Ship’s address box.";
+  }
+
+  btn.onclick = function () {
+    // Open first, straight from the click, or the browser blocks the tab.
+    window.open("https://ship.pirateship.com/", "_blank", "noopener");
+    if (!siteOrders.length) return;
+    var order = siteOrders[pirateNext];
+    var text = order.address_text || "";
+    var done = function () {
+      note.textContent = "Copied " + (order.name || "the address") + " — paste it into Pirate Ship.";
+    };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(done, function () { note.textContent = "Could not copy — use the button on the order below."; });
+    } else {
+      note.textContent = "Could not copy — use the button on the order below.";
+    }
+    pirateNext = (pirateNext + 1) % siteOrders.length;
+    if (siteOrders.length > 1) {
+      var upcoming = siteOrders[pirateNext].name || "next order";
+      btn.textContent = "Copy " + upcoming + "’s address & open Pirate Ship";
+    }
+  };
+}
+
 var ordersLoaded = false;
 function loadOrders() {
   if (ordersLoaded) return;
@@ -813,6 +861,7 @@ function loadOrders() {
     var today = new Date();
     var h = "";
     var siteOrders = all.filter(function (o) { return o.from === "Your site"; });
+    setupPirateButton(siteOrders);
     if (siteOrders.length) {
       h += "<p class='sub'><b>" + siteOrders.length + "</b> website order" + (siteOrders.length === 1 ? "" : "s") +
         " to post. <a href='/api/pirateship.csv'>Download them all for Pirate Ship</a> " +
@@ -882,55 +931,49 @@ function loadOrders() {
 }
 
 /* ---------- money ---------- */
-var moneyLoaded = false;
+var moneyLoaded = false, moneyData = null;
 function loadMoney() {
   if (moneyLoaded) return;
   moneyLoaded = true;
   var host = document.getElementById("home-money");
   fetch("/api/money").then(function (r) { return r.json(); }).then(function (d) {
-    var h = "";
-
-    h += "<div class='purse'><h4>Etsy</h4>";
-    if (!d.etsy.ok) {
-      h += "<p class='quiet'>Not available — " + esc(d.etsy.why) + "</p>";
-    } else {
-      h += "<span class='big'>" + money(d.etsy.balance) + "</span>";
-      h += "<span class='bigk'>in your Etsy account now</span>";
-      h += "<dl>";
-      h += "<dt>Sales</dt><dd>" + money(d.etsy.gross) + "</dd>";
-      h += "<dt>Etsy's cut, postage, ads</dt><dd class='minus'>" + money(d.etsy.fees) + "</dd>";
-      h += "<dt><b>Kept</b></dt><dd><b>" + money(d.etsy.net) + "</b></dd>";
-      h += "<dt>Paid out to you</dt><dd>" + money(d.etsy.paid_out) + "</dd>";
-      h += "</dl>";
-      if (d.etsy.capped) h += "<p class='quiet' style='margin-top:10px'>Busy month — only the latest 100 entries counted.</p>";
-    }
-    h += "</div>";
-
-    h += "<div class='purse'><h4>Your own site (Stripe)</h4>";
-    if (!d.stripe.ok) {
-      h += "<p class='quiet'>Not available — " + esc(d.stripe.why) + "</p>";
-    } else if (!d.stripe.month_orders && !d.stripe.available && !d.stripe.pending) {
-      h += "<span class='big'>$0.00</span><span class='bigk'>no orders here yet</span>";
-      h += "<p class='quiet'>Every sale here keeps the whole price. No marketplace cut.</p>";
-    } else {
-      h += "<span class='big'>" + money(d.stripe.available + d.stripe.pending) + "</span>";
-      h += "<span class='bigk'>in Stripe now</span>";
-      h += "<dl>";
-      h += "<dt>Ready to pay out</dt><dd>" + money(d.stripe.available) + "</dd>";
-      h += "<dt>Still clearing</dt><dd>" + money(d.stripe.pending) + "</dd>";
-      h += "<dt>Taken this month</dt><dd>" + money(d.stripe.month_gross) + "</dd>";
-      h += "<dt>Orders</dt><dd>" + d.stripe.month_orders + "</dd>";
-      if (d.stripe.last_payout)
-        h += "<dt>Last payout</dt><dd>" + money(d.stripe.last_payout.amount) + " &middot; " + esc(d.stripe.last_payout.on) + "</dd>";
-      h += "</dl>";
-    }
-    h += "</div>";
-
-    host.innerHTML = h;
+    moneyData = d;
+    drawMoney();
   }).catch(function (err) {
     moneyLoaded = false;
     host.innerHTML = "<p class='quiet'>Could not reach them: " + esc(err.message) + "</p>";
   });
+}
+function etsyPurse(d, p, label) {
+  var h = "<div class='purse'><h4>Etsy &middot; " + label + "</h4>";
+  if (!d.etsy.ok) return h + "<p class='quiet'>Not available — " + esc(d.etsy.why) + "</p></div>";
+  var e = d.etsy[p];
+  h += "<span class='big'>" + money(e.net) + "</span><span class='bigk'>kept " + label + "</span><dl>";
+  h += "<dt>Sales</dt><dd>" + money(e.gross) + "</dd>";
+  h += "<dt>Etsy's cut, postage, ads</dt><dd class='minus'>" + money(e.fees) + "</dd>";
+  h += "<dt>Paid out to you</dt><dd>" + money(e.paid_out) + "</dd>";
+  if (p === "all") h += "<dt>In your Etsy account now</dt><dd>" + money(d.etsy.balance) + "</dd>";
+  return h + "</dl></div>";
+}
+function sitePurse(d, p, label) {
+  var h = "<div class='purse'><h4>My site &middot; " + label + "</h4>";
+  if (!d.stripe.ok) return h + "<p class='quiet'>Not available — " + esc(d.stripe.why) + "</p></div>";
+  var s = d.stripe[p];
+  h += "<span class='big'>" + money(s.gross) + "</span><span class='bigk'>taken " + label + "</span><dl>";
+  h += "<dt>Orders</dt><dd>" + s.orders + "</dd>";
+  if (p === "all") {
+    h += "<dt>Ready to pay out</dt><dd>" + money(d.stripe.available) + "</dd>";
+    h += "<dt>Still clearing</dt><dd>" + money(d.stripe.pending) + "</dd>";
+    if (d.stripe.last_payout)
+      h += "<dt>Last payout</dt><dd>" + money(d.stripe.last_payout.amount) + " &middot; " + esc(d.stripe.last_payout.on) + "</dd>";
+  }
+  return h + "</dl></div>";
+}
+function drawMoney() {
+  var d = moneyData;
+  document.getElementById("home-money").innerHTML =
+    etsyPurse(d, "all", "all time") + etsyPurse(d, "month", "this month") +
+    sitePurse(d, "all", "all time") + sitePurse(d, "month", "this month");
 }
 
 /* ---------- traffic ---------- */
