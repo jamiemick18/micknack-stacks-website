@@ -15,3 +15,7 @@ data/shipped.json
 # wrangler keeps a local cache with the account name in it. Not secret, but
 # not something a public repo needs either.
 .wrangler/
+
+# Revenue and order counts per state, written by `npm run sales`. Private:
+# this repo is public, and it is nobody's business how much the shop takes.
+sales-data/
