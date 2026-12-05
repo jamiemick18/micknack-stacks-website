@@ -7,7 +7,8 @@
 const cartRoot = document.getElementById("cart-contents");
 document.getElementById("year").textContent = new Date().getFullYear();
 
-const SHIPPING = 0; // free shipping, matching Etsy
+const SHIPPING_FLAT = 5; // flat $5.00 per order...
+const FREE_SHIPPING_FROM = 30; // ...free once the pieces come to $30 or more
 const STOCK_ENDPOINT = "https://micknack-checkout.jamie-mick18.workers.dev/stock";
 
 // id -> how many are left. Null until the worker answers; a piece that isn't
@@ -224,9 +225,9 @@ function renderCartPage() {
 
     <div class="cart-summary">
       <div class="cart-row"><span>Subtotal</span><span>${money(subtotal)}</span></div>
-      <div class="cart-row"><span>Shipping</span><span>${SHIPPING ? money(SHIPPING) : "Free"}</span></div>
-      <div class="cart-row cart-total"><span>Total</span><span>${money(subtotal + SHIPPING)}</span></div>
-      <p class="cart-note">Free shipping on every order. Ships from Colorado.</p>
+      <div class="cart-row"><span>Shipping</span><span>${subtotal >= FREE_SHIPPING_FROM ? "Free" : money(SHIPPING_FLAT)}</span></div>
+      <div class="cart-row cart-total"><span>Total</span><span>${money(subtotal + (subtotal >= FREE_SHIPPING_FROM ? 0 : SHIPPING_FLAT))}</span></div>
+      <p class="cart-note">${subtotal >= FREE_SHIPPING_FROM ? "You get free shipping." : "Add " + money(FREE_SHIPPING_FROM - subtotal) + " more for free shipping."} Ships from Colorado.</p>
       <button type="button" class="btn btn-primary btn-lg" id="checkout"${problems.length ? " disabled" : ""}>Checkout</button>
       <p class="cart-error" id="checkout-error" hidden></p>
       <a class="cart-keep" href="index.html#shop">Keep shopping</a>

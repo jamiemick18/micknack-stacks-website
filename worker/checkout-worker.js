@@ -31,7 +31,8 @@ const ALLOWED_ORIGINS = [
   "http://localhost:5173",
 ];
 
-const SHIPPING_CENTS = 0; // free shipping, to match Etsy (was a flat $5.00 per order)
+const SHIPPING_CENTS = 500; // flat $5.00 per order...
+const FREE_SHIPPING_FROM_CENTS = 3000; // ...free once the pieces come to $30 or more
 const MAX_LINES = 40;
 const MAX_QTY = 20;
 
@@ -1705,6 +1706,21 @@ async function handleCheckout(request, env, cors, origin) {
     metadata[`line_${lineNumber++}`] = JSON.stringify([pieceId, variantKey(line.options), line.quantity]).slice(0, 500);
   }
 
+  // Worked out here from Stripe's own prices, never from what the browser says
+  // the cart comes to. If a price can't be read the buyer pays the shipping
+  // rather than the shop giving it away by mistake.
+  let pieces = 0;
+  try {
+    const amounts = {};
+    for (const price of new Set(lines.map((line) => line.price))) {
+      amounts[price] = (await stripe(env, `/prices/${price}`, null, "GET")).unit_amount || 0;
+    }
+    pieces = lines.reduce((total, line) => total + amounts[line.price] * line.quantity, 0);
+  } catch (err) {
+    pieces = 0;
+  }
+  const shippingCents = pieces >= FREE_SHIPPING_FROM_CENTS ? 0 : SHIPPING_CENTS;
+
   try {
     const session = await stripe(env, "/checkout/sessions", {
       mode: "payment",
@@ -1722,9 +1738,9 @@ async function handleCheckout(request, env, cors, origin) {
       shipping_options: [
         {
           shipping_rate_data: {
-            display_name: "Free shipping",
+            display_name: shippingCents ? "Shipping" : "Free shipping",
             type: "fixed_amount",
-            fixed_amount: { amount: SHIPPING_CENTS, currency: "usd" },
+            fixed_amount: { amount: shippingCents, currency: "usd" },
           },
         },
       ],

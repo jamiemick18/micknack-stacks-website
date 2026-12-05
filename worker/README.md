@@ -40,7 +40,7 @@ be approved until the secret is set.
 ## Checking it works
 
 Add something to the cart on the site and press Checkout. You should land on
-Stripe's payment page with every piece listed and **one** shipping line (free, to match Etsy).
+Stripe's payment page with every piece listed and **one** shipping line ($5, free on orders of $30 or more).
 
 If checkout says it couldn't start, open the Worker in Cloudflare and look at
 **Logs** — Stripe's actual complaint is printed there. The usual causes are a
