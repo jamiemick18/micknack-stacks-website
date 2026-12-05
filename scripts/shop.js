@@ -35,6 +35,7 @@ import { fileURLToPath } from "node:url";
 import { createContext, runInContext } from "node:vm";
 import { execFileSync, spawn } from "node:child_process";
 import { page } from "./hub-page.js";
+import { addressOf, addressText, chosenOptions, pirateShipCsv } from "./ship-address.js";
 
 const WORKER = "https://micknack-checkout.jamie-mick18.workers.dev";
 
@@ -585,6 +586,8 @@ async function orders() {
               session.shipping_details ||
               {};
             const address = details.address || {};
+            const full = addressOf(session);
+            const options = chosenOptions(session);
             return {
               id: session.id,
               at: new Date(session.created * 1000).toISOString().slice(0, 10),
@@ -592,10 +595,17 @@ async function orders() {
               email: (session.customer_details && session.customer_details.email) || "",
               where: [address.city, address.state, address.country].filter(Boolean).join(", "),
               cents: session.amount_total || 0,
+              // The whole address, for copying into Pirate Ship. Only the
+              // HUB on this computer ever sees it.
+              address: full,
+              address_text: addressText(full),
               items: ((session.line_items && session.line_items.data) || []).map((line) => ({
                 title: (line.description || "").split("|")[0].trim(),
                 qty: line.quantity || 1,
-                variation: "",
+                // Checkout notes the size or length per piece, not per line,
+                // so with one piece in the order it is exact and with several
+                // it is shown as the order's choices.
+                variation: options,
               })),
             };
           })
@@ -1162,6 +1172,17 @@ const server = createServer(async (req, res) => {
     }
 
     if (req.url === "/api/orders") return json(200, await orders());
+
+    // Every website order still to send, as a spreadsheet for Pirate Ship.
+    if (req.url === "/api/pirateship.csv") {
+      const waiting = (await orders()).site.open;
+      res.writeHead(200, {
+        "Content-Type": "text/csv; charset=utf-8",
+        "Content-Disposition": 'attachment; filename="pirate-ship-orders.csv"',
+      });
+      res.end("﻿" + pirateShipCsv(waiting));
+      return;
+    }
 
     if (req.url === "/api/shipped" && req.method === "POST") {
       const { id, shipped } = await readBody(req);

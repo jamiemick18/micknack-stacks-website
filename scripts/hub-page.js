@@ -811,7 +811,14 @@ function loadOrders() {
     }
 
     var today = new Date();
-    var h = "<div class='orders'>";
+    var h = "";
+    var siteOrders = all.filter(function (o) { return o.from === "Your site"; });
+    if (siteOrders.length) {
+      h += "<p class='sub'><b>" + siteOrders.length + "</b> website order" + (siteOrders.length === 1 ? "" : "s") +
+        " to post. <a href='/api/pirateship.csv'>Download them all for Pirate Ship</a> " +
+        "(a spreadsheet you drag into Pirate Ship).</p>";
+    }
+    h += "<div class='orders'>";
     for (var i = 0; i < all.length; i++) {
       var o = all[i];
       var days = Math.round((today - new Date(o.at + "T12:00:00Z")) / 86400000);
@@ -832,12 +839,31 @@ function loadOrders() {
       if (o.from === "Etsy") {
         h += "<a href='https://www.etsy.com/your/orders/sold' target='_blank' rel='noopener'>Open in Etsy &#8599;</a>";
       } else {
+        // Pirate Ship cannot be opened with an address filled in, so this
+        // copies it and opens the page: paste it into the address box.
+        h += "<button data-copyship='" + esc(o.id) + "'>Copy address &amp; open Pirate Ship</button>";
         h += "<button class='ghost' data-ship='" + esc(o.id) + "'>Mark as sent</button>";
       }
       h += "</div></div>";
     }
     h += "</div>";
     host.innerHTML = h;
+
+    var copies = host.querySelectorAll("button[data-copyship]");
+    for (var c = 0; c < copies.length; c++) {
+      copies[c].addEventListener("click", function () {
+        var btn = this, id = btn.dataset.copyship, text = "";
+        for (var j = 0; j < all.length; j++) if (all[j].id === id) text = all[j].address_text || "";
+        // Open first, straight from the click, or the browser blocks the tab.
+        window.open("https://ship.pirateship.com/", "_blank", "noopener");
+        var done = function () { btn.textContent = "Copied: paste it in"; };
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(done, function () { btn.textContent = "Copy failed"; });
+        } else {
+          btn.textContent = "Copy failed";
+        }
+      });
+    }
 
     var marks = host.querySelectorAll("button[data-ship]");
     for (var m = 0; m < marks.length; m++) {
