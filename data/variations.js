@@ -6,10 +6,11 @@
 // Do not hand-edit: the next sync overwrites it. Change the options on the
 // Etsy listing instead and they appear here.
 //
-// Stock counts the PIECE, not each option: choosing 6 mm or 8 mm draws on the
-// same count. All options of a piece share its price.
+// Stock counts the PIECE unless Etsy counts its sizes separately, in which
+// case each size has its own count (see data/variant-stock.json). All options
+// of a piece share its price.
 //
-// Last read from Etsy: 2026-12-05T20:59:20.303Z
+// Last read from Etsy: 2026-12-05T21:13:16.881Z
 
 window.MICKNACK_VARIATIONS = {
   // Everyday 18g G23 ASTM F136 Titanium Gold Clicker Hoop | 18K 
