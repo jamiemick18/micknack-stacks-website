@@ -36,6 +36,7 @@ const SITE = "https://micknackstacks.com";
 const STATIC_PAGES = [
   { path: "/", file: "index.html", priority: "1.0", changefreq: "daily" },
   { path: "/about.html", file: "about.html", priority: "0.5", changefreq: "monthly" },
+  { path: "/returns.html", file: "returns.html", priority: "0.4", changefreq: "yearly" },
   { path: "/review.html", file: "review.html", priority: "0.3", changefreq: "monthly" },
 ];
 
