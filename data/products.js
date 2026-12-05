@@ -2,8 +2,142 @@
 window.MICKNACK_PRODUCTS = {
   "shop_name": "MicknackStacks",
   "shop_url": "https://www.etsy.com/shop/MicknackStacks",
-  "synced_at": "2026-12-05T16:12:37.433Z",
+  "synced_at": "2026-12-05T19:16:32.034Z",
   "listings": [
+    {
+      "listing_id": "4615185157",
+      "title": "Pearly Palomino Clear AB Ear Chain | 40mm 18K Gold Plated Chain | 6 Iridescent CZ Earring Connector | Curated Ear Jewelry",
+      "price": "25.00",
+      "currency_code": "USD",
+      "url": "https://www.etsy.com/listing/4615185157/pearly-palomino-clear-ab-ear-chain-40mm",
+      "description": "Pearly Palomino ✨🐎\n\nSoft, pearly, and catching every little bit of light.\n\nPearly Palomino features six individually dangling 4 mm Clear AB CZ stones suspended from a delicate 40 mm gold chain. The stones shift through soft flashes of pink, blue, green, violet, and gold depending on the light, giving the whole piece a dreamy, almost pearlescent glow.\n\nThe 1.5 mm chain is finished in 18K gold plating, keeping the look light and delicate while the clear AB stones add just enough rainbow shimmer.\n\nA little horse-girl magic. A little rainbow light. ✨\n\nDetails:\n\n40 mm chain length\n1.5 mm delicate chain\n18K gold-plated finish\nSix individually dangling 4 mm round CZ stones\nClear AB iridescent finish\nColor-shifting rainbow effect\nChain connector only\n\nStyle it your way\n\nPearly Palomino is designed to connect between compatible earrings or piercings you already own.\n\nDrape it between two lobes, style it helix-to-lobe, or work it into a layered stack when you want something light, bright, and a little whimsical.\n\nEach Clear AB stone catches the light from a slightly different angle, creating a soft rainbow shimmer as you move.\n\nPerfect for:\nHelix-to-lobe styling • Double lobes • Cartilage stacks • Iridescent ear stacks • Horse-girl jewelry • Curated ears\n\nSoft glow. Rainbow shimmer. Pearly Palomino. ✨\n\nMicknack Stacks\nCurated ear jewelry with love from Colorado.",
+      "images": [
+        "https://i.etsystatic.com/67609393/r/il/d8ede2/8840852328/il_fullxfull.8840852328_m53s.jpg"
+      ],
+      "video": "https://v.etsystatic.com/e/videos/a292/be8d8dc2-4193-4e53-803f-5f1f5f22e108/vid_v1.mp4",
+      "tags": [
+        "moonstone ab",
+        "ab ear chain",
+        "ear chain connector",
+        "iridescent jewelry",
+        "gold ear chain",
+        "helix chain",
+        "cartilage chain",
+        "ear stack jewelry",
+        "piercing connector",
+        "celestial jewelry",
+        "alt jewelry",
+        "curated ear",
+        "dainty ear chain"
+      ],
+      "quantity": 3,
+      "created": "2026-11-11T22:39:37.000Z",
+      "views": 5,
+      "num_favorers": 4,
+      "etsy_active": true,
+      "added_at": "2026-11-12T01:24:08.882Z"
+    },
+    {
+      "listing_id": "4591313547",
+      "title": "Everyday 18g G23 ASTM F136 Titanium Gold Clicker Hoop | 18K PVD Implant Grade Cartilage Ring | Helix Conch Lobe 5mm–12mm",
+      "price": "15.99",
+      "currency_code": "USD",
+      "url": "https://www.etsy.com/listing/4591313547/everyday-g23-astm-f136-titanium-gold",
+      "description": "18G Everyday Gold Clicker Hoop ✨\n\nThe little gold hoop that does everything.\nClean, simple, and ridiculously easy to style, these hoops are made from G23 titanium listed by the manufacturer as meeting ASTM F136 implant-grade specifications, then finished in 18K gold PVD for that polished gold look.\n\nWear one alone for a minimal stack, layer several sizes together, or use them as the base for your favorite Micknack chains and removable charms.\n\nAvailable from a tiny 5 mm through 12 mm, giving you plenty of options for different piercing placements and ear anatomy.\n\nWhy G23 ASTM F136 Titanium?\nThe material that actually sits inside your piercing matters.\n✨ Implant-grade titanium: These hoops are made from G23 titanium manufactured to ASTM F136 specifications, a titanium alloy specification widely used for implant applications and quality body jewelry.\n✨ Nickel-conscious: Titanium is a popular option for people who want to avoid jewelry made from nickel-containing alloys.\n✨ Lightweight: Titanium is noticeably lighter than many traditional jewelry metals, making it especially nice for everyday ear stacks.\n✨ Corrosion resistant: Titanium has excellent resistance to corrosion and everyday moisture.\n✨ Comfortable hinged design: The smooth clicker closure eliminates traditional butterfly backs, loose balls, and separate pieces.\n✨ Easy styling: Wear them alone or add compatible chains and charms to completely change the look.\n\nAvailable Sizes\n5 mm • 6 mm • 7 mm • 8 mm • 10 mm • 11 mm • 12 mm\nAs a general styling guide:\n5–6 mm: Extra petite or very snug placements\n7–8 mm: Great for many lobe and helix placements\n10 mm: More room for larger placements\n11 mm: A popular starting point for a closer-fitting conch hoop\n12 mm: Great when you want a little more room around the conch\nFor conch piercings: I’d especially look at 11 mm and 12 mm. An 11 mm hoop may give a more fitted look, while 12 mm offers a little more clearance. Ear anatomy and piercing placement vary, so measurements are always the safest way to choose your fit.\n\nMaterials & Details\nG23 titanium\nASTM F136 implant-grade specification\n18K gold PVD finish\nHinged segment clicker closure\nAvailable in 5, 6, 7, 8, 10, 11 & 12 mm\nSmooth polished finish\nSold individually\n\nPerfect for\nLobe • Helix • Conch • Cartilage • Curated Ear Stacks • Chain & Charm Styling\nThe basic hoop your ear stack will keep finding excuses to use. ✨",
+      "images": [
+        "https://i.etsystatic.com/67609393/r/il/bda76b/8645133202/il_fullxfull.8645133202_7t5g.jpg",
+        "https://i.etsystatic.com/67609393/r/il/e158b3/8645167936/il_fullxfull.8645167936_hbuv.jpg"
+      ],
+      "video": "",
+      "tags": [
+        "titanium clicker",
+        "18g clicker hoop",
+        "gold clicker hoop",
+        "f136 titanium",
+        "implant grade hoop",
+        "cartilage hoop",
+        "helix hoop earring",
+        "conch hoop",
+        "tragus hoop",
+        "daith hoop",
+        "tiny hoop earring",
+        "ear stack jewelry",
+        "hinged hoop earring"
+      ],
+      "quantity": 15,
+      "created": "2026-10-08T17:47:55.000Z",
+      "views": 99,
+      "num_favorers": 11,
+      "etsy_active": true,
+      "added_at": "2026-10-08T19:10:48.816Z"
+    },
+    {
+      "listing_id": "4633123478",
+      "title": "Cloud Candy 35mm Pink Corundum & Clear AB CZ Ear Chain | G23 ASTM F136 Titanium Star Flatback | Gold Labret Connector",
+      "price": "30.00",
+      "currency_code": "USD",
+      "url": "https://www.etsy.com/listing/4633123478/cloud-candy-35mm-pink-corundum-clear-ab",
+      "description": "Cloud Candy ☁️💗\n\nSweet pink sparkle with a little dreamy glow.\n\nwww.micknackstacks.com\n\nCloud Candy is a delicate 35 mm labret-to-earring chain connector featuring bright pink corundum marquise stones mixed with round Clear AB CZ stones.\n\nThe 1.5 mm gold-tone chain keeps the whole piece dainty, while the vivid pink corundum adds that candy colored pop and the Clear AB CZs flash soft rainbow tones as they catch the light.\n\nOne end is attached to a gold-plated G23 titanium labret manufactured to ASTM F136 implant-grade specifications, finished with a tiny star-shaped threadless pushpin flatback. The opposite end is finished with a 3 mm jump-ring connector for attaching to a compatible earring.\n\nSweet, bright, and just dreamy enough. ☁️✨\n\nDetails:\n\n35 mm chain length\n1.5 mm delicate chain\n3 mm end connector ring\nBright pink corundum marquise stones\nRound Clear AB CZ stones\nG23 titanium labret\nASTM F136 implant-grade specification\nGold-plated finish labret / Gold filled chain\nThreadless pushpin design\nTiny star-shaped flatback\nLabret-to-earring connector design\nPetite, lightweight movement\n\nStyle it your way\n\nCloud Candy is made for colorful stacks that still want to stay dainty.\n\nWear the included star flatback in one piercing and connect the opposite end to a compatible hoop or earring for a soft little drape of pink and iridescent sparkle.\n\nPerfect for:\nHelix-to-lobe styling • Double lobes • Pink ear stacks • Iridescent jewelry • Gold ear stacks • Curated ears\n\nA little candy. A little cloud. A whole lot of sparkle. ☁️💗\n\nMicknack Stacks\nCurated ear jewelry with love from Colorado.",
+      "images": [
+        "https://i.etsystatic.com/67609393/r/il/e1f9ef/8987481552/il_fullxfull.8987481552_5iwe.jpg"
+      ],
+      "video": "https://v.etsystatic.com/e/videos/10aa/e1251739-8312-4dcb-84a4-deb9e974e746/vid_v1.mp4",
+      "tags": [
+        "earring connector",
+        "earring chain",
+        "ear chain connector",
+        "double earring chain",
+        "earring stack",
+        "ear stack jewelry",
+        "chain earring",
+        "ASTM F136",
+        "G23 Titanium",
+        "purple earrings",
+        "piercing chain",
+        "cartilage chain",
+        "multiple piercings"
+      ],
+      "quantity": 4,
+      "created": "2026-12-05T18:10:25.000Z",
+      "views": 0,
+      "num_favorers": 0,
+      "etsy_active": true,
+      "added_at": "2026-12-05T19:16:32.034Z"
+    },
+    {
+      "listing_id": "4615037352",
+      "title": "Moonlit Mischief Moonstone AB Ear Chain | 40mm 18K Gold Plated Chain | 6 Iridescent CZ Earring Connector | Curated Ear Jewelry",
+      "price": "25.00",
+      "currency_code": "USD",
+      "url": "https://www.etsy.com/listing/4615037352/moonlit-mischief-moonstone-ab-ear-chain",
+      "description": "Moonlit Mischief 🌙✨\n\nLooks innocent until the light hits.\n\nMoonlit Mischief features six 4 mm Moonstone AB CZ stones suspended along a delicate 40 mm gold chain. Each stone flashes shifting tones of purple, blue, green, and soft iridescent light depending on the angle.\n\nThe 1.5 mm chain is finished in 18K gold plating, keeping the whole piece dainty while letting those color-shifting stones steal the attention.\n\nDetails:\n\n40 mm chain length\nDainty 1.5 mm chain\n18K gold-plated finish\nSix 4 mm round CZ stones\nMoonstone AB color effect\nIridescent flashes of purple, blue, green + more\n\nChain connector only\n\nStyle it your way\n\nMoonlit Mischief is designed to connect between compatible earrings or piercings you already own.\n\nDrape it between two lobes, connect a helix to a lobe, or work it into a layered stack when you want a little movement and an unexpected flash of color.\n\nThe AB finish changes constantly with the light, so no two angles look quite the same.\n\nPerfect for:\nHelix-to-lobe styling • Double lobes • Cartilage stacks • Celestial stacks • Alternative jewelry • Curated ears\n\nPretty in the shadows. Trouble in the light. 🌙✨\n\nMicknack Stacks\nCurated ear jewelry with love from Colorado.",
+      "images": [
+        "https://i.etsystatic.com/67609393/r/il/c64912/8839526634/il_fullxfull.8839526634_6ji8.jpg",
+        "https://i.etsystatic.com/67609393/r/il/13f6a8/8860613698/il_fullxfull.8860613698_2hsg.jpg"
+      ],
+      "video": "https://v.etsystatic.com/e/videos/2620/d89909ed-bfcb-4c67-9b9a-64cdde46e1ac/vid_v1.mp4",
+      "tags": [
+        "moonstone ab",
+        "ab ear chain",
+        "ear chain connector",
+        "iridescent jewelry",
+        "gold ear chain",
+        "helix chain",
+        "cartilage chain",
+        "ear stack jewelry",
+        "piercing connector",
+        "celestial jewelry",
+        "alt jewelry",
+        "curated ear",
+        "dainty ear chain"
+      ],
+      "quantity": 3,
+      "created": "2026-11-11T18:55:30.000Z",
+      "views": 56,
+      "num_favorers": 5,
+      "etsy_active": true,
+      "added_at": "2026-11-12T01:24:08.882Z"
+    },
     {
       "listing_id": "4579741852",
       "title": "SLIMED Green CZ Ear Chain | 40mm Apple Green Marquise Cartilage Chain Connector",
@@ -377,7 +511,7 @@ window.MICKNACK_PRODUCTS = {
       "quantity": 3,
       "created": "2026-11-16T00:00:00.000Z",
       "views": 69,
-      "num_favorers": 2,
+      "num_favorers": 3,
       "etsy_active": true,
       "added_at": "2026-09-30T19:35:47.289Z"
     },
@@ -552,40 +686,6 @@ window.MICKNACK_PRODUCTS = {
       "added_at": "2026-11-12T20:36:32.110Z"
     },
     {
-      "listing_id": "4615037352",
-      "title": "Moonlit Mischief Moonstone AB Ear Chain | 40mm 18K Gold Plated Chain | 6 Iridescent CZ Earring Connector | Curated Ear Jewelry",
-      "price": "25.00",
-      "currency_code": "USD",
-      "url": "https://www.etsy.com/listing/4615037352/moonlit-mischief-moonstone-ab-ear-chain",
-      "description": "Moonlit Mischief 🌙✨\n\nLooks innocent until the light hits.\n\nMoonlit Mischief features six 4 mm Moonstone AB CZ stones suspended along a delicate 40 mm gold chain. Each stone flashes shifting tones of purple, blue, green, and soft iridescent light depending on the angle.\n\nThe 1.5 mm chain is finished in 18K gold plating, keeping the whole piece dainty while letting those color-shifting stones steal the attention.\n\nDetails:\n\n40 mm chain length\nDainty 1.5 mm chain\n18K gold-plated finish\nSix 4 mm round CZ stones\nMoonstone AB color effect\nIridescent flashes of purple, blue, green + more\n\nChain connector only\n\nStyle it your way\n\nMoonlit Mischief is designed to connect between compatible earrings or piercings you already own.\n\nDrape it between two lobes, connect a helix to a lobe, or work it into a layered stack when you want a little movement and an unexpected flash of color.\n\nThe AB finish changes constantly with the light, so no two angles look quite the same.\n\nPerfect for:\nHelix-to-lobe styling • Double lobes • Cartilage stacks • Celestial stacks • Alternative jewelry • Curated ears\n\nPretty in the shadows. Trouble in the light. 🌙✨\n\nMicknack Stacks\nCurated ear jewelry with love from Colorado.",
-      "images": [
-        "https://i.etsystatic.com/67609393/r/il/c64912/8839526634/il_fullxfull.8839526634_6ji8.jpg",
-        "https://i.etsystatic.com/67609393/r/il/13f6a8/8860613698/il_fullxfull.8860613698_2hsg.jpg"
-      ],
-      "video": "https://v.etsystatic.com/e/videos/2620/d89909ed-bfcb-4c67-9b9a-64cdde46e1ac/vid_v1.mp4",
-      "tags": [
-        "moonstone ab",
-        "ab ear chain",
-        "ear chain connector",
-        "iridescent jewelry",
-        "gold ear chain",
-        "helix chain",
-        "cartilage chain",
-        "ear stack jewelry",
-        "piercing connector",
-        "celestial jewelry",
-        "alt jewelry",
-        "curated ear",
-        "dainty ear chain"
-      ],
-      "quantity": 4,
-      "created": "2026-11-11T18:55:30.000Z",
-      "views": 56,
-      "num_favorers": 6,
-      "etsy_active": true,
-      "added_at": "2026-11-12T01:24:08.882Z"
-    },
-    {
       "listing_id": "4584458361",
       "title": "Checkered Black & Clear CZ Ear Chain | 30mm Gold Connector Chain | ASTM F136 Titanium Labret Option | 6mm or 8mm Flatback",
       "price": "25.00",
@@ -756,39 +856,6 @@ window.MICKNACK_PRODUCTS = {
       "num_favorers": 0,
       "etsy_active": true,
       "added_at": "2026-11-12T20:36:32.110Z"
-    },
-    {
-      "listing_id": "4615185157",
-      "title": "Pearly Palomino Clear AB Ear Chain | 40mm 18K Gold Plated Chain | 6 Iridescent CZ Earring Connector | Curated Ear Jewelry",
-      "price": "25.00",
-      "currency_code": "USD",
-      "url": "https://www.etsy.com/listing/4615185157/pearly-palomino-clear-ab-ear-chain-40mm",
-      "description": "Pearly Palomino ✨🐎\n\nSoft, pearly, and catching every little bit of light.\n\nPearly Palomino features six individually dangling 4 mm Clear AB CZ stones suspended from a delicate 40 mm gold chain. The stones shift through soft flashes of pink, blue, green, violet, and gold depending on the light, giving the whole piece a dreamy, almost pearlescent glow.\n\nThe 1.5 mm chain is finished in 18K gold plating, keeping the look light and delicate while the clear AB stones add just enough rainbow shimmer.\n\nA little horse-girl magic. A little rainbow light. ✨\n\nDetails:\n\n40 mm chain length\n1.5 mm delicate chain\n18K gold-plated finish\nSix individually dangling 4 mm round CZ stones\nClear AB iridescent finish\nColor-shifting rainbow effect\nChain connector only\n\nStyle it your way\n\nPearly Palomino is designed to connect between compatible earrings or piercings you already own.\n\nDrape it between two lobes, style it helix-to-lobe, or work it into a layered stack when you want something light, bright, and a little whimsical.\n\nEach Clear AB stone catches the light from a slightly different angle, creating a soft rainbow shimmer as you move.\n\nPerfect for:\nHelix-to-lobe styling • Double lobes • Cartilage stacks • Iridescent ear stacks • Horse-girl jewelry • Curated ears\n\nSoft glow. Rainbow shimmer. Pearly Palomino. ✨\n\nMicknack Stacks\nCurated ear jewelry with love from Colorado.",
-      "images": [
-        "https://i.etsystatic.com/67609393/r/il/d8ede2/8840852328/il_fullxfull.8840852328_m53s.jpg"
-      ],
-      "video": "https://v.etsystatic.com/e/videos/a292/be8d8dc2-4193-4e53-803f-5f1f5f22e108/vid_v1.mp4",
-      "tags": [
-        "moonstone ab",
-        "ab ear chain",
-        "ear chain connector",
-        "iridescent jewelry",
-        "gold ear chain",
-        "helix chain",
-        "cartilage chain",
-        "ear stack jewelry",
-        "piercing connector",
-        "celestial jewelry",
-        "alt jewelry",
-        "curated ear",
-        "dainty ear chain"
-      ],
-      "quantity": 5,
-      "created": "2026-11-11T22:39:37.000Z",
-      "views": 5,
-      "num_favorers": 4,
-      "etsy_active": true,
-      "added_at": "2026-11-12T01:24:08.882Z"
     },
     {
       "listing_id": "4614386350",
@@ -1141,40 +1208,6 @@ window.MICKNACK_PRODUCTS = {
       "num_favorers": 33,
       "etsy_active": true,
       "added_at": "2026-10-16T17:12:22.208Z"
-    },
-    {
-      "listing_id": "4591313547",
-      "title": "Everyday 18g G23 ASTM F136 Titanium Gold Clicker Hoop | 18K PVD Implant Grade Cartilage Ring | Helix Conch Lobe 5mm–12mm",
-      "price": "15.99",
-      "currency_code": "USD",
-      "url": "https://www.etsy.com/listing/4591313547/everyday-g23-astm-f136-titanium-gold",
-      "description": "18G Everyday Gold Clicker Hoop ✨\n\nThe little gold hoop that does everything.\nClean, simple, and ridiculously easy to style, these hoops are made from G23 titanium listed by the manufacturer as meeting ASTM F136 implant-grade specifications, then finished in 18K gold PVD for that polished gold look.\n\nWear one alone for a minimal stack, layer several sizes together, or use them as the base for your favorite Micknack chains and removable charms.\n\nAvailable from a tiny 5 mm through 12 mm, giving you plenty of options for different piercing placements and ear anatomy.\n\nWhy G23 ASTM F136 Titanium?\nThe material that actually sits inside your piercing matters.\n✨ Implant-grade titanium: These hoops are made from G23 titanium manufactured to ASTM F136 specifications, a titanium alloy specification widely used for implant applications and quality body jewelry.\n✨ Nickel-conscious: Titanium is a popular option for people who want to avoid jewelry made from nickel-containing alloys.\n✨ Lightweight: Titanium is noticeably lighter than many traditional jewelry metals, making it especially nice for everyday ear stacks.\n✨ Corrosion resistant: Titanium has excellent resistance to corrosion and everyday moisture.\n✨ Comfortable hinged design: The smooth clicker closure eliminates traditional butterfly backs, loose balls, and separate pieces.\n✨ Easy styling: Wear them alone or add compatible chains and charms to completely change the look.\n\nAvailable Sizes\n5 mm • 6 mm • 7 mm • 8 mm • 10 mm • 11 mm • 12 mm\nAs a general styling guide:\n5–6 mm: Extra petite or very snug placements\n7–8 mm: Great for many lobe and helix placements\n10 mm: More room for larger placements\n11 mm: A popular starting point for a closer-fitting conch hoop\n12 mm: Great when you want a little more room around the conch\nFor conch piercings: I’d especially look at 11 mm and 12 mm. An 11 mm hoop may give a more fitted look, while 12 mm offers a little more clearance. Ear anatomy and piercing placement vary, so measurements are always the safest way to choose your fit.\n\nMaterials & Details\nG23 titanium\nASTM F136 implant-grade specification\n18K gold PVD finish\nHinged segment clicker closure\nAvailable in 5, 6, 7, 8, 10, 11 & 12 mm\nSmooth polished finish\nSold individually\n\nPerfect for\nLobe • Helix • Conch • Cartilage • Curated Ear Stacks • Chain & Charm Styling\nThe basic hoop your ear stack will keep finding excuses to use. ✨",
-      "images": [
-        "https://i.etsystatic.com/67609393/r/il/bda76b/8645133202/il_fullxfull.8645133202_7t5g.jpg",
-        "https://i.etsystatic.com/67609393/r/il/e158b3/8645167936/il_fullxfull.8645167936_hbuv.jpg"
-      ],
-      "video": "",
-      "tags": [
-        "titanium clicker",
-        "18g clicker hoop",
-        "gold clicker hoop",
-        "f136 titanium",
-        "implant grade hoop",
-        "cartilage hoop",
-        "helix hoop earring",
-        "conch hoop",
-        "tragus hoop",
-        "daith hoop",
-        "tiny hoop earring",
-        "ear stack jewelry",
-        "hinged hoop earring"
-      ],
-      "quantity": 19,
-      "created": "2026-10-08T17:47:55.000Z",
-      "views": 99,
-      "num_favorers": 10,
-      "etsy_active": true,
-      "added_at": "2026-10-08T19:10:48.816Z"
     },
     {
       "listing_id": "4574722466",

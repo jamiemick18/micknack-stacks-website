@@ -4,30 +4,6 @@
 window.MICKNACK_FAVORITES = {
  "events": [
   {
-   "id": "4574722466",
-   "title": "Pink Poppies 18K Gold-Plated Ear Chain | Pink Synthetic Corundum Sapphire Connector Chain | Dainty Gold Ear Stack Jewelry",
-   "image": "https://i.etsystatic.com/67609393/r/il/b9c543/8519229418/il_fullxfull.8519229418_4nel.jpg",
-   "gained": 1,
-   "total": 18,
-   "at": "2026-11-05T17:55:18.750Z"
-  },
-  {
-   "id": "4566919003",
-   "title": "Triple Drip Earring Connector Chain, 18K Gold Plated Tarnish Resistant Ear Chain, 40mm",
-   "image": "https://i.etsystatic.com/67609393/r/il/f4861b/8463678850/il_fullxfull.8463678850_svri.jpg",
-   "gained": 1,
-   "total": 16,
-   "at": "2026-11-05T17:55:18.750Z"
-  },
-  {
-   "id": "4573613361",
-   "title": "Cherry Crush Threadless Flatback Earring | Pink & Clear Heart CZ Stud | Gold Bow Cartilage Earring | Titanium Labret Post",
-   "image": "https://i.etsystatic.com/67609393/r/il/0dd077/8559046031/il_fullxfull.8559046031_qz6r.jpg",
-   "gained": 1,
-   "total": 9,
-   "at": "2026-11-05T17:55:18.750Z"
-  },
-  {
    "id": "4596333038",
    "title": "Golden Hour Ear Chain | Champagne & Clear CZ Earring Connector | Gold Cartilage Chain | Dainty Curated Ear Jewelry",
    "image": "https://i.etsystatic.com/67609393/r/il/7af1d9/8685010060/il_fullxfull.8685010060_6un0.jpg",
@@ -1522,7 +1498,23 @@ window.MICKNACK_FAVORITES = {
    "gained": 1,
    "total": 1,
    "at": "2026-12-05T06:51:13.288Z"
+  },
+  {
+   "id": "4591313547",
+   "title": "Everyday 18g G23 ASTM F136 Titanium Gold Clicker Hoop | 18K PVD Implant Grade Cartilage Ring | Helix Conch Lobe 5mm–12mm",
+   "image": "https://i.etsystatic.com/67609393/r/il/bda76b/8645133202/il_fullxfull.8645133202_7t5g.jpg",
+   "gained": 1,
+   "total": 11,
+   "at": "2026-12-05T19:16:32.034Z"
+  },
+  {
+   "id": "4566277207",
+   "title": "Midnight Ember Black CZ Ear Chain | 32mm Gold Earring Connector | 4mm Black CZ Dangles | 3mm End Loops | Curated Ear Jewelry",
+   "image": "https://i.etsystatic.com/67609393/r/il/bc8166/8870820040/il_fullxfull.8870820040_88ej.jpg",
+   "gained": 1,
+   "total": 3,
+   "at": "2026-12-05T19:16:32.034Z"
   }
  ],
- "updated_at": "2026-12-05T16:12:37.433Z"
+ "updated_at": "2026-12-05T19:16:32.034Z"
 };

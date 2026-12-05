@@ -9,11 +9,15 @@
 // Stock counts the PIECE, not each option: choosing 6 mm or 8 mm draws on the
 // same count. All options of a piece share its price.
 //
-// Last read from Etsy: 2026-12-05T16:12:37.433Z
+// Last read from Etsy: 2026-12-05T19:16:32.034Z
 
 window.MICKNACK_VARIATIONS = {
+  // Everyday 18g G23 ASTM F136 Titanium Gold Clicker Hoop | 18K 
+  "4591313547": [{ name: "Hoop Diameter", options: ["5 mm", "6 mm", "7 mm", "8 mm", "10 mm", "11 mm", "12 mm"] }],
+  // Cloud Candy 35mm Pink Corundum & Clear AB CZ Ear Chain | G23
+  "4633123478": [{ name: "Post Length", options: ["6 mm", "8 mm"] }],
   // SLIMED Green CZ Ear Chain | 40mm Apple Green Marquise Cartil
-  "4579741852": [{ name: "Post Length", options: ["6 mm", "8 mm"] }],
+  "4579741852": [{ name: "Post Length", options: ["Chain Only", "6 mm", "8 mm"] }],
   // Pawfect Silver Paw Threadless Flatback Earring | Clear CZ Pa
   "4628479771": [{ name: "Post Length", options: ["6 mm", "8 mm"] }],
   // Unicorn Chaos Labret to Earring Connector | ASTM F136 G23 Ti
@@ -50,8 +54,6 @@ window.MICKNACK_VARIATIONS = {
   "4613628567": [{ name: "Post Length", options: ["8 mm", "6 mm"] }],
   // Green With Envy G23 Titanium Labret to Ear Chain | ASTM F136
   "4599803201": [{ name: "Post Length", options: ["6 mm", "8 mm"] }],
-  // Everyday 18g G23 ASTM F136 Titanium Gold Clicker Hoop | 18K 
-  "4591313547": [{ name: "Hoop Diameter", options: ["5 mm", "6 mm", "7 mm", "8 mm", "10 mm", "11 mm", "12 mm"] }],
   // Soft Spark G23 Titanium Labret to Sterling Silver Ear Chain 
   "4599690242": [{ name: "Post Length", options: ["6 mm", "8 mm"] }, { name: "Stone Color", options: ["Baby Pink CZ", "Lavendar CZ", "Crystal Clear CZ"] }],
   // Prism Spell Double Draped Ear Chain | ASTM F136 G23 Titanium

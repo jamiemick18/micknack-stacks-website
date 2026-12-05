@@ -3,7 +3,7 @@
 // from test links on localhost only. Live links show everywhere.
 window.MICKNACK_STRIPE_LINKS = {
   "mode": "live",
-  "generated_at": "2026-12-05T16:13:07.040Z",
+  "generated_at": "2026-12-05T19:17:08.925Z",
   "links": {
     "4584458361": {
       "url": "https://buy.stripe.com/7sYeV66b7dTZf09dZGaZi1s",
@@ -804,6 +804,16 @@ window.MICKNACK_STRIPE_LINKS = {
       "link_id": "plink_1UhGcn680JvUCS8JmoX7X7oa",
       "price_id": "price_1UhGcm680JvUCS8J5wLtjqfA",
       "product_id": "prod_Vii23tbzeSxedv"
+    },
+    "4633123478": {
+      "url": "https://buy.stripe.com/aFaeV642Z5nt7xH4p6aZi2A",
+      "name": "Cloud Candy 35mm Pink Corundum & Clear AB CZ Ear Chain | G23 ASTM F136 Titanium Star Flatback | Gold Labret Connector",
+      "price": "30.00",
+      "shipping_cents": 500,
+      "config": 2,
+      "link_id": "plink_1UjOSG680JvUCS8JlHNhsjti",
+      "price_id": "price_1UjOSF680JvUCS8JLiLqW26I",
+      "product_id": "prod_VkuGRjfxWX4u7V"
     }
   }
 };
