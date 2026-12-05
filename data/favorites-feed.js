@@ -1498,7 +1498,31 @@ window.MICKNACK_FAVORITES = {
    "gained": 1,
    "total": 7,
    "at": "2026-12-04T23:42:04.103Z"
+  },
+  {
+   "id": "4615880970",
+   "title": "Love Bug Threadless Flatback Earring | Tiny Heart CZ Titanium Stud | Silver or 18K Gold Plated Cartilage Jewelry | Single Earring",
+   "image": "https://i.etsystatic.com/67609393/r/il/f76125/8894437871/il_fullxfull.8894437871_6kve.jpg",
+   "gained": 1,
+   "total": 2,
+   "at": "2026-12-05T06:51:13.288Z"
+  },
+  {
+   "id": "4608450426",
+   "title": "Stack Staple - 18K Gold Plated Huggie Earrings Pair | Clear Marquise CZ Dangles | Everyday Ear Stack Earrings | Dainty Stacking Jewelry",
+   "image": "https://i.etsystatic.com/67609393/r/il/124e06/8834008575/il_fullxfull.8834008575_1z3i.jpg",
+   "gained": 1,
+   "total": 11,
+   "at": "2026-12-05T06:51:13.288Z"
+  },
+  {
+   "id": "4573438832",
+   "title": "Alpen Glow Threadless Flatback Earring | Dainty Mountain Stud | Gold Cartilage Earring | Minimal Sparkle Helix Jewelry",
+   "image": "https://i.etsystatic.com/67609393/r/il/84a872/8509707076/il_fullxfull.8509707076_li75.jpg",
+   "gained": 1,
+   "total": 1,
+   "at": "2026-12-05T06:51:13.288Z"
   }
  ],
- "updated_at": "2026-12-04T23:42:04.103Z"
+ "updated_at": "2026-12-05T06:51:13.288Z"
 };
