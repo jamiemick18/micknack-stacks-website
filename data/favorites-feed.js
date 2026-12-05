@@ -1514,7 +1514,15 @@ window.MICKNACK_FAVORITES = {
    "gained": 1,
    "total": 3,
    "at": "2026-12-05T19:16:32.034Z"
+  },
+  {
+   "id": "4573443165",
+   "title": "Cosmic Supernova Threadless Flatback Earring | Gold Starburst Cartilage Stud | ASTM F136 G23 Implant Grade Titanium | Celestial Ear Jewelry",
+   "image": "https://i.etsystatic.com/67609393/r/il/ec8a54/8509879106/il_fullxfull.8509879106_hrg2.jpg",
+   "gained": 1,
+   "total": 6,
+   "at": "2026-12-05T22:58:02.694Z"
   }
  ],
- "updated_at": "2026-12-05T21:13:16.881Z"
+ "updated_at": "2026-12-05T22:58:02.694Z"
 };
