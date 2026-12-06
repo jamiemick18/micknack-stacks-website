@@ -1538,7 +1538,23 @@ window.MICKNACK_FAVORITES = {
    "gained": 1,
    "total": 8,
    "at": "2026-12-06T03:50:24.780Z"
+  },
+  {
+   "id": "4628507262",
+   "title": "Free Rein Horse 18G Threadless Flatback Earring | G23 ASTM F136 Titanium | Tiny Gold Horse Stud | Equestrian Cartilage Jewelry",
+   "image": "https://i.etsystatic.com/67609393/r/il/b9e0f9/8998698265/il_fullxfull.8998698265_pq5l.jpg",
+   "gained": 1,
+   "total": 2,
+   "at": "2026-12-06T13:01:19.324Z"
+  },
+  {
+   "id": "4566919003",
+   "title": "Triple Drip Earring Connector Chain, 18K Gold Plated Tarnish Resistant Ear Chain, 40mm",
+   "image": "https://i.etsystatic.com/67609393/r/il/f4861b/8463678850/il_fullxfull.8463678850_svri.jpg",
+   "gained": 1,
+   "total": 26,
+   "at": "2026-12-06T13:01:19.324Z"
   }
  ],
- "updated_at": "2026-12-06T03:50:24.780Z"
+ "updated_at": "2026-12-06T13:01:19.324Z"
 };
