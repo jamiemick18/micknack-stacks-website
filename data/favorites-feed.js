@@ -4,14 +4,6 @@
 window.MICKNACK_FAVORITES = {
  "events": [
   {
-   "id": "4596333038",
-   "title": "Golden Hour Ear Chain | Champagne & Clear CZ Earring Connector | Gold Cartilage Chain | Dainty Curated Ear Jewelry",
-   "image": "https://i.etsystatic.com/67609393/r/il/7af1d9/8685010060/il_fullxfull.8685010060_6un0.jpg",
-   "gained": 1,
-   "total": 18,
-   "at": "2026-11-05T23:28:03.573Z"
-  },
-  {
    "id": "4601250009",
    "title": "Periodt Green CZ Earring Connector Chain | 40mm Dainty Gold Ear Chain | Gemstone Dangle Chain | Ear Stack Accessory",
    "image": "https://i.etsystatic.com/67609393/r/il/0dada6/8773351701/il_fullxfull.8773351701_r2eh.jpg",
@@ -1522,7 +1514,31 @@ window.MICKNACK_FAVORITES = {
    "gained": 1,
    "total": 6,
    "at": "2026-12-05T22:58:02.694Z"
+  },
+  {
+   "id": "4633123478",
+   "title": "Cloud Candy 35mm Pink Corundum & Clear AB CZ Ear Chain | G23 ASTM F136 Titanium Star Flatback | Gold Labret Connector",
+   "image": "https://i.etsystatic.com/67609393/r/il/e1f9ef/8987481552/il_fullxfull.8987481552_5iwe.jpg",
+   "gained": 1,
+   "total": 1,
+   "at": "2026-12-06T03:50:24.780Z"
+  },
+  {
+   "id": "4579868601",
+   "title": "Unicorn Chaos Labret to Earring Connector | ASTM F136 G23 Titanium Flatback | AB Stone Ear Chain | Gold Cartilage Connecto",
+   "image": "https://i.etsystatic.com/67609393/r/il/8841bd/8557802610/il_fullxfull.8557802610_oea8.jpg",
+   "gained": 1,
+   "total": 25,
+   "at": "2026-12-06T03:50:24.780Z"
+  },
+  {
+   "id": "4601246993",
+   "title": "Cherry Juice CZ Earring Connector Chain | 40mm Dainty Gold Ear Chain | Gemstone Dangle Chain | Ear Stack Accessory",
+   "image": "https://i.etsystatic.com/67609393/r/il/c1cc04/8858822615/il_fullxfull.8858822615_b8u1.jpg",
+   "gained": 1,
+   "total": 8,
+   "at": "2026-12-06T03:50:24.780Z"
   }
  ],
- "updated_at": "2026-12-05T22:58:02.694Z"
+ "updated_at": "2026-12-06T03:50:24.780Z"
 };
