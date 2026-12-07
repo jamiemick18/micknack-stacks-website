@@ -4,14 +4,6 @@
 window.MICKNACK_FAVORITES = {
  "events": [
   {
-   "id": "4608450426",
-   "title": "Stack Staple - 18K Gold Plated Huggie Earrings Pair | Clear Marquise CZ Dangles | Everyday Ear Stack Earrings | Dainty Stacking Jewelry",
-   "image": "https://i.etsystatic.com/67609393/r/il/124e06/8834008575/il_fullxfull.8834008575_1z3i.jpg",
-   "gained": 1,
-   "total": 1,
-   "at": "2026-11-06T22:18:24.553Z"
-  },
-  {
    "id": "4596333038",
    "title": "Golden Hour Ear Chain | Champagne & Clear CZ Earring Connector | Gold Cartilage Chain | Dainty Curated Ear Jewelry",
    "image": "https://i.etsystatic.com/67609393/r/il/7af1d9/8685010060/il_fullxfull.8685010060_6un0.jpg",
@@ -1540,5 +1532,5 @@ window.MICKNACK_FAVORITES = {
    "at": "2026-12-06T21:40:38.561Z"
   }
  ],
- "updated_at": "2026-12-06T21:40:38.561Z"
+ "updated_at": "2026-12-07T03:08:19.567Z"
 };
