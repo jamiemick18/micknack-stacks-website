@@ -4,22 +4,6 @@
 window.MICKNACK_FAVORITES = {
  "events": [
   {
-   "id": "4596333038",
-   "title": "Golden Hour Ear Chain | Champagne & Clear CZ Earring Connector | Gold Cartilage Chain | Dainty Curated Ear Jewelry",
-   "image": "https://i.etsystatic.com/67609393/r/il/7af1d9/8685010060/il_fullxfull.8685010060_6un0.jpg",
-   "gained": 1,
-   "total": 19,
-   "at": "2026-11-07T06:54:47.849Z"
-  },
-  {
-   "id": "4599690242",
-   "title": "Soft Spark G23 Titanium Labret to Sterling Silver Ear Chain | ASTM F136 Threadless Connector | 40mm Pink Lavender Clear CZ Dangle",
-   "image": "https://i.etsystatic.com/67609393/r/il/5469bc/8760832607/il_fullxfull.8760832607_8ypb.jpg",
-   "gained": 1,
-   "total": 1,
-   "at": "2026-11-07T06:54:47.849Z"
-  },
-  {
    "id": "4601246993",
    "title": "Cherry Juice CZ Earring Connector Chain | 40mm Dainty Gold Ear Chain | Gemstone Dangle Chain | Ear Stack Accessory",
    "image": "https://i.etsystatic.com/67609393/r/il/c1cc04/8858822615/il_fullxfull.8858822615_b8u1.jpg",
@@ -1530,7 +1514,23 @@ window.MICKNACK_FAVORITES = {
    "gained": 1,
    "total": 27,
    "at": "2026-12-06T21:40:38.561Z"
+  },
+  {
+   "id": "4628487769",
+   "title": "Snow Bunnies Gold Snowflake Threadless Flatback | Clear CZ G23 ASTM F136 Titanium Earring | 6mm or 8mm Post | Winter Cartilage Jewelry",
+   "image": "https://i.etsystatic.com/67609393/r/il/969359/8998618939/il_fullxfull.8998618939_bwt5.jpg",
+   "gained": 1,
+   "total": 1,
+   "at": "2026-12-07T14:53:28.252Z"
+  },
+  {
+   "id": "4576742876",
+   "title": "Alpenglow Ear Chain | 30mm Gold Connector Chain | 4mm Amethyst CZ Dangles | Dainty Draped Ear Stack Jewelry",
+   "image": "https://i.etsystatic.com/67609393/r/il/af4b6c/8534298038/il_fullxfull.8534298038_jq78.jpg",
+   "gained": 1,
+   "total": 23,
+   "at": "2026-12-07T14:53:28.252Z"
   }
  ],
- "updated_at": "2026-12-07T03:08:19.567Z"
+ "updated_at": "2026-12-07T14:53:28.252Z"
 };
