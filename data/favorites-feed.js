@@ -4,30 +4,6 @@
 window.MICKNACK_FAVORITES = {
  "events": [
   {
-   "id": "4574722466",
-   "title": "Pink Poppies 18K Gold-Plated Ear Chain | Pink Synthetic Corundum Sapphire Connector Chain | Dainty Gold Ear Stack Jewelry",
-   "image": "https://i.etsystatic.com/67609393/r/il/b9c543/8519229418/il_fullxfull.8519229418_4nel.jpg",
-   "gained": 1,
-   "total": 19,
-   "at": "2026-11-08T09:58:59.116Z"
-  },
-  {
-   "id": "4579868601",
-   "title": "Unicorn Chaos Labret to Earring Connector | ASTM F136 G23 Titanium Flatback | AB Stone Ear Chain | Gold Cartilage Connecto",
-   "image": "https://i.etsystatic.com/67609393/r/il/8841bd/8557802610/il_fullxfull.8557802610_oea8.jpg",
-   "gained": 1,
-   "total": 20,
-   "at": "2026-11-08T09:58:59.116Z"
-  },
-  {
-   "id": "4576665382",
-   "title": "Sugar Sweet Baby Pink Ear Chain | 30mm Gold Connector Chain | 4mm Amethyst CZ Dangles | Dainty Draped Ear Stack Jewelry",
-   "image": "https://i.etsystatic.com/67609393/r/il/74a9f5/8533758408/il_fullxfull.8533758408_s7uv.jpg",
-   "gained": 1,
-   "total": 11,
-   "at": "2026-11-08T09:58:59.116Z"
-  },
-  {
    "id": "4591313547",
    "title": "Everyday 18g G23 ASTM F136 Titanium Gold Clicker Hoop | 18K PVD Implant Grade Cartilage Ring | Helix Conch Lobe 5mm–12mm",
    "image": "https://i.etsystatic.com/67609393/r/il/e158b3/8645167936/il_fullxfull.8645167936_hbuv.jpg",
@@ -1442,7 +1418,23 @@ window.MICKNACK_FAVORITES = {
    "gained": 1,
    "total": 23,
    "at": "2026-12-07T14:53:28.252Z"
+  },
+  {
+   "id": "4579868601",
+   "title": "Unicorn Chaos Labret to Earring Connector | ASTM F136 G23 Titanium Flatback | AB Stone Ear Chain | Gold Cartilage Connecto",
+   "image": "https://i.etsystatic.com/67609393/r/il/8841bd/8557802610/il_fullxfull.8557802610_oea8.jpg",
+   "gained": 1,
+   "total": 26,
+   "at": "2026-12-08T16:24:27.889Z"
+  },
+  {
+   "id": "4573472494",
+   "title": "Barely There Threadless Flatback Earring | Minimal Gold Cartilage Stud | ASTM F136 G23 Implant Grade Titanium | Dainty Two Stone Earring",
+   "image": "https://i.etsystatic.com/67609393/r/il/3e57de/8557813877/il_fullxfull.8557813877_cfpb.jpg",
+   "gained": 1,
+   "total": 18,
+   "at": "2026-12-08T16:24:27.889Z"
   }
  ],
- "updated_at": "2026-12-08T04:06:36.827Z"
+ "updated_at": "2026-12-08T16:24:27.889Z"
 };
