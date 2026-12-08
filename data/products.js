@@ -2,7 +2,7 @@
 window.MICKNACK_PRODUCTS = {
   "shop_name": "MicknackStacks",
   "shop_url": "https://www.etsy.com/shop/MicknackStacks",
-  "synced_at": "2026-12-07T14:53:28.252Z",
+  "synced_at": "2026-12-08T04:06:36.827Z",
   "listings": [
     {
       "listing_id": "4615185157",

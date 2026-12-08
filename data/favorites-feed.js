@@ -4,94 +4,6 @@
 window.MICKNACK_FAVORITES = {
  "events": [
   {
-   "id": "4601246993",
-   "title": "Cherry Juice CZ Earring Connector Chain | 40mm Dainty Gold Ear Chain | Gemstone Dangle Chain | Ear Stack Accessory",
-   "image": "https://i.etsystatic.com/67609393/r/il/c1cc04/8858822615/il_fullxfull.8858822615_b8u1.jpg",
-   "gained": 1,
-   "total": 3,
-   "at": "2026-11-07T18:32:30.677Z"
-  },
-  {
-   "id": "4601338080",
-   "title": "Hot Mess Pink  Corundum Stone Ear Chain | 18K Gold PVD Earring Connector | Hot Pink Marquise Dangle | Dainty Cartilage Chain Jewelry",
-   "image": "https://i.etsystatic.com/67609393/r/il/d0159d/8773871911/il_fullxfull.8773871911_5ixs.jpg",
-   "gained": 1,
-   "total": 4,
-   "at": "2026-11-07T18:32:30.677Z"
-  },
-  {
-   "id": "4573632540",
-   "title": "Double Diamond Run Threadless Flatback Earring | Gold Geometric Ear Climber | Titanium Labret Post | Ski Inspired Cartilage Jewelry",
-   "image": "https://i.etsystatic.com/67609393/r/il/b7a185/8511085468/il_fullxfull.8511085468_qen4.jpg",
-   "gained": 1,
-   "total": 4,
-   "at": "2026-11-07T18:32:30.677Z"
-  },
-  {
-   "id": "4573616908",
-   "title": "Little Orbit Threadless Flatback Earring | Gold Celestial Cartilage Stud | ASTM F136 G23 Implant Grade Titanium  | Dainty CZ Helix Jewelry",
-   "image": "https://i.etsystatic.com/67609393/r/il/12b397/8558847219/il_fullxfull.8558847219_78so.jpg",
-   "gained": 1,
-   "total": 6,
-   "at": "2026-11-07T18:32:30.677Z"
-  },
-  {
-   "id": "4573472494",
-   "title": "Barely There Threadless Flatback Earring | Minimal Gold Cartilage Stud | ASTM F136 G23 Implant Grade Titanium | Dainty Two Stone Earring",
-   "image": "https://i.etsystatic.com/67609393/r/il/3e57de/8557813877/il_fullxfull.8557813877_cfpb.jpg",
-   "gained": 1,
-   "total": 8,
-   "at": "2026-11-07T18:32:30.677Z"
-  },
-  {
-   "id": "4576033359",
-   "title": "Lilac Drop Ear Chain | 30mm Gold Connector Chain | 4mm Amethyst CZ Dangles | Dainty Draped Ear Stack Jewelry",
-   "image": "https://i.etsystatic.com/67609393/r/il/3f3f24/8577000729/il_fullxfull.8577000729_f2zn.jpg",
-   "gained": 1,
-   "total": 7,
-   "at": "2026-11-07T22:33:52.184Z"
-  },
-  {
-   "id": "4601338080",
-   "title": "Hot Mess Pink  Corundum Stone Ear Chain | 18K Gold PVD Earring Connector | Hot Pink Marquise Dangle | Dainty Cartilage Chain Jewelry",
-   "image": "https://i.etsystatic.com/67609393/r/il/d0159d/8773871911/il_fullxfull.8773871911_5ixs.jpg",
-   "gained": 1,
-   "total": 5,
-   "at": "2026-11-07T22:33:52.184Z"
-  },
-  {
-   "id": "4573616908",
-   "title": "Little Orbit Threadless Flatback Earring | Gold Celestial Cartilage Stud | ASTM F136 G23 Implant Grade Titanium  | Dainty CZ Helix Jewelry",
-   "image": "https://i.etsystatic.com/67609393/r/il/12b397/8558847219/il_fullxfull.8558847219_78so.jpg",
-   "gained": 1,
-   "total": 7,
-   "at": "2026-11-07T22:33:52.184Z"
-  },
-  {
-   "id": "4596333038",
-   "title": "Golden Hour Ear Chain | Champagne & Clear CZ Earring Connector | Gold Cartilage Chain | Dainty Curated Ear Jewelry",
-   "image": "https://i.etsystatic.com/67609393/r/il/7af1d9/8685010060/il_fullxfull.8685010060_6un0.jpg",
-   "gained": 1,
-   "total": 20,
-   "at": "2026-11-08T02:08:57.615Z"
-  },
-  {
-   "id": "4601338080",
-   "title": "Hot Mess Pink  Corundum Stone Ear Chain | 18K Gold PVD Earring Connector | Hot Pink Marquise Dangle | Dainty Cartilage Chain Jewelry",
-   "image": "https://i.etsystatic.com/67609393/r/il/d0159d/8773871911/il_fullxfull.8773871911_5ixs.jpg",
-   "gained": 1,
-   "total": 6,
-   "at": "2026-11-08T02:08:57.615Z"
-  },
-  {
-   "id": "4571571883",
-   "title": "Sprinkle Chain | 3×5mm Pear CZ Ear Connector Chain | 2mm Dainty Gold Earring Chain | Helix Conch Lobe Ear Stack Jewelry",
-   "image": "https://i.etsystatic.com/67609393/r/il/b6fe06/8496164574/il_fullxfull.8496164574_o4lp.jpg",
-   "gained": 1,
-   "total": 8,
-   "at": "2026-11-08T02:08:57.615Z"
-  },
-  {
    "id": "4574722466",
    "title": "Pink Poppies 18K Gold-Plated Ear Chain | Pink Synthetic Corundum Sapphire Connector Chain | Dainty Gold Ear Stack Jewelry",
    "image": "https://i.etsystatic.com/67609393/r/il/b9c543/8519229418/il_fullxfull.8519229418_4nel.jpg",
@@ -1532,5 +1444,5 @@ window.MICKNACK_FAVORITES = {
    "at": "2026-12-07T14:53:28.252Z"
   }
  ],
- "updated_at": "2026-12-07T14:53:28.252Z"
+ "updated_at": "2026-12-08T04:06:36.827Z"
 };
