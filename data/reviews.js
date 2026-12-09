@@ -7,13 +7,20 @@
 // No names and no buyer photos: Etsy does not provide a name, and the photos
 // belong to the buyers who took them.
 //
-// Last read from Etsy: 2026-12-09T02:22:21.704Z
+// Last read from Etsy: 2026-12-09T16:10:05.364Z
 window.MICKNACK_REVIEWS = {
-  "count": 11,
-  "average": 4.91,
-  "five_star": 10,
+  "count": 12,
+  "average": 4.92,
+  "five_star": 11,
   "shop_reviews_url": "https://www.etsy.com/shop/MicknackStacks/reviews",
   "reviews": [
+    {
+      "rating": 5,
+      "text": "Beautiful piece",
+      "listing_id": "4568279074",
+      "piece": "Double Dewdrop, 30mm earring connector with 2 CZ stones, minimal styled chain 2mm",
+      "date": "2026-12-09"
+    },
     {
       "rating": 5,
       "text": "So so cute and looks very high quality, it arrived quickly and is such a fun way to add color to my earring stack🤍 I will be wearing it everyday",

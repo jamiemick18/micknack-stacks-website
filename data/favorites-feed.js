@@ -4,22 +4,6 @@
 window.MICKNACK_FAVORITES = {
  "events": [
   {
-   "id": "4591313547",
-   "title": "Everyday 18g G23 ASTM F136 Titanium Gold Clicker Hoop | 18K PVD Implant Grade Cartilage Ring | Helix Conch Lobe 5mm–12mm",
-   "image": "https://i.etsystatic.com/67609393/r/il/e158b3/8645167936/il_fullxfull.8645167936_hbuv.jpg",
-   "gained": 1,
-   "total": 5,
-   "at": "2026-11-09T07:46:05.251Z"
-  },
-  {
-   "id": "4573472494",
-   "title": "Barely There Threadless Flatback Earring | Minimal Gold Cartilage Stud | ASTM F136 G23 Implant Grade Titanium | Dainty Two Stone Earring",
-   "image": "https://i.etsystatic.com/67609393/r/il/3e57de/8557813877/il_fullxfull.8557813877_cfpb.jpg",
-   "gained": 1,
-   "total": 9,
-   "at": "2026-11-09T07:46:05.251Z"
-  },
-  {
    "id": "4574722466",
    "title": "Pink Poppies 18K Gold-Plated Ear Chain | Pink Synthetic Corundum Sapphire Connector Chain | Dainty Gold Ear Stack Jewelry",
    "image": "https://i.etsystatic.com/67609393/r/il/b9c543/8519229418/il_fullxfull.8519229418_4nel.jpg",
@@ -1412,5 +1396,5 @@ window.MICKNACK_FAVORITES = {
    "at": "2026-12-08T16:24:27.889Z"
   }
  ],
- "updated_at": "2026-12-09T02:22:21.704Z"
+ "updated_at": "2026-12-09T16:10:05.364Z"
 };
