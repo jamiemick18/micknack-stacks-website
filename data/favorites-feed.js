@@ -8,30 +8,6 @@ window.MICKNACK_FAVORITES = {
    "title": "Everyday 18g G23 ASTM F136 Titanium Gold Clicker Hoop | 18K PVD Implant Grade Cartilage Ring | Helix Conch Lobe 5mm–12mm",
    "image": "https://i.etsystatic.com/67609393/r/il/e158b3/8645167936/il_fullxfull.8645167936_hbuv.jpg",
    "gained": 1,
-   "total": 4,
-   "at": "2026-11-08T16:37:07.615Z"
-  },
-  {
-   "id": "4573623776",
-   "title": "Midnight Battie Threadless Flatback Earring | Gold Bat Cartilage Stud | Titanium Labret Post | Sparkly Gothic Ear Jewelry",
-   "image": "https://i.etsystatic.com/67609393/r/il/810a99/8511022266/il_fullxfull.8511022266_fl1z.jpg",
-   "gained": 1,
-   "total": 4,
-   "at": "2026-11-08T20:59:45.591Z"
-  },
-  {
-   "id": "4599690242",
-   "title": "Soft Spark G23 Titanium Labret to Sterling Silver Ear Chain | ASTM F136 Threadless Connector | 40mm Pink Lavender Clear CZ Dangle",
-   "image": "https://i.etsystatic.com/67609393/r/il/5469bc/8760832607/il_fullxfull.8760832607_8ypb.jpg",
-   "gained": 1,
-   "total": 2,
-   "at": "2026-11-09T00:45:31.355Z"
-  },
-  {
-   "id": "4591313547",
-   "title": "Everyday 18g G23 ASTM F136 Titanium Gold Clicker Hoop | 18K PVD Implant Grade Cartilage Ring | Helix Conch Lobe 5mm–12mm",
-   "image": "https://i.etsystatic.com/67609393/r/il/e158b3/8645167936/il_fullxfull.8645167936_hbuv.jpg",
-   "gained": 1,
    "total": 5,
    "at": "2026-11-09T07:46:05.251Z"
   },
@@ -1436,5 +1412,5 @@ window.MICKNACK_FAVORITES = {
    "at": "2026-12-08T16:24:27.889Z"
   }
  ],
- "updated_at": "2026-12-08T16:24:27.889Z"
+ "updated_at": "2026-12-09T02:22:21.704Z"
 };
