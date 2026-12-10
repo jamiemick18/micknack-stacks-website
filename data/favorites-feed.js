@@ -4,70 +4,6 @@
 window.MICKNACK_FAVORITES = {
  "events": [
   {
-   "id": "4574722466",
-   "title": "Pink Poppies 18K Gold-Plated Ear Chain | Pink Synthetic Corundum Sapphire Connector Chain | Dainty Gold Ear Stack Jewelry",
-   "image": "https://i.etsystatic.com/67609393/r/il/b9c543/8519229418/il_fullxfull.8519229418_4nel.jpg",
-   "gained": 1,
-   "total": 20,
-   "at": "2026-11-09T16:51:57.875Z"
-  },
-  {
-   "id": "4573601729",
-   "title": "Drip Threadless Flatback Earring | Dainty Gold Dangle | Titanium Labret Post | Minimal Cartilage Jewelry",
-   "image": "https://i.etsystatic.com/67609393/r/il/dd8fa7/8510995928/il_fullxfull.8510995928_1ert.jpg",
-   "gained": 1,
-   "total": 5,
-   "at": "2026-11-09T16:51:57.875Z"
-  },
-  {
-   "id": "4573616908",
-   "title": "Little Orbit Threadless Flatback Earring | Gold Celestial Cartilage Stud | ASTM F136 G23 Implant Grade Titanium  | Dainty CZ Helix Jewelry",
-   "image": "https://i.etsystatic.com/67609393/r/il/12b397/8558847219/il_fullxfull.8558847219_78so.jpg",
-   "gained": 1,
-   "total": 8,
-   "at": "2026-11-09T16:51:57.875Z"
-  },
-  {
-   "id": "4573443165",
-   "title": "Cosmic Supernova Threadless Flatback Earring | Gold Starburst Cartilage Stud | ASTM F136 G23 Implant Grade Titanium | Celestial Ear Jewelry",
-   "image": "https://i.etsystatic.com/67609393/r/il/ec8a54/8509879106/il_fullxfull.8509879106_hrg2.jpg",
-   "gained": 1,
-   "total": 3,
-   "at": "2026-11-09T16:51:57.875Z"
-  },
-  {
-   "id": "4566919003",
-   "title": "Triple Drip Earring Connector Chain, 18K Gold Plated Tarnish Resistant Ear Chain, 40mm",
-   "image": "https://i.etsystatic.com/67609393/r/il/f4861b/8463678850/il_fullxfull.8463678850_svri.jpg",
-   "gained": 1,
-   "total": 17,
-   "at": "2026-11-09T18:31:54.544Z"
-  },
-  {
-   "id": "4576665382",
-   "title": "Sugar Sweet Baby Pink Ear Chain | 30mm Gold Connector Chain | 4mm Amethyst CZ Dangles | Dainty Draped Ear Stack Jewelry",
-   "image": "https://i.etsystatic.com/67609393/r/il/74a9f5/8533758408/il_fullxfull.8533758408_s7uv.jpg",
-   "gained": 1,
-   "total": 12,
-   "at": "2026-11-09T18:31:54.544Z"
-  },
-  {
-   "id": "4591313547",
-   "title": "Everyday 18g G23 ASTM F136 Titanium Gold Clicker Hoop | 18K PVD Implant Grade Cartilage Ring | Helix Conch Lobe 5mm–12mm",
-   "image": "https://i.etsystatic.com/67609393/r/il/e158b3/8645167936/il_fullxfull.8645167936_hbuv.jpg",
-   "gained": 1,
-   "total": 6,
-   "at": "2026-11-10T01:55:33.616Z"
-  },
-  {
-   "id": "4573472494",
-   "title": "Barely There Threadless Flatback Earring | Minimal Gold Cartilage Stud | ASTM F136 G23 Implant Grade Titanium | Dainty Two Stone Earring",
-   "image": "https://i.etsystatic.com/67609393/r/il/3e57de/8557813877/il_fullxfull.8557813877_cfpb.jpg",
-   "gained": 1,
-   "total": 10,
-   "at": "2026-11-10T01:55:33.616Z"
-  },
-  {
    "id": "4599803201",
    "title": "Green With Envy G23 Titanium Labret to Ear GOLD Filled Chain | ASTM F136 Threadless Connector | 40mm Emerald Green CZ Dangle",
    "image": "https://i.etsystatic.com/67609393/r/il/9ca196/8714086152/il_fullxfull.8714086152_8ky9.jpg",
@@ -1394,7 +1330,31 @@ window.MICKNACK_FAVORITES = {
    "gained": 1,
    "total": 18,
    "at": "2026-12-08T16:24:27.889Z"
+  },
+  {
+   "id": "4615037352",
+   "title": "Moonlit Mischief Moonstone AB Ear Chain | 40mm 18K Gold Plated Chain | 6 Iridescent CZ Earring Connector | Curated Ear Jewelry",
+   "image": "https://i.etsystatic.com/67609393/r/il/c64912/8839526634/il_fullxfull.8839526634_6ji8.jpg",
+   "gained": 1,
+   "total": 6,
+   "at": "2026-12-10T06:38:56.107Z"
+  },
+  {
+   "id": "4596261114",
+   "title": "Sterling Silver Drizzle Ear Chain | 40mm Earring Connector | 3x5mm CZ Drop Dangles | Dainty Cartilage Chain Jewelry",
+   "image": "https://i.etsystatic.com/67609393/r/il/6f0f7e/8684444088/il_fullxfull.8684444088_n3z3.jpg",
+   "gained": 1,
+   "total": 7,
+   "at": "2026-12-10T06:38:56.107Z"
+  },
+  {
+   "id": "4613628567",
+   "title": "Tiny Hummingbird Threadless Flatback Earring | 18G - G23 ASTM F136 Titanium | Dainty CZ Cartilage Stud | 6mm 8mm",
+   "image": "https://i.etsystatic.com/67609393/r/il/4df252/8875945257/il_fullxfull.8875945257_tj6f.jpg",
+   "gained": 1,
+   "total": 10,
+   "at": "2026-12-10T06:38:56.107Z"
   }
  ],
- "updated_at": "2026-12-09T16:10:05.364Z"
+ "updated_at": "2026-12-10T06:38:56.107Z"
 };

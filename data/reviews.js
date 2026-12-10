@@ -7,13 +7,20 @@
 // No names and no buyer photos: Etsy does not provide a name, and the photos
 // belong to the buyers who took them.
 //
-// Last read from Etsy: 2026-12-09T16:10:05.364Z
+// Last read from Etsy: 2026-12-10T06:38:56.107Z
 window.MICKNACK_REVIEWS = {
-  "count": 12,
+  "count": 13,
   "average": 4.92,
-  "five_star": 11,
+  "five_star": 12,
   "shop_reviews_url": "https://www.etsy.com/shop/MicknackStacks/reviews",
   "reviews": [
+    {
+      "rating": 5,
+      "text": "Beautiful color",
+      "listing_id": "4579741852",
+      "piece": "SLIMED Green CZ Ear Chain",
+      "date": "2026-12-09"
+    },
     {
       "rating": 5,
       "text": "Beautiful piece",
