@@ -10,9 +10,13 @@
 // case each size has its own count (see data/variant-stock.json). All options
 // of a piece share its price.
 //
-// Last read from Etsy: 2026-12-11T14:18:37.313Z
+// Last read from Etsy: 2026-12-11T19:49:29.730Z
 
 window.MICKNACK_VARIATIONS = {
+  // Watermelon Sugar 35mm Pink Ear Chain | Gold Filled Chain | G
+  "4638044833": [{ name: "Post Length", options: ["6 mm", "8 mm"] }],
+  // Snow Bunnies Gold Snowflake Threadless Flatback | Clear CZ G
+  "4628487769": [{ name: "Post Length", options: ["6 mm", "8 mm"] }],
   // Everyday 18g G23 ASTM F136 Titanium Gold Clicker Hoop | 18K 
   "4591313547": [{ name: "Hoop Diameter", options: ["5 mm", "6 mm", "7 mm", "8 mm", "10 mm", "11 mm", "12 mm"] }],
   // Cloud Candy 35mm Pink Corundum & Clear AB CZ Ear Chain | G23
@@ -25,8 +29,6 @@ window.MICKNACK_VARIATIONS = {
   "4579868601": [{ name: "Post Length", options: ["6 mm", "8 mm"] }],
   // Free Rein Horse 18G Threadless Flatback Earring | G23 ASTM F
   "4628507262": [{ name: "Post Length", options: ["6 mm", "8 mm"] }],
-  // Snow Bunnies Gold Snowflake Threadless Flatback | Clear CZ G
-  "4628487769": [{ name: "Post Length", options: ["6 mm", "8 mm"] }],
   // Little Peak 18G Threadless Flatback Earring | Clear CZ Mount
   "4628478494": [{ name: "Post Length", options: ["8 mm", "6 mm"] }],
   // Little Peak 18G Threadless Flatback Earring | Clear CZ Mount

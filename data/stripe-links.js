@@ -3,7 +3,7 @@
 // from test links on localhost only. Live links show everywhere.
 window.MICKNACK_STRIPE_LINKS = {
   "mode": "live",
-  "generated_at": "2026-12-11T14:19:07.200Z",
+  "generated_at": "2026-12-11T19:50:22.591Z",
   "links": {
     "4584458361": {
       "url": "https://buy.stripe.com/7sYeV66b7dTZf09dZGaZi1s",
@@ -54,16 +54,6 @@ window.MICKNACK_STRIPE_LINKS = {
       "price_id": "price_1ULScr680JvUCS8Jj0NnRc1a",
       "product_id": "prod_VMAyFDOstBO2A4",
       "name": "Alpenglow Ear Chain | 30mm Gold Connector Chain | 4mm Amethyst CZ Dangles | Dainty Draped Ear Stack Jewelry"
-    },
-    "4573638523": {
-      "url": "https://buy.stripe.com/9B69AM8jf17dbNX1cUaZi1z",
-      "name": "Snow Bunnies Threadless Flatback Earring | Gold Snowflake Cartilage Stud | Titanium Labret Post | Winter",
-      "price": "16.99",
-      "shipping_cents": 500,
-      "config": 2,
-      "link_id": "plink_1UVGQw680JvUCS8J2oIAnTxJ",
-      "price_id": "price_1UVGQw680JvUCS8JqVw1nob8",
-      "product_id": "prod_VWJ31DIqaNCN3S"
     },
     "4577301519": {
       "url": "https://buy.stripe.com/7sY28karncPVcS16xeaZi27",
@@ -814,6 +804,16 @@ window.MICKNACK_STRIPE_LINKS = {
       "link_id": "plink_1UjOSG680JvUCS8JlHNhsjti",
       "price_id": "price_1UjOSF680JvUCS8JLiLqW26I",
       "product_id": "prod_VkuGRjfxWX4u7V"
+    },
+    "4638044833": {
+      "url": "https://buy.stripe.com/fZu14gczv9DJg4d7BiaZi2B",
+      "name": "Watermelon Sugar 35mm Pink Ear Chain | Gold Filled Chain | G23 Titanium Threadless Labret | Iridescent AB Cartilage Connector",
+      "price": "30.00",
+      "shipping_cents": 500,
+      "config": 2,
+      "link_id": "plink_1UlZpi680JvUCS8JIYty4SOh",
+      "price_id": "price_1UlZpi680JvUCS8J5TQp6YWA",
+      "product_id": "prod_VnAAmGHeYTyYwP"
     }
   }
 };

@@ -2,8 +2,76 @@
 window.MICKNACK_PRODUCTS = {
   "shop_name": "MicknackStacks",
   "shop_url": "https://www.etsy.com/shop/MicknackStacks",
-  "synced_at": "2026-12-11T14:18:37.313Z",
+  "synced_at": "2026-12-11T19:49:29.730Z",
   "listings": [
+    {
+      "listing_id": "4638044833",
+      "title": "Watermelon Sugar 35mm Pink Ear Chain | Gold Filled Chain | G23 Titanium Threadless Labret | Iridescent AB Cartilage Connector",
+      "price": "30.00",
+      "currency_code": "USD",
+      "url": "https://www.etsy.com/listing/4638044833/pink-ear-chain-with-threadless-flatback",
+      "description": "Watermelon Sugar 🍉💗✨\n\nJuicy pink sparkle with one little rainbow surprise.\n\nwww.micknackstacks.com\n\nWatermelon Sugar is a dainty pink ear chain designed to add color, movement, and a little extra personality to a curated ear stack.\n\nBright hot-pink corundrum stones alternate with softer blush-pink CZ stones, while one iridescent AB stone sits right in the center, flashing little hints of pink, blue, gold, and rainbow light as it moves.\n\nThe delicate gold-tone chain keeps everything light and petite, letting the different shades of pink do all the work.\n\nJuicy. Sparkly. Sweet without being innocent. 🍉✨\n\nDetails:\n\nLabret is gold plated Titanium\nChain is gold filled\nBright hot-pink round stones\nSoft blush-pink round stones\nIridescent AB center stone\nDelicate gold-tone chain\nIndividually dangling stones\nLightweight, petite design\nLabret-to-earring chain connector style\nDesigned for multi-piercing ear stacks\n\nStyle it your way\n\nWatermelon Sugar is made for connecting two compatible piercings and creating a soft drape of color across your ear.\n\nWear it helix-to-lobe, between stacked lobes, or add it to a colorful curated ear when your usual gold stack needs something a little juicier.\n\nThe individually dangling stones move with you, giving the chain extra sparkle without making the overall piece feel heavy.\n\nPerfect for:\nHelix-to-lobe styling • Double lobe piercings • Pink ear stacks • Cartilage jewelry • Colorful curated ears • Dainty ear chains • Alternative ear stacks\n\nSweet pink. Juicy color. One tiny rainbow in the middle. 🍉💗✨\n\nMicknack Stacks\nCurated ear jewelry with love from Colorado.",
+      "images": [
+        "https://i.etsystatic.com/67609393/r/il/7a32ae/9024095038/il_fullxfull.9024095038_e176.jpg"
+      ],
+      "video": "https://v.etsystatic.com/e/videos/aa22/adcc6610-3890-44b3-8f6f-acae48bf4f3f/vid_v1.mp4",
+      "tags": [
+        "pink ear chain",
+        "helix chain",
+        "cartilage chain",
+        "ear chain connector",
+        "threadless chain",
+        "pink cartilage",
+        "curated ear",
+        "ear stack jewelry",
+        "helix to lobe",
+        "double lobe chain",
+        "iridescent jewelry",
+        "dainty ear chain",
+        "pink piercing"
+      ],
+      "quantity": 4,
+      "created": "2026-12-11T19:14:10.000Z",
+      "views": 0,
+      "num_favorers": 0,
+      "etsy_active": true,
+      "added_at": "2026-12-11T19:49:29.730Z"
+    },
+    {
+      "listing_id": "4628487769",
+      "title": "Snow Bunnies Gold Snowflake Threadless Flatback | Clear CZ G23 ASTM F136 Titanium Earring | 6mm or 8mm Post | Winter Cartilage Jewelry",
+      "price": "25.00",
+      "currency_code": "USD",
+      "url": "https://www.etsy.com/listing/4628487769/snow-bunnies-gold-snowflake-threadless",
+      "description": "Snow Bunnies ❄️🐰✨\n\nTiny snowflake. Big après-ski energy.\n\nwww.micknackstacks.com\n\nSnow Bunnies is a delicate gold-finish snowflake flatback covered in clear CZ sparkle, with tiny stones catching the light from every little point.\n\nIt’s sparkly without feeling oversized, making it an easy wintery accent to tuck into a curated stack long after the holidays are over.\n\nThe piece is made from G23 titanium manufactured to ASTM F136 implant-grade specifications and is available in a gold finish only, with your choice of a 6 mm or 8 mm post length.\n\nFresh powder, cold cheeks, mountain mornings, and absolutely no intention of leaving the lodge early. ❄️\n\nDetails:\n\nG23 titanium\nASTM F136 implant-grade specification\nGold finish only\nClear CZ stones\nSnowflake-inspired design\nThreadless flatback style\nAvailable in 6 mm or 8 mm post length\nPetite, sparkly profile\nSingle earring\n\nStyle it your way\n\nSnow Bunnies looks especially cute mixed into a gold stack with tiny studs, celestial pieces, or other winter-inspired jewelry.\n\nGive it a little space to sparkle on its own or let it be the snowy finishing touch in a more layered ear.\n\nPerfect for:\nWinter ear stacks • Snow lovers • Ski + snowboard girls • Mountain jewelry • Gold stacks • Curated ears\n\nFresh powder. Tiny sparkle. Snow Bunny behavior. ❄️🐰✨\n\nMicknack Stacks\nCurated ear jewelry with love from Colorado.",
+      "images": [
+        "https://i.etsystatic.com/67609393/r/il/969359/8998618939/il_fullxfull.8998618939_bwt5.jpg",
+        "https://i.etsystatic.com/67609393/r/il/c3f09a/8950828006/il_fullxfull.8950828006_euow.jpg",
+        "https://i.etsystatic.com/67609393/r/il/51c671/8950828034/il_fullxfull.8950828034_244j.jpg"
+      ],
+      "video": "",
+      "tags": [
+        "threadless earring",
+        "push pin earring",
+        "titanium labret",
+        "flatback earring",
+        "cartilage earring",
+        "tragus earring",
+        "hidden helix",
+        "cosmic earring",
+        "star earring",
+        "barely there earring",
+        "minimal flatback",
+        "dainty flatback",
+        "simple ear stack"
+      ],
+      "quantity": 3,
+      "created": "2026-11-29T21:36:15.000Z",
+      "views": 27,
+      "num_favorers": 1,
+      "etsy_active": true,
+      "added_at": "2026-11-29T22:08:51.464Z"
+    },
     {
       "listing_id": "4615185157",
       "title": "Pearly Palomino Clear AB Ear Chain | 40mm 18K Gold Plated Chain | 6 Iridescent CZ Earring Connector | Curated Ear Jewelry",
@@ -30,7 +98,7 @@ window.MICKNACK_PRODUCTS = {
         "curated ear",
         "dainty ear chain"
       ],
-      "quantity": 3,
+      "quantity": 2,
       "created": "2026-11-11T22:39:37.000Z",
       "views": 12,
       "num_favorers": 4,
@@ -338,42 +406,7 @@ window.MICKNACK_PRODUCTS = {
       "quantity": 4,
       "created": "2026-11-29T21:50:19.000Z",
       "views": 43,
-      "num_favorers": 4,
-      "etsy_active": true,
-      "added_at": "2026-11-29T22:08:51.464Z"
-    },
-    {
-      "listing_id": "4628487769",
-      "title": "Snow Bunnies Gold Snowflake Threadless Flatback | Clear CZ G23 ASTM F136 Titanium Earring | 6mm or 8mm Post | Winter Cartilage Jewelry",
-      "price": "25.00",
-      "currency_code": "USD",
-      "url": "https://www.etsy.com/listing/4628487769/snow-bunnies-gold-snowflake-threadless",
-      "description": "Snow Bunnies ❄️🐰✨\n\nTiny snowflake. Big après-ski energy.\n\nwww.micknackstacks.com\n\nSnow Bunnies is a delicate gold-finish snowflake flatback covered in clear CZ sparkle, with tiny stones catching the light from every little point.\n\nIt’s sparkly without feeling oversized, making it an easy wintery accent to tuck into a curated stack long after the holidays are over.\n\nThe piece is made from G23 titanium manufactured to ASTM F136 implant-grade specifications and is available in a gold finish only, with your choice of a 6 mm or 8 mm post length.\n\nFresh powder, cold cheeks, mountain mornings, and absolutely no intention of leaving the lodge early. ❄️\n\nDetails:\n\nG23 titanium\nASTM F136 implant-grade specification\nGold finish only\nClear CZ stones\nSnowflake-inspired design\nThreadless flatback style\nAvailable in 6 mm or 8 mm post length\nPetite, sparkly profile\nSingle earring\n\nStyle it your way\n\nSnow Bunnies looks especially cute mixed into a gold stack with tiny studs, celestial pieces, or other winter-inspired jewelry.\n\nGive it a little space to sparkle on its own or let it be the snowy finishing touch in a more layered ear.\n\nPerfect for:\nWinter ear stacks • Snow lovers • Ski + snowboard girls • Mountain jewelry • Gold stacks • Curated ears\n\nFresh powder. Tiny sparkle. Snow Bunny behavior. ❄️🐰✨\n\nMicknack Stacks\nCurated ear jewelry with love from Colorado.",
-      "images": [
-        "https://i.etsystatic.com/67609393/r/il/969359/8998618939/il_fullxfull.8998618939_bwt5.jpg",
-        "https://i.etsystatic.com/67609393/r/il/c3f09a/8950828006/il_fullxfull.8950828006_euow.jpg",
-        "https://i.etsystatic.com/67609393/r/il/51c671/8950828034/il_fullxfull.8950828034_244j.jpg"
-      ],
-      "video": "",
-      "tags": [
-        "threadless earring",
-        "push pin earring",
-        "titanium labret",
-        "flatback earring",
-        "cartilage earring",
-        "tragus earring",
-        "hidden helix",
-        "cosmic earring",
-        "star earring",
-        "barely there earring",
-        "minimal flatback",
-        "dainty flatback",
-        "simple ear stack"
-      ],
-      "quantity": 4,
-      "created": "2026-11-29T21:36:15.000Z",
-      "views": 27,
-      "num_favorers": 1,
+      "num_favorers": 5,
       "etsy_active": true,
       "added_at": "2026-11-29T22:08:51.464Z"
     },

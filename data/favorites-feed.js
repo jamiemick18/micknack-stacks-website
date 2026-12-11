@@ -4,30 +4,6 @@
 window.MICKNACK_FAVORITES = {
  "events": [
   {
-   "id": "4576742876",
-   "title": "Alpenglow Ear Chain | 30mm Gold Connector Chain | 4mm Amethyst CZ Dangles | Dainty Draped Ear Stack Jewelry",
-   "image": "https://i.etsystatic.com/67609393/r/il/af4b6c/8534298038/il_fullxfull.8534298038_jq78.jpg",
-   "gained": 1,
-   "total": 16,
-   "at": "2026-11-11T18:29:26.025Z"
-  },
-  {
-   "id": "4573601729",
-   "title": "Drip Threadless Flatback Earring | Dainty Gold Dangle | Titanium Labret Post | Minimal Cartilage Jewelry",
-   "image": "https://i.etsystatic.com/67609393/r/il/dd8fa7/8510995928/il_fullxfull.8510995928_1ert.jpg",
-   "gained": 1,
-   "total": 8,
-   "at": "2026-11-11T18:29:26.025Z"
-  },
-  {
-   "id": "4573594151",
-   "title": "Lotus Glow Threadless Flatback Earring | Gold Lotus Cartilage Stud | Titanium Labret Post | Dainty Marquise CZ Jewelry",
-   "image": "https://i.etsystatic.com/67609393/r/il/c181d3/8558805011/il_fullxfull.8558805011_n75x.jpg",
-   "gained": 1,
-   "total": 3,
-   "at": "2026-11-11T18:29:26.025Z"
-  },
-  {
    "id": "4571494427",
    "title": "Drizzle Chain Ear Connector | 5A CZ Raindrop Earring Chain | Dainty Gold Ear Chain | Ear Stack Jewelry",
    "image": "https://i.etsystatic.com/67609393/r/il/51e709/8495611182/il_fullxfull.8495611182_5rxg.jpg",
@@ -1282,7 +1258,15 @@ window.MICKNACK_FAVORITES = {
    "gained": 1,
    "total": 5,
    "at": "2026-12-11T14:18:37.313Z"
+  },
+  {
+   "id": "4628507262",
+   "title": "Free Rein Horse 18G Threadless Flatback Earring | G23 ASTM F136 Titanium | Tiny Gold Horse Stud | Equestrian Cartilage Jewelry",
+   "image": "https://i.etsystatic.com/67609393/r/il/b9e0f9/8998698265/il_fullxfull.8998698265_pq5l.jpg",
+   "gained": 1,
+   "total": 5,
+   "at": "2026-12-11T19:49:29.730Z"
   }
  ],
- "updated_at": "2026-12-11T14:18:37.313Z"
+ "updated_at": "2026-12-11T19:49:29.730Z"
 };
