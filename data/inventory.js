@@ -31,8 +31,10 @@ window.MICKNACK_INVENTORY = {
   "periodt-green-cz-ear-connector-chain": { sold_out: true },
   "sweet-little-thing-pink-cz-ear-chain": { sold_out: true },
   "test-purchase": { hidden: true },
-  // Out of stock
-  "4573638523": { sold_out: true },
+  // Snow Bunnies, the original: sold out, and replaced by the gold snowflake
+  // version (4628487769). Hidden rather than left as Sold Out, so the shop
+  // isn't showing two pieces of almost the same name with one unbuyable.
+  "4573638523": { hidden: true },
   // Summit Ride Huggie Earrings: retired, left Etsy 2 October 2026 and no longer sold here either.
   "4573433368": { hidden: true },
 };
