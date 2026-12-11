@@ -6,7 +6,7 @@
 // put corrections in data/category-overrides.json, which wins over the
 // titles and survives the next sync.
 //
-// Last worked out: 2026-12-10T23:52:27.989Z
+// Last worked out: 2026-12-11T14:18:37.313Z
 
 window.MICKNACK_CATEGORIES = [
   {

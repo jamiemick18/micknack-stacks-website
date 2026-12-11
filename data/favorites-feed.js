@@ -4,62 +4,6 @@
 window.MICKNACK_FAVORITES = {
  "events": [
   {
-   "id": "4601246993",
-   "title": "Cherry Juice CZ Earring Connector Chain | 40mm Dainty Gold Ear Chain | Gemstone Dangle Chain | Ear Stack Accessory",
-   "image": "https://i.etsystatic.com/67609393/r/il/c1cc04/8858822615/il_fullxfull.8858822615_b8u1.jpg",
-   "gained": 1,
-   "total": 4,
-   "at": "2026-11-11T02:43:27.488Z"
-  },
-  {
-   "id": "4571494427",
-   "title": "Drizzle Chain Ear Connector | 5A CZ Raindrop Earring Chain | Dainty Gold Ear Chain | Ear Stack Jewelry",
-   "image": "https://i.etsystatic.com/67609393/r/il/51e709/8495611182/il_fullxfull.8495611182_5rxg.jpg",
-   "gained": 1,
-   "total": 9,
-   "at": "2026-11-11T02:43:27.488Z"
-  },
-  {
-   "id": "4596333038",
-   "title": "Golden Hour Ear Chain | Champagne & Clear CZ Earring Connector | Gold Cartilage Chain | Dainty Curated Ear Jewelry",
-   "image": "https://i.etsystatic.com/67609393/r/il/7af1d9/8685010060/il_fullxfull.8685010060_6un0.jpg",
-   "gained": 1,
-   "total": 21,
-   "at": "2026-11-11T02:43:27.488Z"
-  },
-  {
-   "id": "4601255929",
-   "title": "Baby Pink CZ Earring Connector Chain | 40mm Dainty Gold Ear Chain | Gemstone Dangle Chain | Ear Stack Accessory",
-   "image": "https://i.etsystatic.com/67609393/r/il/387ab7/8870084295/il_fullxfull.8870084295_ekyd.jpg",
-   "gained": 1,
-   "total": 3,
-   "at": "2026-11-11T02:43:27.488Z"
-  },
-  {
-   "id": "4576742876",
-   "title": "Alpenglow Ear Chain | 30mm Gold Connector Chain | 4mm Amethyst CZ Dangles | Dainty Draped Ear Stack Jewelry",
-   "image": "https://i.etsystatic.com/67609393/r/il/af4b6c/8534298038/il_fullxfull.8534298038_jq78.jpg",
-   "gained": 1,
-   "total": 15,
-   "at": "2026-11-11T02:43:27.488Z"
-  },
-  {
-   "id": "4573601729",
-   "title": "Drip Threadless Flatback Earring | Dainty Gold Dangle | Titanium Labret Post | Minimal Cartilage Jewelry",
-   "image": "https://i.etsystatic.com/67609393/r/il/dd8fa7/8510995928/il_fullxfull.8510995928_1ert.jpg",
-   "gained": 1,
-   "total": 7,
-   "at": "2026-11-11T02:43:27.488Z"
-  },
-  {
-   "id": "4596261114",
-   "title": "Sterling Silver Drizzle Ear Chain | 40mm Earring Connector | 3x5mm CZ Drop Dangles | Dainty Cartilage Chain Jewelry",
-   "image": "https://i.etsystatic.com/67609393/r/il/6f0f7e/8684444088/il_fullxfull.8684444088_n3z3.jpg",
-   "gained": 1,
-   "total": 4,
-   "at": "2026-11-11T10:31:54.498Z"
-  },
-  {
    "id": "4576742876",
    "title": "Alpenglow Ear Chain | 30mm Gold Connector Chain | 4mm Amethyst CZ Dangles | Dainty Draped Ear Stack Jewelry",
    "image": "https://i.etsystatic.com/67609393/r/il/af4b6c/8534298038/il_fullxfull.8534298038_jq78.jpg",
@@ -1322,7 +1266,23 @@ window.MICKNACK_FAVORITES = {
    "gained": 1,
    "total": 7,
    "at": "2026-12-10T23:52:27.989Z"
+  },
+  {
+   "id": "4628507262",
+   "title": "Free Rein Horse 18G Threadless Flatback Earring | G23 ASTM F136 Titanium | Tiny Gold Horse Stud | Equestrian Cartilage Jewelry",
+   "image": "https://i.etsystatic.com/67609393/r/il/b9e0f9/8998698265/il_fullxfull.8998698265_pq5l.jpg",
+   "gained": 2,
+   "total": 4,
+   "at": "2026-12-11T14:18:37.313Z"
+  },
+  {
+   "id": "4586013046",
+   "title": "Badd Mommi Black CZ Ear Chain | 1.5mm Gold Earring Connector | 4mm Black Stone Cartilage Chain | Edgy Curated Ear Jewelry",
+   "image": "https://i.etsystatic.com/67609393/r/il/05859e/8651994183/il_fullxfull.8651994183_4av3.jpg",
+   "gained": 1,
+   "total": 5,
+   "at": "2026-12-11T14:18:37.313Z"
   }
  ],
- "updated_at": "2026-12-10T23:52:27.989Z"
+ "updated_at": "2026-12-11T14:18:37.313Z"
 };
