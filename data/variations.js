@@ -10,7 +10,7 @@
 // case each size has its own count (see data/variant-stock.json). All options
 // of a piece share its price.
 //
-// Last read from Etsy: 2026-12-12T07:29:59.870Z
+// Last read from Etsy: 2026-12-12T23:51:25.196Z
 
 window.MICKNACK_VARIATIONS = {
   // Watermelon Sugar 35mm Pink Ear Chain | Gold Filled Chain | G

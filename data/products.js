@@ -2,7 +2,7 @@
 window.MICKNACK_PRODUCTS = {
   "shop_name": "MicknackStacks",
   "shop_url": "https://www.etsy.com/shop/MicknackStacks",
-  "synced_at": "2026-12-12T07:29:59.870Z",
+  "synced_at": "2026-12-12T23:51:25.196Z",
   "listings": [
     {
       "listing_id": "4638044833",
@@ -71,39 +71,6 @@ window.MICKNACK_PRODUCTS = {
       "num_favorers": 1,
       "etsy_active": true,
       "added_at": "2026-11-29T22:08:51.464Z"
-    },
-    {
-      "listing_id": "4615185157",
-      "title": "Pearly Palomino Clear AB Ear Chain | 40mm 18K Gold Plated Chain | 6 Iridescent CZ Earring Connector | Curated Ear Jewelry",
-      "price": "25.00",
-      "currency_code": "USD",
-      "url": "https://www.etsy.com/listing/4615185157/pearly-palomino-clear-ab-ear-chain-40mm",
-      "description": "Pearly Palomino ✨🐎\n\nSoft, pearly, and catching every little bit of light.\n\nPearly Palomino features six individually dangling 4 mm Clear AB CZ stones suspended from a delicate 40 mm gold chain. The stones shift through soft flashes of pink, blue, green, violet, and gold depending on the light, giving the whole piece a dreamy, almost pearlescent glow.\n\nThe 1.5 mm chain is finished in 18K gold plating, keeping the look light and delicate while the clear AB stones add just enough rainbow shimmer.\n\nA little horse-girl magic. A little rainbow light. ✨\n\nDetails:\n\n40 mm chain length\n1.5 mm delicate chain\n18K gold-plated finish\nSix individually dangling 4 mm round CZ stones\nClear AB iridescent finish\nColor-shifting rainbow effect\nChain connector only\n\nStyle it your way\n\nPearly Palomino is designed to connect between compatible earrings or piercings you already own.\n\nDrape it between two lobes, style it helix-to-lobe, or work it into a layered stack when you want something light, bright, and a little whimsical.\n\nEach Clear AB stone catches the light from a slightly different angle, creating a soft rainbow shimmer as you move.\n\nPerfect for:\nHelix-to-lobe styling • Double lobes • Cartilage stacks • Iridescent ear stacks • Horse-girl jewelry • Curated ears\n\nSoft glow. Rainbow shimmer. Pearly Palomino. ✨\n\nMicknack Stacks\nCurated ear jewelry with love from Colorado.",
-      "images": [
-        "https://i.etsystatic.com/67609393/r/il/d8ede2/8840852328/il_fullxfull.8840852328_m53s.jpg"
-      ],
-      "video": "https://v.etsystatic.com/e/videos/a292/be8d8dc2-4193-4e53-803f-5f1f5f22e108/vid_v1.mp4",
-      "tags": [
-        "moonstone ab",
-        "ab ear chain",
-        "ear chain connector",
-        "iridescent jewelry",
-        "gold ear chain",
-        "helix chain",
-        "cartilage chain",
-        "ear stack jewelry",
-        "piercing connector",
-        "celestial jewelry",
-        "alt jewelry",
-        "curated ear",
-        "dainty ear chain"
-      ],
-      "quantity": 2,
-      "created": "2026-11-11T22:39:37.000Z",
-      "views": 13,
-      "num_favorers": 4,
-      "etsy_active": true,
-      "added_at": "2026-11-12T01:24:08.882Z"
     },
     {
       "listing_id": "4591313547",
@@ -304,7 +271,7 @@ window.MICKNACK_PRODUCTS = {
       "quantity": 4,
       "created": "2026-10-15T20:06:48.000Z",
       "views": 80,
-      "num_favorers": 7,
+      "num_favorers": 8,
       "etsy_active": true,
       "added_at": "2026-10-16T17:12:22.208Z"
     },
@@ -339,7 +306,7 @@ window.MICKNACK_PRODUCTS = {
       "quantity": 1,
       "created": "2026-09-21T19:48:13.000Z",
       "views": 225,
-      "num_favorers": 26,
+      "num_favorers": 27,
       "etsy_active": true,
       "added_at": "2026-09-30T19:35:47.289Z"
     },
@@ -1025,7 +992,7 @@ window.MICKNACK_PRODUCTS = {
       "quantity": 3,
       "created": "2026-11-09T23:42:00.000Z",
       "views": 122,
-      "num_favorers": 10,
+      "num_favorers": 11,
       "etsy_active": true,
       "added_at": "2026-11-10T01:55:33.616Z"
     },
@@ -1203,7 +1170,7 @@ window.MICKNACK_PRODUCTS = {
       "quantity": 5,
       "created": "2026-09-08T19:59:35.000Z",
       "views": 130,
-      "num_favorers": 9,
+      "num_favorers": 8,
       "etsy_active": true,
       "added_at": "2026-09-30T19:35:47.289Z"
     },
@@ -1474,7 +1441,7 @@ window.MICKNACK_PRODUCTS = {
       "quantity": 5,
       "created": "2026-11-22T00:00:00.000Z",
       "views": 32,
-      "num_favorers": 3,
+      "num_favorers": 4,
       "etsy_active": true,
       "added_at": "2026-10-22T21:34:24.555Z"
     },
@@ -1712,7 +1679,7 @@ window.MICKNACK_PRODUCTS = {
       "quantity": 3,
       "created": "2026-09-16T20:46:30.000Z",
       "views": 225,
-      "num_favorers": 23,
+      "num_favorers": 24,
       "etsy_active": true,
       "added_at": "2026-09-30T19:35:47.289Z"
     },
@@ -2147,6 +2114,41 @@ window.MICKNACK_PRODUCTS = {
       "num_favorers": 1,
       "etsy_active": true,
       "added_at": "2026-09-30T19:35:47.289Z"
+    },
+    {
+      "listing_id": "4615185157",
+      "title": "Pearly Palomino Clear AB Ear Chain | 40mm 18K Gold Plated Chain | 6 Iridescent CZ Earring Connector | Curated Ear Jewelry",
+      "price": "25.00",
+      "currency_code": "USD",
+      "url": "https://www.etsy.com/listing/4615185157/pearly-palomino-clear-ab-ear-chain-40mm",
+      "description": "Pearly Palomino ✨🐎\n\nSoft, pearly, and catching every little bit of light.\n\nPearly Palomino features six individually dangling 4 mm Clear AB CZ stones suspended from a delicate 40 mm gold chain. The stones shift through soft flashes of pink, blue, green, violet, and gold depending on the light, giving the whole piece a dreamy, almost pearlescent glow.\n\nThe 1.5 mm chain is finished in 18K gold plating, keeping the look light and delicate while the clear AB stones add just enough rainbow shimmer.\n\nA little horse-girl magic. A little rainbow light. ✨\n\nDetails:\n\n40 mm chain length\n1.5 mm delicate chain\n18K gold-plated finish\nSix individually dangling 4 mm round CZ stones\nClear AB iridescent finish\nColor-shifting rainbow effect\nChain connector only\n\nStyle it your way\n\nPearly Palomino is designed to connect between compatible earrings or piercings you already own.\n\nDrape it between two lobes, style it helix-to-lobe, or work it into a layered stack when you want something light, bright, and a little whimsical.\n\nEach Clear AB stone catches the light from a slightly different angle, creating a soft rainbow shimmer as you move.\n\nPerfect for:\nHelix-to-lobe styling • Double lobes • Cartilage stacks • Iridescent ear stacks • Horse-girl jewelry • Curated ears\n\nSoft glow. Rainbow shimmer. Pearly Palomino. ✨\n\nMicknack Stacks\nCurated ear jewelry with love from Colorado.",
+      "images": [
+        "https://i.etsystatic.com/67609393/r/il/d8ede2/8840852328/il_fullxfull.8840852328_m53s.jpg"
+      ],
+      "video": "https://v.etsystatic.com/e/videos/a292/be8d8dc2-4193-4e53-803f-5f1f5f22e108/vid_v1.mp4",
+      "tags": [
+        "moonstone ab",
+        "ab ear chain",
+        "ear chain connector",
+        "iridescent jewelry",
+        "gold ear chain",
+        "helix chain",
+        "cartilage chain",
+        "ear stack jewelry",
+        "piercing connector",
+        "celestial jewelry",
+        "alt jewelry",
+        "curated ear",
+        "dainty ear chain"
+      ],
+      "quantity": 0,
+      "created": "2026-11-11T22:39:37.000Z",
+      "views": 13,
+      "num_favorers": 4,
+      "etsy_active": false,
+      "added_at": "2026-11-12T01:24:08.882Z",
+      "etsy_state": "sold_out",
+      "left_etsy_at": "2026-12-12T23:51:25.196Z"
     },
     {
       "listing_id": "4568279074",

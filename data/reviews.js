@@ -7,13 +7,20 @@
 // No names and no buyer photos: Etsy does not provide a name, and the photos
 // belong to the buyers who took them.
 //
-// Last read from Etsy: 2026-12-12T07:29:59.870Z
+// Last read from Etsy: 2026-12-12T23:51:25.196Z
 window.MICKNACK_REVIEWS = {
-  "count": 13,
-  "average": 4.92,
-  "five_star": 12,
+  "count": 14,
+  "average": 4.93,
+  "five_star": 13,
   "shop_reviews_url": "https://www.etsy.com/shop/MicknackStacks/reviews",
   "reviews": [
+    {
+      "rating": 5,
+      "text": "Love this tiny hoops for my piercings❣️",
+      "listing_id": "4591313547",
+      "piece": "Everyday 18g G23 ASTM F136 Titanium Gold Clicker Hoop",
+      "date": "2026-12-12"
+    },
     {
       "rating": 5,
       "text": "Beautiful color",
