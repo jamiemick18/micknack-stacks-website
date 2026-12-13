@@ -4,14 +4,6 @@
 window.MICKNACK_FAVORITES = {
  "events": [
   {
-   "id": "4608450426",
-   "title": "Stack Staple - 18K Gold Plated Huggie Earrings Pair | Clear Marquise CZ Dangles | Everyday Ear Stack Earrings | Dainty Stacking Jewelry",
-   "image": "https://i.etsystatic.com/67609393/r/il/124e06/8834008575/il_fullxfull.8834008575_1z3i.jpg",
-   "gained": 1,
-   "total": 2,
-   "at": "2026-11-13T05:50:33.701Z"
-  },
-  {
    "id": "4573472494",
    "title": "Barely There Threadless Flatback Earring | Minimal Gold Cartilage Stud | ASTM F136 G23 Implant Grade Titanium | Dainty Two Stone Earring",
    "image": "https://i.etsystatic.com/67609393/r/il/3e57de/8557813877/il_fullxfull.8557813877_cfpb.jpg",
@@ -1218,7 +1210,15 @@ window.MICKNACK_FAVORITES = {
    "gained": 1,
    "total": 24,
    "at": "2026-12-12T23:51:25.196Z"
+  },
+  {
+   "id": "4623368643",
+   "title": "Snowy Smooch Vertical Helix Earring | 4mm AB CZ Dangle | G23 Titanium Threadless Labret | 6mm or 8mm Post",
+   "image": "https://i.etsystatic.com/67609393/r/il/16a271/8908587310/il_fullxfull.8908587310_k0cu.jpg",
+   "gained": 1,
+   "total": 1,
+   "at": "2026-12-13T12:31:02.161Z"
   }
  ],
- "updated_at": "2026-12-12T23:51:25.196Z"
+ "updated_at": "2026-12-13T12:31:02.161Z"
 };
