@@ -10,7 +10,7 @@
 // case each size has its own count (see data/variant-stock.json). All options
 // of a piece share its price.
 //
-// Last read from Etsy: 2026-12-14T04:14:44.281Z
+// Last read from Etsy: 2026-12-14T22:07:14.599Z
 
 window.MICKNACK_VARIATIONS = {
   // Leaf Me Alone 18G Threadless Flatback Earring | Clear Marqui

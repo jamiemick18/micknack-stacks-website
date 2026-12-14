@@ -2,8 +2,43 @@
 window.MICKNACK_PRODUCTS = {
   "shop_name": "MicknackStacks",
   "shop_url": "https://www.etsy.com/shop/MicknackStacks",
-  "synced_at": "2026-12-14T04:14:44.281Z",
+  "synced_at": "2026-12-14T22:07:14.599Z",
   "listings": [
+    {
+      "listing_id": "4640243591",
+      "title": "Vertical Helix Trio 18G Threadless Flatback | G23 ASTM F136 Titanium | 3mm & 4mm Clear AB CZ Dangle | 6mm or 8mm Post",
+      "price": "25.00",
+      "currency_code": "USD",
+      "url": "https://www.etsy.com/listing/4640243591/vertical-helix-trio-18g-threadless",
+      "description": "Vertical Helix Trio Dangle ✨\n\nThree little flashes of rainbow light, made to dangle from a vertical helix.\n\nwww.micknackstacks.com\n\nVertical Helix Trio is an ultra-dainty 18G threadless flatback finished with three individually dangling Clear AB CZ stones.. two petite 3 mm stones and one slightly larger 4 mm stone at the bottom.\n\nThe staggered trio creates a tiny cascade of movement, with each AB stone flashing soft shifts of pink, blue, violet, green, and gold as it catches the light.\n\nChoose between a polished silver G23 titanium labret or an 18K gold-plated G23 titanium labret. Both are manufactured to ASTM F136 implant-grade specifications and are available in either a 6 mm or 8 mm post length.\n\nThe gold version is finished with a delicate gold-filled chain for a warm little contrast against the iridescent stones.\n\nTiny, floaty, and basically made for that little vertical helix moment. ✨\n\nDetails:\n\n18 gauge / 1.0 mm\nG23 titanium labret\nASTM F136 implant-grade specification\nSilver titanium or 18K gold-plated titanium\n6 mm or 8 mm post length\nThreadless pushpin star shaped flatback\nThree Clear AB CZ stones\nTwo 3 mm AB CZ stones\nOne 4 mm AB CZ stone\nIndividually dangling stone trio\nGold-filled chain on gold version\nDesigned for vertical helix placement\nSingle earring\n\nStyle it your way\n\nVertical Helix Trio was designed to let those three little stones hang freely beneath a vertical helix piercing.\n\nKeep the rest of your stack simple and let the AB flashes do their thing, or layer it into a more celestial, colorful, or mixed-metal ear.\n\nPerfect for:\nVertical helix • Cartilage stacks • Iridescent jewelry • Dainty ear stacks • AB sparkle • Curated ears\n\nThree tiny stones. One very cute little cascade. ✨\n\nMicknack Stacks\nCurated ear jewelry with love from Colorado.",
+      "images": [
+        "https://i.etsystatic.com/67609393/r/il/e2f2c5/9040227218/il_fullxfull.9040227218_h78d.jpg",
+        "https://i.etsystatic.com/67609393/r/il/a8021d/9088046983/il_fullxfull.9088046983_os3r.jpg",
+        "https://i.etsystatic.com/67609393/r/il/26af22/9040252748/il_fullxfull.9040252748_7rpq.jpg"
+      ],
+      "video": "",
+      "tags": [
+        "verticle helix",
+        "g23 titanium",
+        "AB Cubic Zirconia",
+        "Ear Stack",
+        "Ear Curation",
+        "Labret",
+        "helix",
+        "threadless",
+        "push pin earring",
+        "earring",
+        "threadless earring",
+        "titanium labret",
+        "flatback earring"
+      ],
+      "quantity": 4,
+      "created": "2026-12-14T18:50:30.000Z",
+      "views": 0,
+      "num_favorers": 0,
+      "etsy_active": true,
+      "added_at": "2026-12-14T22:07:14.599Z"
+    },
     {
       "listing_id": "4613750630",
       "title": "Leaf Me Alone 18G Threadless Flatback Earring | Clear Marquise CZ Leaf Stud | G23 ASTM F136 Gold Plated Titanium Cartilage Jewelry",
@@ -33,7 +68,7 @@ window.MICKNACK_PRODUCTS = {
       ],
       "quantity": 3,
       "created": "2026-11-10T03:03:13.000Z",
-      "views": 11,
+      "views": 14,
       "num_favorers": 0,
       "etsy_active": true,
       "added_at": "2026-11-10T09:28:47.828Z"
@@ -66,7 +101,7 @@ window.MICKNACK_PRODUCTS = {
       ],
       "quantity": 4,
       "created": "2026-12-11T19:14:10.000Z",
-      "views": 0,
+      "views": 1,
       "num_favorers": 0,
       "etsy_active": true,
       "added_at": "2026-12-11T19:49:29.730Z"
@@ -101,7 +136,7 @@ window.MICKNACK_PRODUCTS = {
       ],
       "quantity": 3,
       "created": "2026-11-29T21:36:15.000Z",
-      "views": 36,
+      "views": 39,
       "num_favorers": 2,
       "etsy_active": true,
       "added_at": "2026-11-29T22:08:51.464Z"
@@ -135,7 +170,7 @@ window.MICKNACK_PRODUCTS = {
       ],
       "quantity": 102,
       "created": "2026-10-08T17:47:55.000Z",
-      "views": 126,
+      "views": 127,
       "num_favorers": 11,
       "etsy_active": true,
       "added_at": "2026-10-08T19:10:48.816Z"
@@ -168,7 +203,7 @@ window.MICKNACK_PRODUCTS = {
       ],
       "quantity": 4,
       "created": "2026-12-05T18:10:25.000Z",
-      "views": 9,
+      "views": 11,
       "num_favorers": 2,
       "etsy_active": true,
       "added_at": "2026-12-05T19:16:32.034Z"
@@ -304,8 +339,8 @@ window.MICKNACK_PRODUCTS = {
       ],
       "quantity": 4,
       "created": "2026-10-15T20:06:48.000Z",
-      "views": 85,
-      "num_favorers": 9,
+      "views": 86,
+      "num_favorers": 10,
       "etsy_active": true,
       "added_at": "2026-10-16T17:12:22.208Z"
     },
@@ -339,8 +374,8 @@ window.MICKNACK_PRODUCTS = {
       ],
       "quantity": 1,
       "created": "2026-09-21T19:48:13.000Z",
-      "views": 229,
-      "num_favorers": 28,
+      "views": 230,
+      "num_favorers": 29,
       "etsy_active": true,
       "added_at": "2026-09-30T19:35:47.289Z"
     },
@@ -406,7 +441,7 @@ window.MICKNACK_PRODUCTS = {
       ],
       "quantity": 4,
       "created": "2026-11-29T21:50:19.000Z",
-      "views": 49,
+      "views": 53,
       "num_favorers": 5,
       "etsy_active": true,
       "added_at": "2026-11-29T22:08:51.464Z"
@@ -577,7 +612,7 @@ window.MICKNACK_PRODUCTS = {
       ],
       "quantity": 1,
       "created": "2026-09-01T21:11:50.000Z",
-      "views": 293,
+      "views": 295,
       "num_favorers": 27,
       "etsy_active": true,
       "added_at": "2026-09-30T19:35:47.289Z"
@@ -645,8 +680,8 @@ window.MICKNACK_PRODUCTS = {
       ],
       "quantity": 4,
       "created": "2026-11-22T21:15:38.000Z",
-      "views": 39,
-      "num_favorers": 1,
+      "views": 45,
+      "num_favorers": 2,
       "etsy_active": true,
       "added_at": "2026-11-22T21:30:13.545Z"
     },
@@ -991,7 +1026,7 @@ window.MICKNACK_PRODUCTS = {
       ],
       "quantity": 3,
       "created": "2026-11-09T23:42:00.000Z",
-      "views": 124,
+      "views": 129,
       "num_favorers": 11,
       "etsy_active": true,
       "added_at": "2026-11-10T01:55:33.616Z"
@@ -1061,7 +1096,7 @@ window.MICKNACK_PRODUCTS = {
       ],
       "quantity": 3,
       "created": "2026-10-20T23:20:39.000Z",
-      "views": 51,
+      "views": 53,
       "num_favorers": 6,
       "etsy_active": true,
       "added_at": "2026-10-21T14:19:56.913Z"
@@ -1097,8 +1132,8 @@ window.MICKNACK_PRODUCTS = {
       ],
       "quantity": 9,
       "created": "2026-11-02T19:50:28.000Z",
-      "views": 98,
-      "num_favorers": 11,
+      "views": 99,
+      "num_favorers": 12,
       "etsy_active": true,
       "added_at": "2026-11-02T20:06:49.958Z"
     },
@@ -1205,7 +1240,7 @@ window.MICKNACK_PRODUCTS = {
       "quantity": 3,
       "created": "2026-10-15T22:11:01.000Z",
       "views": 391,
-      "num_favorers": 33,
+      "num_favorers": 34,
       "etsy_active": true,
       "added_at": "2026-10-16T17:12:22.208Z"
     },
@@ -1272,7 +1307,7 @@ window.MICKNACK_PRODUCTS = {
       ],
       "quantity": 2,
       "created": "2026-10-22T23:42:27.000Z",
-      "views": 49,
+      "views": 50,
       "num_favorers": 8,
       "etsy_active": true,
       "added_at": "2026-10-23T01:20:53.342Z"
@@ -1305,7 +1340,7 @@ window.MICKNACK_PRODUCTS = {
       ],
       "quantity": 5,
       "created": "2026-11-22T00:00:00.000Z",
-      "views": 35,
+      "views": 36,
       "num_favorers": 1,
       "etsy_active": true,
       "added_at": "2026-10-23T01:20:53.342Z"
@@ -1339,7 +1374,7 @@ window.MICKNACK_PRODUCTS = {
       ],
       "quantity": 3,
       "created": "2026-10-22T21:43:52.000Z",
-      "views": 23,
+      "views": 24,
       "num_favorers": 0,
       "etsy_active": true,
       "added_at": "2026-10-22T22:07:53.714Z"
@@ -1373,7 +1408,7 @@ window.MICKNACK_PRODUCTS = {
       ],
       "quantity": 3,
       "created": "2026-10-22T21:41:06.000Z",
-      "views": 31,
+      "views": 32,
       "num_favorers": 1,
       "etsy_active": true,
       "added_at": "2026-10-22T22:07:53.714Z"
@@ -1440,7 +1475,7 @@ window.MICKNACK_PRODUCTS = {
       ],
       "quantity": 5,
       "created": "2026-11-22T00:00:00.000Z",
-      "views": 33,
+      "views": 34,
       "num_favorers": 4,
       "etsy_active": true,
       "added_at": "2026-10-22T21:34:24.555Z"
@@ -1474,7 +1509,7 @@ window.MICKNACK_PRODUCTS = {
       ],
       "quantity": 3,
       "created": "2026-10-22T21:27:09.000Z",
-      "views": 16,
+      "views": 17,
       "num_favorers": 1,
       "etsy_active": true,
       "added_at": "2026-10-22T21:34:24.555Z"
@@ -1508,7 +1543,7 @@ window.MICKNACK_PRODUCTS = {
       ],
       "quantity": 5,
       "created": "2026-10-20T19:38:15.000Z",
-      "views": 51,
+      "views": 52,
       "num_favorers": 2,
       "etsy_active": true,
       "added_at": "2026-10-21T14:19:56.913Z"
@@ -1575,7 +1610,7 @@ window.MICKNACK_PRODUCTS = {
       ],
       "quantity": 1,
       "created": "2026-09-30T21:01:07.000Z",
-      "views": 55,
+      "views": 56,
       "num_favorers": 5,
       "etsy_active": true,
       "added_at": "2026-10-01T13:17:40.579Z"
@@ -1876,7 +1911,7 @@ window.MICKNACK_PRODUCTS = {
       ],
       "quantity": 1,
       "created": "2026-09-11T22:59:05.000Z",
-      "views": 41,
+      "views": 42,
       "num_favorers": 3,
       "etsy_active": true,
       "added_at": "2026-09-30T19:35:47.289Z"
@@ -2011,7 +2046,7 @@ window.MICKNACK_PRODUCTS = {
       "quantity": 2,
       "created": "2026-09-11T22:07:53.000Z",
       "views": 91,
-      "num_favorers": 5,
+      "num_favorers": 6,
       "etsy_active": true,
       "added_at": "2026-09-30T19:35:47.289Z"
     },
@@ -2044,7 +2079,7 @@ window.MICKNACK_PRODUCTS = {
       ],
       "quantity": 1,
       "created": "2026-09-11T17:54:53.000Z",
-      "views": 322,
+      "views": 323,
       "num_favorers": 19,
       "etsy_active": true,
       "added_at": "2026-09-30T19:35:47.289Z"

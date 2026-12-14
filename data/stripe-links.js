@@ -3,7 +3,7 @@
 // from test links on localhost only. Live links show everywhere.
 window.MICKNACK_STRIPE_LINKS = {
   "mode": "live",
-  "generated_at": "2026-12-14T04:15:14.487Z",
+  "generated_at": "2026-12-14T22:07:46.932Z",
   "links": {
     "4584458361": {
       "url": "https://buy.stripe.com/7sYeV66b7dTZf09dZGaZi1s",
@@ -814,6 +814,16 @@ window.MICKNACK_STRIPE_LINKS = {
       "link_id": "plink_1UlZpi680JvUCS8JIYty4SOh",
       "price_id": "price_1UlZpi680JvUCS8J5TQp6YWA",
       "product_id": "prod_VnAAmGHeYTyYwP"
+    },
+    "4640243591": {
+      "url": "https://buy.stripe.com/eVqcMYarn2bh19jaNuaZi2C",
+      "name": "Vertical Helix Trio 18G Threadless Flatback | G23 ASTM F136 Titanium | 3mm & 4mm Clear AB CZ Dangle | 6mm or 8mm Post",
+      "price": "25.00",
+      "shipping_cents": 500,
+      "config": 2,
+      "link_id": "plink_1UmhPK680JvUCS8JwxIsJPS2",
+      "price_id": "price_1UmhPK680JvUCS8JePz85UMb",
+      "product_id": "prod_VoK3Tq5FZHpzGv"
     }
   }
 };
