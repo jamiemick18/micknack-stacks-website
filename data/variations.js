@@ -10,9 +10,11 @@
 // case each size has its own count (see data/variant-stock.json). All options
 // of a piece share its price.
 //
-// Last read from Etsy: 2026-12-13T12:31:02.161Z
+// Last read from Etsy: 2026-12-14T04:14:44.281Z
 
 window.MICKNACK_VARIATIONS = {
+  // Leaf Me Alone 18G Threadless Flatback Earring | Clear Marqui
+  "4613750630": [{ name: "Post Length", options: ["8 mm", "6 mm"] }],
   // Watermelon Sugar 35mm Pink Ear Chain | Gold Filled Chain | G
   "4638044833": [{ name: "Post Length", options: ["6 mm", "8 mm"] }],
   // Snow Bunnies Gold Snowflake Threadless Flatback | Clear CZ G
@@ -51,8 +53,6 @@ window.MICKNACK_VARIATIONS = {
   "4614386350": [{ name: "Post Length", options: ["8 mm", "6 mm"] }],
   // Delicate Ridgeline 18G Threadless Flatback Earring | Clear C
   "4614342317": [{ name: "Post Length", options: ["8 mm", "6 mm"] }],
-  // Leaf Me Alone 18G Threadless Flatback Earring | Clear Marqui
-  "4613750630": [{ name: "Post Length", options: ["8 mm", "6 mm"] }],
   // Tiny Hummingbird Threadless Flatback Earring | 18G - G23 AST
   "4613628567": [{ name: "Post Length", options: ["8 mm", "6 mm"] }],
   // Green With Envy G23 Titanium Labret to Ear Chain | ASTM F136

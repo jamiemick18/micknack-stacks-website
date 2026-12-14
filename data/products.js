@@ -2,8 +2,42 @@
 window.MICKNACK_PRODUCTS = {
   "shop_name": "MicknackStacks",
   "shop_url": "https://www.etsy.com/shop/MicknackStacks",
-  "synced_at": "2026-12-13T12:31:02.161Z",
+  "synced_at": "2026-12-14T04:14:44.281Z",
   "listings": [
+    {
+      "listing_id": "4613750630",
+      "title": "Leaf Me Alone 18G Threadless Flatback Earring | Clear Marquise CZ Leaf Stud | G23 ASTM F136 Gold Plated Titanium Cartilage Jewelry",
+      "price": "25.00",
+      "currency_code": "USD",
+      "url": "https://www.etsy.com/listing/4613750630/leaf-me-alone-18g-threadless-flatback",
+      "description": "Leaf Me Alone 🌿✨\n\nTiny leaves. Zero social battery.\n\nLeaf Me Alone is an ultra-delicate 18G threadless flatback earring featuring a tiny gold botanical design accented with sparkling clear marquise CZ stones.\n\nThe entire piece is manufactured from G23 titanium to ASTM F136 implant-grade specifications, giving you a lightweight, corrosion-resistant material throughout the jewelry.\n\nDetails:\n18 gauge / 1.0 mm\nG23 titanium\nASTM F136 implant-grade specification\nThreadless pushpin design\nClear marquise CZ stones\nGold finish\nFlatback labret style\n\nPost length options:\n6 mm — for a closer, more fitted look\n8 mm — for a little extra room\n\nEveryone’s anatomy and piercing placement are different, so the best length will vary.",
+      "images": [
+        "https://i.etsystatic.com/67609393/r/il/a09657/8876804435/il_fullxfull.8876804435_qrww.jpg",
+        "https://i.etsystatic.com/67609393/r/il/15d522/8828992200/il_fullxfull.8828992200_5qfv.jpg"
+      ],
+      "video": "",
+      "tags": [
+        "threadless earring",
+        "push pin earring",
+        "titanium labret",
+        "flatback earring",
+        "cartilage earring",
+        "tragus earring",
+        "minimal flatback",
+        "dainty flatback",
+        "simple ear stack",
+        "leaf earring",
+        "leaf flatback",
+        "woodland jewelry",
+        "marquise cz stud"
+      ],
+      "quantity": 3,
+      "created": "2026-11-10T03:03:13.000Z",
+      "views": 11,
+      "num_favorers": 0,
+      "etsy_active": true,
+      "added_at": "2026-11-10T09:28:47.828Z"
+    },
     {
       "listing_id": "4638044833",
       "title": "Watermelon Sugar 35mm Pink Ear Chain | Gold Filled Chain | G23 Titanium Threadless Labret | Iridescent AB Cartilage Connector",
@@ -68,7 +102,7 @@ window.MICKNACK_PRODUCTS = {
       "quantity": 3,
       "created": "2026-11-29T21:36:15.000Z",
       "views": 36,
-      "num_favorers": 1,
+      "num_favorers": 2,
       "etsy_active": true,
       "added_at": "2026-11-29T22:08:51.464Z"
     },
@@ -135,7 +169,7 @@ window.MICKNACK_PRODUCTS = {
       "quantity": 4,
       "created": "2026-12-05T18:10:25.000Z",
       "views": 9,
-      "num_favorers": 1,
+      "num_favorers": 2,
       "etsy_active": true,
       "added_at": "2026-12-05T19:16:32.034Z"
     },
@@ -237,7 +271,7 @@ window.MICKNACK_PRODUCTS = {
       "quantity": 3,
       "created": "2026-11-29T21:23:48.000Z",
       "views": 16,
-      "num_favorers": 0,
+      "num_favorers": 1,
       "etsy_active": true,
       "added_at": "2026-11-29T22:08:51.464Z"
     },
@@ -271,7 +305,7 @@ window.MICKNACK_PRODUCTS = {
       "quantity": 4,
       "created": "2026-10-15T20:06:48.000Z",
       "views": 85,
-      "num_favorers": 8,
+      "num_favorers": 9,
       "etsy_active": true,
       "added_at": "2026-10-16T17:12:22.208Z"
     },
@@ -306,7 +340,7 @@ window.MICKNACK_PRODUCTS = {
       "quantity": 1,
       "created": "2026-09-21T19:48:13.000Z",
       "views": 229,
-      "num_favorers": 27,
+      "num_favorers": 28,
       "etsy_active": true,
       "added_at": "2026-09-30T19:35:47.289Z"
     },
@@ -927,40 +961,6 @@ window.MICKNACK_PRODUCTS = {
       "num_favorers": 0,
       "etsy_active": true,
       "added_at": "2026-11-10T21:58:04.731Z"
-    },
-    {
-      "listing_id": "4613750630",
-      "title": "Leaf Me Alone 18G Threadless Flatback Earring | Clear Marquise CZ Leaf Stud | G23 ASTM F136 Gold Plated Titanium Cartilage Jewelry",
-      "price": "25.00",
-      "currency_code": "USD",
-      "url": "https://www.etsy.com/listing/4613750630/leaf-me-alone-18g-threadless-flatback",
-      "description": "Leaf Me Alone 🌿✨\n\nTiny leaves. Zero social battery.\n\nLeaf Me Alone is an ultra-delicate 18G threadless flatback earring featuring a tiny gold botanical design accented with sparkling clear marquise CZ stones.\n\nThe entire piece is manufactured from G23 titanium to ASTM F136 implant-grade specifications, giving you a lightweight, corrosion-resistant material throughout the jewelry.\n\nDetails:\n18 gauge / 1.0 mm\nG23 titanium\nASTM F136 implant-grade specification\nThreadless pushpin design\nClear marquise CZ stones\nGold finish\nFlatback labret style\n\nPost length options:\n6 mm — for a closer, more fitted look\n8 mm — for a little extra room\n\nEveryone’s anatomy and piercing placement are different, so the best length will vary.",
-      "images": [
-        "https://i.etsystatic.com/67609393/r/il/a09657/8876804435/il_fullxfull.8876804435_qrww.jpg",
-        "https://i.etsystatic.com/67609393/r/il/15d522/8828992200/il_fullxfull.8828992200_5qfv.jpg"
-      ],
-      "video": "",
-      "tags": [
-        "threadless earring",
-        "push pin earring",
-        "titanium labret",
-        "flatback earring",
-        "cartilage earring",
-        "tragus earring",
-        "minimal flatback",
-        "dainty flatback",
-        "simple ear stack",
-        "leaf earring",
-        "leaf flatback",
-        "woodland jewelry",
-        "marquise cz stud"
-      ],
-      "quantity": 4,
-      "created": "2026-11-10T03:03:13.000Z",
-      "views": 11,
-      "num_favorers": 0,
-      "etsy_active": true,
-      "added_at": "2026-11-10T09:28:47.828Z"
     },
     {
       "listing_id": "4613628567",

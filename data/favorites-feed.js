@@ -4,38 +4,6 @@
 window.MICKNACK_FAVORITES = {
  "events": [
   {
-   "id": "4573472494",
-   "title": "Barely There Threadless Flatback Earring | Minimal Gold Cartilage Stud | ASTM F136 G23 Implant Grade Titanium | Dainty Two Stone Earring",
-   "image": "https://i.etsystatic.com/67609393/r/il/3e57de/8557813877/il_fullxfull.8557813877_cfpb.jpg",
-   "gained": 1,
-   "total": 11,
-   "at": "2026-11-13T14:16:37.893Z"
-  },
-  {
-   "id": "4574722466",
-   "title": "Pink Poppies 18K Gold-Plated Ear Chain | Pink Synthetic Corundum Sapphire Connector Chain | Dainty Gold Ear Stack Jewelry",
-   "image": "https://i.etsystatic.com/67609393/r/il/b9c543/8519229418/il_fullxfull.8519229418_4nel.jpg",
-   "gained": 1,
-   "total": 21,
-   "at": "2026-11-13T21:18:12.506Z"
-  },
-  {
-   "id": "4579868601",
-   "title": "Unicorn Chaos Labret to Earring Connector | ASTM F136 G23 Titanium Flatback | AB Stone Ear Chain | Gold Cartilage Connecto",
-   "image": "https://i.etsystatic.com/67609393/r/il/8841bd/8557802610/il_fullxfull.8557802610_oea8.jpg",
-   "gained": 1,
-   "total": 22,
-   "at": "2026-11-14T02:04:36.493Z"
-  },
-  {
-   "id": "4573601729",
-   "title": "Drip Threadless Flatback Earring | Dainty Gold Dangle | Titanium Labret Post | Minimal Cartilage Jewelry",
-   "image": "https://i.etsystatic.com/67609393/r/il/dd8fa7/8510995928/il_fullxfull.8510995928_1ert.jpg",
-   "gained": 1,
-   "total": 9,
-   "at": "2026-11-14T02:04:36.493Z"
-  },
-  {
    "id": "4613628567",
    "title": "Tiny Hummingbird Threadless Flatback Earring | 18G - G23 ASTM F136 Titanium | Dainty CZ Cartilage Stud | 6mm 8mm",
    "image": "https://i.etsystatic.com/67609393/r/il/4df252/8875945257/il_fullxfull.8875945257_tj6f.jpg",
@@ -1218,7 +1186,47 @@ window.MICKNACK_FAVORITES = {
    "gained": 1,
    "total": 1,
    "at": "2026-12-13T12:31:02.161Z"
+  },
+  {
+   "id": "4628487769",
+   "title": "Snow Bunnies Gold Snowflake Threadless Flatback | Clear CZ G23 ASTM F136 Titanium Earring | 6mm or 8mm Post | Winter Cartilage Jewelry",
+   "image": "https://i.etsystatic.com/67609393/r/il/969359/8998618939/il_fullxfull.8998618939_bwt5.jpg",
+   "gained": 1,
+   "total": 2,
+   "at": "2026-12-14T04:14:44.281Z"
+  },
+  {
+   "id": "4633123478",
+   "title": "Cloud Candy 35mm Pink Corundum & Clear AB CZ Ear Chain | G23 ASTM F136 Titanium Star Flatback | Gold Labret Connector",
+   "image": "https://i.etsystatic.com/67609393/r/il/e1f9ef/8987481552/il_fullxfull.8987481552_5iwe.jpg",
+   "gained": 1,
+   "total": 2,
+   "at": "2026-12-14T04:14:44.281Z"
+  },
+  {
+   "id": "4628479771",
+   "title": "Pawfect Silver Paw Threadless Flatback Earring | Clear CZ Paw Stud | G23 ASTM F136 Titanium | Pet Lover Cartilage Jewelry",
+   "image": "https://i.etsystatic.com/67609393/r/il/9e6cc0/8950759916/il_fullxfull.8950759916_gkkm.jpg",
+   "gained": 1,
+   "total": 1,
+   "at": "2026-12-14T04:14:44.281Z"
+  },
+  {
+   "id": "4596261114",
+   "title": "Sterling Silver Drizzle Ear Chain | 40mm Earring Connector | 3x5mm CZ Drop Dangles | Dainty Cartilage Chain Jewelry",
+   "image": "https://i.etsystatic.com/67609393/r/il/6f0f7e/8684444088/il_fullxfull.8684444088_n3z3.jpg",
+   "gained": 1,
+   "total": 9,
+   "at": "2026-12-14T04:14:44.281Z"
+  },
+  {
+   "id": "4579868601",
+   "title": "Unicorn Chaos Labret to Earring Connector | ASTM F136 G23 Titanium Flatback | AB Stone Ear Chain | Gold Cartilage Connecto",
+   "image": "https://i.etsystatic.com/67609393/r/il/8841bd/8557802610/il_fullxfull.8557802610_oea8.jpg",
+   "gained": 1,
+   "total": 28,
+   "at": "2026-12-14T04:14:44.281Z"
   }
  ],
- "updated_at": "2026-12-13T12:31:02.161Z"
+ "updated_at": "2026-12-14T04:14:44.281Z"
 };
