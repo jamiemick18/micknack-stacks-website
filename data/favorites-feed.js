@@ -4,86 +4,6 @@
 window.MICKNACK_FAVORITES = {
  "events": [
   {
-   "id": "4615880970",
-   "title": "Love Bug Threadless Flatback Earring | Tiny Heart CZ Titanium Stud | Silver or 18K Gold Plated Cartilage Jewelry | Single Earring",
-   "image": "https://i.etsystatic.com/67609393/r/il/f76125/8894437871/il_fullxfull.8894437871_6kve.jpg",
-   "gained": 1,
-   "total": 1,
-   "at": "2026-11-15T01:36:31.776Z"
-  },
-  {
-   "id": "4574722466",
-   "title": "Pink Poppies 18K Gold-Plated Ear Chain | Pink Synthetic Corundum Sapphire Connector Chain | Dainty Gold Ear Stack Jewelry",
-   "image": "https://i.etsystatic.com/67609393/r/il/b9c543/8519229418/il_fullxfull.8519229418_4nel.jpg",
-   "gained": 1,
-   "total": 22,
-   "at": "2026-11-15T01:36:31.776Z"
-  },
-  {
-   "id": "4586013046",
-   "title": "Badd Mommi Black CZ Ear Chain | 1.5mm Gold Earring Connector | 4mm Black Stone Cartilage Chain | Edgy Curated Ear Jewelry",
-   "image": "https://i.etsystatic.com/67609393/r/il/05859e/8651994183/il_fullxfull.8651994183_4av3.jpg",
-   "gained": 1,
-   "total": 3,
-   "at": "2026-11-15T01:36:31.776Z"
-  },
-  {
-   "id": "4573623776",
-   "title": "Midnight Battie Threadless Flatback Earring | Gold Bat Cartilage Stud | Titanium Labret Post | Sparkly Gothic Ear Jewelry",
-   "image": "https://i.etsystatic.com/67609393/r/il/810a99/8511022266/il_fullxfull.8511022266_fl1z.jpg",
-   "gained": 1,
-   "total": 4,
-   "at": "2026-11-15T01:36:31.776Z"
-  },
-  {
-   "id": "4573601729",
-   "title": "Drip Threadless Flatback Earring | Dainty Gold Dangle | Titanium Labret Post | Minimal Cartilage Jewelry",
-   "image": "https://i.etsystatic.com/67609393/r/il/dd8fa7/8510995928/il_fullxfull.8510995928_1ert.jpg",
-   "gained": 1,
-   "total": 11,
-   "at": "2026-11-15T01:36:31.776Z"
-  },
-  {
-   "id": "4573594151",
-   "title": "Lotus Glow Threadless Flatback Earring | Gold Lotus Cartilage Stud | Titanium Labret Post | Dainty Marquise CZ Jewelry",
-   "image": "https://i.etsystatic.com/67609393/r/il/c181d3/8558805011/il_fullxfull.8558805011_n75x.jpg",
-   "gained": 1,
-   "total": 4,
-   "at": "2026-11-15T01:36:31.776Z"
-  },
-  {
-   "id": "4601246993",
-   "title": "Cherry Juice CZ Earring Connector Chain | 40mm Dainty Gold Ear Chain | Gemstone Dangle Chain | Ear Stack Accessory",
-   "image": "https://i.etsystatic.com/67609393/r/il/c1cc04/8858822615/il_fullxfull.8858822615_b8u1.jpg",
-   "gained": 1,
-   "total": 5,
-   "at": "2026-11-15T08:58:33.052Z"
-  },
-  {
-   "id": "4596333038",
-   "title": "Golden Hour Ear Chain | Champagne & Clear CZ Earring Connector | Gold Cartilage Chain | Dainty Curated Ear Jewelry",
-   "image": "https://i.etsystatic.com/67609393/r/il/7af1d9/8685010060/il_fullxfull.8685010060_6un0.jpg",
-   "gained": 2,
-   "total": 25,
-   "at": "2026-11-15T08:58:33.052Z"
-  },
-  {
-   "id": "4579868601",
-   "title": "Unicorn Chaos Labret to Earring Connector | ASTM F136 G23 Titanium Flatback | AB Stone Ear Chain | Gold Cartilage Connecto",
-   "image": "https://i.etsystatic.com/67609393/r/il/8841bd/8557802610/il_fullxfull.8557802610_oea8.jpg",
-   "gained": 1,
-   "total": 23,
-   "at": "2026-11-15T08:58:33.052Z"
-  },
-  {
-   "id": "4596261114",
-   "title": "Sterling Silver Drizzle Ear Chain | 40mm Earring Connector | 3x5mm CZ Drop Dangles | Dainty Cartilage Chain Jewelry",
-   "image": "https://i.etsystatic.com/67609393/r/il/6f0f7e/8684444088/il_fullxfull.8684444088_n3z3.jpg",
-   "gained": 1,
-   "total": 5,
-   "at": "2026-11-15T08:58:33.052Z"
-  },
-  {
    "id": "4576742876",
    "title": "Alpenglow Ear Chain | 30mm Gold Connector Chain | 4mm Amethyst CZ Dangles | Dainty Draped Ear Stack Jewelry",
    "image": "https://i.etsystatic.com/67609393/r/il/af4b6c/8534298038/il_fullxfull.8534298038_jq78.jpg",
@@ -1234,7 +1154,23 @@ window.MICKNACK_FAVORITES = {
    "gained": 1,
    "total": 6,
    "at": "2026-12-14T22:07:14.599Z"
+  },
+  {
+   "id": "4579868601",
+   "title": "Unicorn Chaos Labret to Earring Connector | ASTM F136 G23 Titanium Flatback | AB Stone Ear Chain | Gold Cartilage Connecto",
+   "image": "https://i.etsystatic.com/67609393/r/il/8841bd/8557802610/il_fullxfull.8557802610_oea8.jpg",
+   "gained": 1,
+   "total": 30,
+   "at": "2026-12-15T16:32:08.647Z"
+  },
+  {
+   "id": "4571571883",
+   "title": "Sprinkle Chain | 3×5mm Pear CZ Ear Connector Chain | 2mm Dainty Gold Earring Chain | Helix Conch Lobe Ear Stack Jewelry",
+   "image": "https://i.etsystatic.com/67609393/r/il/b6fe06/8496164574/il_fullxfull.8496164574_o4lp.jpg",
+   "gained": 1,
+   "total": 11,
+   "at": "2026-12-15T16:32:08.647Z"
   }
  ],
- "updated_at": "2026-12-14T22:07:14.599Z"
+ "updated_at": "2026-12-15T16:32:08.647Z"
 };
