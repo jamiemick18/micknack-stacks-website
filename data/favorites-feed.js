@@ -4,14 +4,6 @@
 window.MICKNACK_FAVORITES = {
  "events": [
   {
-   "id": "4576665382",
-   "title": "Sugar Sweet Baby Pink Ear Chain | 30mm Gold Connector Chain | 4mm Amethyst CZ Dangles | Dainty Draped Ear Stack Jewelry",
-   "image": "https://i.etsystatic.com/67609393/r/il/74a9f5/8533758408/il_fullxfull.8533758408_s7uv.jpg",
-   "gained": 1,
-   "total": 14,
-   "at": "2026-11-16T09:13:59.645Z"
-  },
-  {
    "id": "4613628567",
    "title": "Tiny Hummingbird Threadless Flatback Earring | 18G - G23 ASTM F136 Titanium | Dainty CZ Cartilage Stud | 6mm 8mm",
    "image": "https://i.etsystatic.com/67609393/r/il/4df252/8875945257/il_fullxfull.8875945257_tj6f.jpg",
@@ -1172,5 +1164,5 @@ window.MICKNACK_FAVORITES = {
    "at": "2026-12-16T07:55:47.542Z"
   }
  ],
- "updated_at": "2026-12-16T07:55:47.542Z"
+ "updated_at": "2026-12-16T18:45:11.076Z"
 };
