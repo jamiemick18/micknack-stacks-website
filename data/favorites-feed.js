@@ -4,14 +4,6 @@
 window.MICKNACK_FAVORITES = {
  "events": [
   {
-   "id": "4573616908",
-   "title": "Little Orbit Threadless Flatback Earring | Gold Celestial Cartilage Stud | ASTM F136 G23 Implant Grade Titanium  | Dainty CZ Helix Jewelry",
-   "image": "https://i.etsystatic.com/67609393/r/il/12b397/8558847219/il_fullxfull.8558847219_78so.jpg",
-   "gained": 1,
-   "total": 12,
-   "at": "2026-11-17T12:55:00.963Z"
-  },
-  {
    "id": "4596333038",
    "title": "Golden Hour Ear Chain | Champagne & Clear CZ Earring Connector | Gold Cartilage Chain | Dainty Curated Ear Jewelry",
    "image": "https://i.etsystatic.com/67609393/r/il/7af1d9/8685010060/il_fullxfull.8685010060_6un0.jpg",
@@ -1154,7 +1146,15 @@ window.MICKNACK_FAVORITES = {
    "gained": 1,
    "total": 20,
    "at": "2026-12-16T07:55:47.542Z"
+  },
+  {
+   "id": "4623368643",
+   "title": "Snowy Smooch Vertical Helix Earring | 4mm AB CZ Dangle | G23 Titanium Threadless Labret | 6mm or 8mm Post",
+   "image": "https://i.etsystatic.com/67609393/r/il/16a271/8908587310/il_fullxfull.8908587310_k0cu.jpg",
+   "gained": 1,
+   "total": 3,
+   "at": "2026-12-17T14:10:26.722Z"
   }
  ],
- "updated_at": "2026-12-17T06:58:33.579Z"
+ "updated_at": "2026-12-17T14:10:26.722Z"
 };
