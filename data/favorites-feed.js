@@ -4,14 +4,6 @@
 window.MICKNACK_FAVORITES = {
  "events": [
   {
-   "id": "4613628567",
-   "title": "Tiny Hummingbird Threadless Flatback Earring | 18G - G23 ASTM F136 Titanium | Dainty CZ Cartilage Stud | 6mm 8mm",
-   "image": "https://i.etsystatic.com/67609393/r/il/4df252/8875945257/il_fullxfull.8875945257_tj6f.jpg",
-   "gained": 1,
-   "total": 4,
-   "at": "2026-11-17T03:32:23.848Z"
-  },
-  {
    "id": "4573616908",
    "title": "Little Orbit Threadless Flatback Earring | Gold Celestial Cartilage Stud | ASTM F136 G23 Implant Grade Titanium  | Dainty CZ Helix Jewelry",
    "image": "https://i.etsystatic.com/67609393/r/il/12b397/8558847219/il_fullxfull.8558847219_78so.jpg",
@@ -1164,5 +1156,5 @@ window.MICKNACK_FAVORITES = {
    "at": "2026-12-16T07:55:47.542Z"
   }
  ],
- "updated_at": "2026-12-17T00:48:22.260Z"
+ "updated_at": "2026-12-17T06:58:33.579Z"
 };
