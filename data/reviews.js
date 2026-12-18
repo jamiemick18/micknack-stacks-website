@@ -7,13 +7,20 @@
 // No names and no buyer photos: Etsy does not provide a name, and the photos
 // belong to the buyers who took them.
 //
-// Last read from Etsy: 2026-12-18T16:44:08.115Z
+// Last read from Etsy: 2026-12-18T20:59:44.223Z
 window.MICKNACK_REVIEWS = {
-  "count": 15,
-  "average": 4.93,
-  "five_star": 14,
+  "count": 16,
+  "average": 4.94,
+  "five_star": 15,
   "shop_reviews_url": "https://www.etsy.com/shop/MicknackStacks/reviews",
   "reviews": [
+    {
+      "rating": 5,
+      "text": "Loved so much I immediately placed another order ♥️",
+      "listing_id": "4615185157",
+      "piece": "Pearly Palomino Clear AB Ear Chain",
+      "date": "2026-12-18"
+    },
     {
       "rating": 5,
       "text": "I absolutely love these chains! They were the perfect accessory to complete my earring curation. I trimmed one down to the size that I needed and the other one wrapped around my ear perfectly. I would definitely purchase from this shop again! The items came fast and are absolutely beautiful!",

@@ -10,13 +10,11 @@
 // case each size has its own count (see data/variant-stock.json). All options
 // of a piece share its price.
 //
-// Last read from Etsy: 2026-12-18T16:44:08.115Z
+// Last read from Etsy: 2026-12-18T20:59:44.223Z
 
 window.MICKNACK_VARIATIONS = {
   // Everyday 18g G23 ASTM F136 Titanium Gold Clicker Hoop | 18K 
   "4591313547": [{ name: "Hoop Diameter", options: ["5 mm", "6 mm", "7 mm", "8 mm", "10 mm", "11 mm", "12 mm"] }],
-  // Soft Bow Threadless Flatback Earring | Minimal Gold Bow Stud
-  "4573631273": [{ name: "Post Length", options: ["6 mm", "8 mm"] }],
   // Leaf Me Alone 18G Threadless Flatback Earring | Clear Marqui
   "4613750630": [{ name: "Post Length", options: ["8 mm", "6 mm"] }],
   // Watermelon Sugar 35mm Pink Ear Chain | Gold Filled Chain | G

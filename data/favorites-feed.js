@@ -1146,7 +1146,15 @@ window.MICKNACK_FAVORITES = {
    "gained": 1,
    "total": 4,
    "at": "2026-12-18T04:39:39.660Z"
+  },
+  {
+   "id": "4615185157",
+   "title": "Pearly Palomino Clear AB Ear Chain | 40mm 18K Gold Plated Chain | 6 Iridescent CZ Earring Connector | Curated Ear Jewelry",
+   "image": "https://i.etsystatic.com/67609393/r/il/d8ede2/8840852328/il_fullxfull.8840852328_m53s.jpg",
+   "gained": 1,
+   "total": 5,
+   "at": "2026-12-18T20:59:44.223Z"
   }
  ],
- "updated_at": "2026-12-18T16:44:08.115Z"
+ "updated_at": "2026-12-18T20:59:44.223Z"
 };

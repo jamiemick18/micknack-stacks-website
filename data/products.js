@@ -2,8 +2,71 @@
 window.MICKNACK_PRODUCTS = {
   "shop_name": "MicknackStacks",
   "shop_url": "https://www.etsy.com/shop/MicknackStacks",
-  "synced_at": "2026-12-18T16:44:08.115Z",
+  "synced_at": "2026-12-18T20:59:44.223Z",
   "listings": [
+    {
+      "listing_id": "4575212975",
+      "title": "G23 Titanium Clicker Hoop, 18G 6mm Silver Cartilage Ring, Tiny Hinged Hoop for Helix, Tragus, Daith or Septum Piercing",
+      "price": "14.99",
+      "currency_code": "USD",
+      "url": "https://www.etsy.com/listing/4575212975/g23-titanium-clicker-hoop-18g-6mm-silver",
+      "description": "Small, simple and made for a snug fit. This minimalist clicker hoop is crafted from lightweight G23 titanium with a smooth silver finish. The hinged closure clicks securely into place, making it easy to open and close without tools.\n\nPerfect for creating a clean, minimal ear stack or adding one of our connector chains and charms.\n\nDetails\nMaterial: G23 titanium\nColor: Silver\nGauge: 18G, approximately 1 mm thick\nInner diameter: 6 mm\nStyle: Hinged clicker hoop\nLightweight and corrosion resistant\nSold individually\n\nJewelry only; chains and charms sold separately\n\nPossible Placements\nHelix, forward helix, tragus, rook, daith, septum and other cartilage piercings, depending on your anatomy and healed piercing placement.\n\nBecause 6 mm is a petite diameter, please measure your current jewelry or consult your piercer before ordering. Suitable placement and fit vary by anatomy",
+      "images": [
+        "https://i.etsystatic.com/67609393/r/il/89cd3e/8570981975/il_fullxfull.8570981975_bgd0.jpg"
+      ],
+      "video": "",
+      "tags": [
+        "g23 titanium",
+        "clicker",
+        "18g clicker hoop",
+        "6mm hoop",
+        "cartilage hoop",
+        "dainty hoop",
+        "minimalost hoop",
+        "ear stack jewelry",
+        "hinged hoop",
+        "tragus hoop"
+      ],
+      "quantity": 10,
+      "created": "2026-09-14T17:51:28.000Z",
+      "views": 0,
+      "num_favorers": 2,
+      "etsy_active": true,
+      "added_at": "2026-09-30T19:35:47.289Z"
+    },
+    {
+      "listing_id": "4615185157",
+      "title": "Pearly Palomino Clear AB Ear Chain | 40mm 18K Gold Plated Chain | 6 Iridescent CZ Earring Connector | Curated Ear Jewelry",
+      "price": "25.00",
+      "currency_code": "USD",
+      "url": "https://www.etsy.com/listing/4615185157/pearly-palomino-clear-ab-ear-chain-40mm",
+      "description": "Pearly Palomino ✨🐎\n\nSoft, pearly, and catching every little bit of light.\n\nPearly Palomino features six individually dangling 4 mm Clear AB CZ stones suspended from a delicate 40 mm gold chain. The stones shift through soft flashes of pink, blue, green, violet, and gold depending on the light, giving the whole piece a dreamy, almost pearlescent glow.\n\nThe 1.5 mm chain is finished in 18K gold plating, keeping the look light and delicate while the clear AB stones add just enough rainbow shimmer.\n\nA little horse-girl magic. A little rainbow light. ✨\n\nDetails:\n\n40 mm chain length\n1.5 mm delicate chain\n18K gold-plated finish\nSix individually dangling 4 mm round CZ stones\nClear AB iridescent finish\nColor-shifting rainbow effect\nChain connector only\n\nStyle it your way\n\nPearly Palomino is designed to connect between compatible earrings or piercings you already own.\n\nDrape it between two lobes, style it helix-to-lobe, or work it into a layered stack when you want something light, bright, and a little whimsical.\n\nEach Clear AB stone catches the light from a slightly different angle, creating a soft rainbow shimmer as you move.\n\nPerfect for:\nHelix-to-lobe styling • Double lobes • Cartilage stacks • Iridescent ear stacks • Horse-girl jewelry • Curated ears\n\nSoft glow. Rainbow shimmer. Pearly Palomino. ✨\n\nMicknack Stacks\nCurated ear jewelry with love from Colorado.",
+      "images": [
+        "https://i.etsystatic.com/67609393/r/il/d8ede2/8840852328/il_fullxfull.8840852328_m53s.jpg"
+      ],
+      "video": "https://v.etsystatic.com/e/videos/a292/be8d8dc2-4193-4e53-803f-5f1f5f22e108/vid_v1.mp4",
+      "tags": [
+        "moonstone ab",
+        "ab ear chain",
+        "ear chain connector",
+        "iridescent jewelry",
+        "gold ear chain",
+        "helix chain",
+        "cartilage chain",
+        "ear stack jewelry",
+        "piercing connector",
+        "celestial jewelry",
+        "alt jewelry",
+        "curated ear",
+        "dainty ear chain"
+      ],
+      "quantity": 5,
+      "created": "2026-11-11T22:39:37.000Z",
+      "views": 0,
+      "num_favorers": 5,
+      "etsy_active": true,
+      "added_at": "2026-11-12T01:24:08.882Z"
+    },
     {
       "listing_id": "4591313547",
       "title": "Everyday 18g G23 ASTM F136 Titanium Gold Clicker Hoop | 18K PVD Implant Grade Cartilage Ring | Helix Conch Lobe 5mm–12mm",
@@ -37,39 +100,6 @@ window.MICKNACK_PRODUCTS = {
       "num_favorers": 11,
       "etsy_active": true,
       "added_at": "2026-10-08T19:10:48.816Z"
-    },
-    {
-      "listing_id": "4573631273",
-      "title": "Soft Bow Threadless Flatback Earring | Minimal Gold Bow Stud | ASTM F136 G23 Implant Grade Titanium  | Dainty Cartilage Jewelry",
-      "price": "16.99",
-      "currency_code": "USD",
-      "url": "https://www.etsy.com/listing/4573631273/soft-bow-threadless-flatback-earring",
-      "description": "Soft Bow 🎀\n\nSimple, delicate, and intentionally understated.\n\nSoft Bow features a clean open-line bow design with a smooth gold finish for a soft, minimal look. With no stones and no extra sparkle, it’s perfect for anyone who wants a tiny feminine detail that blends effortlessly into an everyday ear stack.\n\nIt’s polished, lightweight-looking, and easy to style whether you wear it alone or pair it with more detailed pieces.\n\nWhy you’ll love it:\nMinimal open-line bow design\nSmooth gold finish\nNo stones for a clean, simple look\nDainty and feminine\nEasy to mix into curated ear stacks\nPerfect for everyday wear\n\nWhy titanium?\n\n✨ More piercing-friendly: Implant-grade titanium is widely used in professional body jewelry and is a popular choice for people who are sensitive to many traditional jewelry metals.\n\n✨ Nickel-conscious: Titanium is especially popular for those concerned about nickel sensitivity.\n\n✨ Lightweight: Titanium is naturally lightweight, making it comfortable for everyday wear and especially nice for cartilage piercings.\n\n✨ Smooth flatback comfort: No traditional butterfly backing poking behind your ear. The flat disk sits comfortably against the back of the piercing for a smooth, low-profile fit.\n\n✨ Threadless design: The pushpin-style top means there are no external screw threads traveling through the piercing channel during insertion.\n\nMaterials:\nASTM F136 G23 Implant-grade titanium\nFinish: Gold PVD\nThreadless / pushpin design\nFlatback labret style\nPost Length Options\n6 mm for a more snug fit\n8 mm for a little extra room\n\nBecause everyone’s anatomy and piercing placement are different, the best post length will vary.\n\nPerfect for\n\nHelix • Flat • Lobe • Tragus • Cartilage • Minimal Ear Stacks • Curated Ear Stacks\n\nSoft lines. Tiny bow. Easy everyday styling. 🎀\n\nMicknack Stacks\nCurated ear jewelry with love from Colorado.",
-      "images": [
-        "https://i.etsystatic.com/67609393/r/il/2590a4/8559063703/il_fullxfull.8559063703_a2on.jpg"
-      ],
-      "video": "",
-      "tags": [
-        "gold bow earring",
-        "bow flatback",
-        "threadless earring",
-        "push pin earring",
-        "titanium labret",
-        "flatback earring",
-        "cartilage earring",
-        "helix earring",
-        "tragus earring",
-        "dainty gold earring",
-        "cute ear stack",
-        "curated ear",
-        "gold cartilage"
-      ],
-      "quantity": 1,
-      "created": "2026-09-11T23:40:39.000Z",
-      "views": 27,
-      "num_favorers": 2,
-      "etsy_active": true,
-      "added_at": "2026-09-30T19:35:47.289Z"
     },
     {
       "listing_id": "4640243591",
@@ -2151,39 +2181,39 @@ window.MICKNACK_PRODUCTS = {
       "added_at": "2026-09-30T19:35:47.289Z"
     },
     {
-      "listing_id": "4615185157",
-      "title": "Pearly Palomino Clear AB Ear Chain | 40mm 18K Gold Plated Chain | 6 Iridescent CZ Earring Connector | Curated Ear Jewelry",
-      "price": "25.00",
+      "listing_id": "4573631273",
+      "title": "Soft Bow Threadless Flatback Earring | Minimal Gold Bow Stud | ASTM F136 G23 Implant Grade Titanium  | Dainty Cartilage Jewelry",
+      "price": "16.99",
       "currency_code": "USD",
-      "url": "https://www.etsy.com/listing/4615185157/pearly-palomino-clear-ab-ear-chain-40mm",
-      "description": "Pearly Palomino ✨🐎\n\nSoft, pearly, and catching every little bit of light.\n\nPearly Palomino features six individually dangling 4 mm Clear AB CZ stones suspended from a delicate 40 mm gold chain. The stones shift through soft flashes of pink, blue, green, violet, and gold depending on the light, giving the whole piece a dreamy, almost pearlescent glow.\n\nThe 1.5 mm chain is finished in 18K gold plating, keeping the look light and delicate while the clear AB stones add just enough rainbow shimmer.\n\nA little horse-girl magic. A little rainbow light. ✨\n\nDetails:\n\n40 mm chain length\n1.5 mm delicate chain\n18K gold-plated finish\nSix individually dangling 4 mm round CZ stones\nClear AB iridescent finish\nColor-shifting rainbow effect\nChain connector only\n\nStyle it your way\n\nPearly Palomino is designed to connect between compatible earrings or piercings you already own.\n\nDrape it between two lobes, style it helix-to-lobe, or work it into a layered stack when you want something light, bright, and a little whimsical.\n\nEach Clear AB stone catches the light from a slightly different angle, creating a soft rainbow shimmer as you move.\n\nPerfect for:\nHelix-to-lobe styling • Double lobes • Cartilage stacks • Iridescent ear stacks • Horse-girl jewelry • Curated ears\n\nSoft glow. Rainbow shimmer. Pearly Palomino. ✨\n\nMicknack Stacks\nCurated ear jewelry with love from Colorado.",
+      "url": "https://www.etsy.com/listing/4573631273/soft-bow-threadless-flatback-earring",
+      "description": "Soft Bow 🎀\n\nSimple, delicate, and intentionally understated.\n\nSoft Bow features a clean open-line bow design with a smooth gold finish for a soft, minimal look. With no stones and no extra sparkle, it’s perfect for anyone who wants a tiny feminine detail that blends effortlessly into an everyday ear stack.\n\nIt’s polished, lightweight-looking, and easy to style whether you wear it alone or pair it with more detailed pieces.\n\nWhy you’ll love it:\nMinimal open-line bow design\nSmooth gold finish\nNo stones for a clean, simple look\nDainty and feminine\nEasy to mix into curated ear stacks\nPerfect for everyday wear\n\nWhy titanium?\n\n✨ More piercing-friendly: Implant-grade titanium is widely used in professional body jewelry and is a popular choice for people who are sensitive to many traditional jewelry metals.\n\n✨ Nickel-conscious: Titanium is especially popular for those concerned about nickel sensitivity.\n\n✨ Lightweight: Titanium is naturally lightweight, making it comfortable for everyday wear and especially nice for cartilage piercings.\n\n✨ Smooth flatback comfort: No traditional butterfly backing poking behind your ear. The flat disk sits comfortably against the back of the piercing for a smooth, low-profile fit.\n\n✨ Threadless design: The pushpin-style top means there are no external screw threads traveling through the piercing channel during insertion.\n\nMaterials:\nASTM F136 G23 Implant-grade titanium\nFinish: Gold PVD\nThreadless / pushpin design\nFlatback labret style\nPost Length Options\n6 mm for a more snug fit\n8 mm for a little extra room\n\nBecause everyone’s anatomy and piercing placement are different, the best post length will vary.\n\nPerfect for\n\nHelix • Flat • Lobe • Tragus • Cartilage • Minimal Ear Stacks • Curated Ear Stacks\n\nSoft lines. Tiny bow. Easy everyday styling. 🎀\n\nMicknack Stacks\nCurated ear jewelry with love from Colorado.",
       "images": [
-        "https://i.etsystatic.com/67609393/r/il/d8ede2/8840852328/il_fullxfull.8840852328_m53s.jpg"
+        "https://i.etsystatic.com/67609393/r/il/2590a4/8559063703/il_fullxfull.8559063703_a2on.jpg"
       ],
-      "video": "https://v.etsystatic.com/e/videos/a292/be8d8dc2-4193-4e53-803f-5f1f5f22e108/vid_v1.mp4",
+      "video": "",
       "tags": [
-        "moonstone ab",
-        "ab ear chain",
-        "ear chain connector",
-        "iridescent jewelry",
-        "gold ear chain",
-        "helix chain",
-        "cartilage chain",
-        "ear stack jewelry",
-        "piercing connector",
-        "celestial jewelry",
-        "alt jewelry",
+        "gold bow earring",
+        "bow flatback",
+        "threadless earring",
+        "push pin earring",
+        "titanium labret",
+        "flatback earring",
+        "cartilage earring",
+        "helix earring",
+        "tragus earring",
+        "dainty gold earring",
+        "cute ear stack",
         "curated ear",
-        "dainty ear chain"
+        "gold cartilage"
       ],
-      "quantity": 0,
-      "created": "2026-11-11T22:39:37.000Z",
-      "views": 13,
-      "num_favorers": 4,
+      "quantity": 1,
+      "created": "2026-09-11T23:40:39.000Z",
+      "views": 27,
+      "num_favorers": 2,
       "etsy_active": false,
-      "added_at": "2026-11-12T01:24:08.882Z",
-      "etsy_state": "sold_out",
-      "left_etsy_at": "2026-12-12T23:51:25.196Z"
+      "added_at": "2026-09-30T19:35:47.289Z",
+      "etsy_state": "inactive",
+      "left_etsy_at": "2026-12-18T20:59:44.223Z"
     },
     {
       "listing_id": "4568279074",
@@ -2256,38 +2286,6 @@ window.MICKNACK_PRODUCTS = {
       "added_at": "2026-09-30T19:35:47.289Z",
       "etsy_state": "sold_out",
       "left_etsy_at": "2026-12-01T23:17:25.925Z"
-    },
-    {
-      "listing_id": "4575212975",
-      "title": "G23 Titanium Clicker Hoop, 18G 6mm Silver Cartilage Ring, Tiny Hinged Hoop for Helix, Tragus, Daith or Septum Piercing",
-      "price": "14.99",
-      "currency_code": "USD",
-      "url": "https://www.etsy.com/listing/4575212975/g23-titanium-clicker-hoop-18g-6mm-silver",
-      "description": "Small, simple and made for a snug fit. This minimalist clicker hoop is crafted from lightweight G23 titanium with a smooth silver finish. The hinged closure clicks securely into place, making it easy to open and close without tools.\n\nPerfect for creating a clean, minimal ear stack or adding one of our connector chains and charms.\n\nDetails\nMaterial: G23 titanium\nColor: Silver\nGauge: 18G, approximately 1 mm thick\nInner diameter: 6 mm\nStyle: Hinged clicker hoop\nLightweight and corrosion resistant\nSold individually\n\nJewelry only; chains and charms sold separately\n\nPossible Placements\nHelix, forward helix, tragus, rook, daith, septum and other cartilage piercings, depending on your anatomy and healed piercing placement.\n\nBecause 6 mm is a petite diameter, please measure your current jewelry or consult your piercer before ordering. Suitable placement and fit vary by anatomy",
-      "images": [
-        "https://i.etsystatic.com/67609393/r/il/89cd3e/8570981975/il_fullxfull.8570981975_bgd0.jpg"
-      ],
-      "video": "",
-      "tags": [
-        "g23 titanium",
-        "clicker",
-        "18g clicker hoop",
-        "6mm hoop",
-        "cartilage hoop",
-        "dainty hoop",
-        "minimalost hoop",
-        "ear stack jewelry",
-        "hinged hoop",
-        "tragus hoop"
-      ],
-      "quantity": 0,
-      "created": "2026-09-14T17:51:28.000Z",
-      "views": 33,
-      "num_favorers": 2,
-      "etsy_active": false,
-      "added_at": "2026-09-30T19:35:47.289Z",
-      "etsy_state": "sold_out",
-      "left_etsy_at": "2026-11-26T23:35:20.298Z"
     },
     {
       "listing_id": "4576665382",
