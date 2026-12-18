@@ -1154,7 +1154,31 @@ window.MICKNACK_FAVORITES = {
    "gained": 1,
    "total": 3,
    "at": "2026-12-17T14:10:26.722Z"
+  },
+  {
+   "id": "4640243591",
+   "title": "Bubbles Vertical Helix 18G Threadless Flatback | G23 ASTM F136 Titanium | 3mm & 4mm Clear AB CZ Dangle | 6mm or 8mm Post",
+   "image": "https://i.etsystatic.com/67609393/r/il/e2f2c5/9040227218/il_fullxfull.9040227218_h78d.jpg",
+   "gained": 2,
+   "total": 2,
+   "at": "2026-12-18T04:39:39.660Z"
+  },
+  {
+   "id": "4601255929",
+   "title": "Baby Pink CZ Earring Connector Chain | 40mm Dainty Gold Ear Chain | Gemstone Dangle Chain | Ear Stack Accessory",
+   "image": "https://i.etsystatic.com/67609393/r/il/387ab7/8870084295/il_fullxfull.8870084295_ekyd.jpg",
+   "gained": 1,
+   "total": 7,
+   "at": "2026-12-18T04:39:39.660Z"
+  },
+  {
+   "id": "4615880970",
+   "title": "Love Bug Threadless Flatback Earring | Tiny Heart CZ Titanium Stud | Silver or 18K Gold Plated Cartilage Jewelry | Single Earring",
+   "image": "https://i.etsystatic.com/67609393/r/il/f76125/8894437871/il_fullxfull.8894437871_6kve.jpg",
+   "gained": 1,
+   "total": 4,
+   "at": "2026-12-18T04:39:39.660Z"
   }
  ],
- "updated_at": "2026-12-17T23:27:00.324Z"
+ "updated_at": "2026-12-18T04:39:39.660Z"
 };

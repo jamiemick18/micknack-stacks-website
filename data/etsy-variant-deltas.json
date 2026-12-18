@@ -1,4 +1,9 @@
 {
-  "deltas": {},
-  "computed_at": "2026-12-17T23:27:00.324Z"
+  "deltas": {
+    "4591313547": {
+      "Hoop Diameter=8 mm": -1,
+      "Hoop Diameter=10 mm": -1
+    }
+  },
+  "computed_at": "2026-12-18T04:39:39.660Z"
 }

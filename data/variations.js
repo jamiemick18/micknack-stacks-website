@@ -10,17 +10,19 @@
 // case each size has its own count (see data/variant-stock.json). All options
 // of a piece share its price.
 //
-// Last read from Etsy: 2026-12-17T23:27:00.324Z
+// Last read from Etsy: 2026-12-18T04:39:39.660Z
 
 window.MICKNACK_VARIATIONS = {
+  // Everyday 18g G23 ASTM F136 Titanium Gold Clicker Hoop | 18K 
+  "4591313547": [{ name: "Hoop Diameter", options: ["5 mm", "6 mm", "7 mm", "8 mm", "10 mm", "11 mm", "12 mm"] }],
+  // Soft Bow Threadless Flatback Earring | Minimal Gold Bow Stud
+  "4573631273": [{ name: "Post Length", options: ["6 mm", "8 mm"] }],
   // Leaf Me Alone 18G Threadless Flatback Earring | Clear Marqui
   "4613750630": [{ name: "Post Length", options: ["8 mm", "6 mm"] }],
   // Watermelon Sugar 35mm Pink Ear Chain | Gold Filled Chain | G
   "4638044833": [{ name: "Post Length", options: ["6 mm", "8 mm"] }],
   // Snow Bunnies Gold Snowflake Threadless Flatback | Clear CZ G
   "4628487769": [{ name: "Post Length", options: ["6 mm", "8 mm"] }],
-  // Everyday 18g G23 ASTM F136 Titanium Gold Clicker Hoop | 18K 
-  "4591313547": [{ name: "Hoop Diameter", options: ["5 mm", "6 mm", "7 mm", "8 mm", "10 mm", "11 mm", "12 mm"] }],
   // Cloud Candy 35mm Pink Corundum & Clear AB CZ Ear Chain | G23
   "4633123478": [{ name: "Post Length", options: ["6 mm", "8 mm"] }],
   // SLIMED Green CZ Ear Chain | 40mm Apple Green Marquise Cartil
@@ -65,8 +67,6 @@ window.MICKNACK_VARIATIONS = {
   "4579820434": [{ name: "Post Length", options: ["6 mm", "8 mm"] }],
   // Pikes Peak Summit Threadless Flatback Earring | Gold CZ Chai
   "4573640401": [{ name: "Post Length", options: ["6 mm", "8 mm"] }],
-  // Soft Bow Threadless Flatback Earring | Minimal Gold Bow Stud
-  "4573631273": [{ name: "Post Length", options: ["6 mm", "8 mm"] }],
   // Honey Bear Threadless Flatback Earring | Gold Bear Cartilage
   "4573623947": [{ name: "Post Length", options: ["6 mm", "8 mm"] }],
   // Double Diamond Run Threadless Flatback Earring | Gold Geomet

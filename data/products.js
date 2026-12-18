@@ -2,8 +2,75 @@
 window.MICKNACK_PRODUCTS = {
   "shop_name": "MicknackStacks",
   "shop_url": "https://www.etsy.com/shop/MicknackStacks",
-  "synced_at": "2026-12-17T23:27:00.324Z",
+  "synced_at": "2026-12-18T04:39:39.660Z",
   "listings": [
+    {
+      "listing_id": "4591313547",
+      "title": "Everyday 18g G23 ASTM F136 Titanium Gold Clicker Hoop | 18K PVD Implant Grade Cartilage Ring | Helix Conch Lobe 5mm–12mm",
+      "price": "15.99",
+      "currency_code": "USD",
+      "url": "https://www.etsy.com/listing/4591313547/everyday-g23-astm-f136-titanium-gold",
+      "description": "18G Everyday Gold Clicker Hoop ✨\n\nThe little gold hoop that does everything.\nClean, simple, and ridiculously easy to style, these hoops are made from G23 titanium listed by the manufacturer as meeting ASTM F136 implant-grade specifications, then finished in 18K gold PVD for that polished gold look.\n\nWear one alone for a minimal stack, layer several sizes together, or use them as the base for your favorite Micknack chains and removable charms.\n\nAvailable from a tiny 5 mm through 12 mm, giving you plenty of options for different piercing placements and ear anatomy.\n\nWhy G23 ASTM F136 Titanium?\nThe material that actually sits inside your piercing matters.\n✨ Implant-grade titanium: These hoops are made from G23 titanium manufactured to ASTM F136 specifications, a titanium alloy specification widely used for implant applications and quality body jewelry.\n✨ Nickel-conscious: Titanium is a popular option for people who want to avoid jewelry made from nickel-containing alloys.\n✨ Lightweight: Titanium is noticeably lighter than many traditional jewelry metals, making it especially nice for everyday ear stacks.\n✨ Corrosion resistant: Titanium has excellent resistance to corrosion and everyday moisture.\n✨ Comfortable hinged design: The smooth clicker closure eliminates traditional butterfly backs, loose balls, and separate pieces.\n✨ Easy styling: Wear them alone or add compatible chains and charms to completely change the look.\n\nAvailable Sizes\n5 mm • 6 mm • 7 mm • 8 mm • 10 mm • 11 mm • 12 mm\nAs a general styling guide:\n5–6 mm: Extra petite or very snug placements\n7–8 mm: Great for many lobe and helix placements\n10 mm: More room for larger placements\n11 mm: A popular starting point for a closer-fitting conch hoop\n12 mm: Great when you want a little more room around the conch\nFor conch piercings: I’d especially look at 11 mm and 12 mm. An 11 mm hoop may give a more fitted look, while 12 mm offers a little more clearance. Ear anatomy and piercing placement vary, so measurements are always the safest way to choose your fit.\n\nMaterials & Details\nG23 titanium\nASTM F136 implant-grade specification\n18K gold PVD finish\nHinged segment clicker closure\nAvailable in 5, 6, 7, 8, 10, 11 & 12 mm\nSmooth polished finish\nSold individually\n\nPerfect for\nLobe • Helix • Conch • Cartilage • Curated Ear Stacks • Chain & Charm Styling\nThe basic hoop your ear stack will keep finding excuses to use. ✨",
+      "images": [
+        "https://i.etsystatic.com/67609393/r/il/93fb41/8988349080/il_fullxfull.8988349080_tu2b.jpg",
+        "https://i.etsystatic.com/67609393/r/il/bda76b/8645133202/il_fullxfull.8645133202_7t5g.jpg"
+      ],
+      "video": "",
+      "tags": [
+        "titanium clicker",
+        "18g clicker hoop",
+        "gold clicker hoop",
+        "f136 titanium",
+        "implant grade hoop",
+        "cartilage hoop",
+        "helix hoop earring",
+        "conch hoop",
+        "tragus hoop",
+        "daith hoop",
+        "tiny hoop earring",
+        "ear stack jewelry",
+        "hinged hoop earring"
+      ],
+      "quantity": 100,
+      "created": "2026-10-08T17:47:55.000Z",
+      "views": 128,
+      "num_favorers": 11,
+      "etsy_active": true,
+      "added_at": "2026-10-08T19:10:48.816Z"
+    },
+    {
+      "listing_id": "4573631273",
+      "title": "Soft Bow Threadless Flatback Earring | Minimal Gold Bow Stud | ASTM F136 G23 Implant Grade Titanium  | Dainty Cartilage Jewelry",
+      "price": "16.99",
+      "currency_code": "USD",
+      "url": "https://www.etsy.com/listing/4573631273/soft-bow-threadless-flatback-earring",
+      "description": "Soft Bow 🎀\n\nSimple, delicate, and intentionally understated.\n\nSoft Bow features a clean open-line bow design with a smooth gold finish for a soft, minimal look. With no stones and no extra sparkle, it’s perfect for anyone who wants a tiny feminine detail that blends effortlessly into an everyday ear stack.\n\nIt’s polished, lightweight-looking, and easy to style whether you wear it alone or pair it with more detailed pieces.\n\nWhy you’ll love it:\nMinimal open-line bow design\nSmooth gold finish\nNo stones for a clean, simple look\nDainty and feminine\nEasy to mix into curated ear stacks\nPerfect for everyday wear\n\nWhy titanium?\n\n✨ More piercing-friendly: Implant-grade titanium is widely used in professional body jewelry and is a popular choice for people who are sensitive to many traditional jewelry metals.\n\n✨ Nickel-conscious: Titanium is especially popular for those concerned about nickel sensitivity.\n\n✨ Lightweight: Titanium is naturally lightweight, making it comfortable for everyday wear and especially nice for cartilage piercings.\n\n✨ Smooth flatback comfort: No traditional butterfly backing poking behind your ear. The flat disk sits comfortably against the back of the piercing for a smooth, low-profile fit.\n\n✨ Threadless design: The pushpin-style top means there are no external screw threads traveling through the piercing channel during insertion.\n\nMaterials:\nASTM F136 G23 Implant-grade titanium\nFinish: Gold PVD\nThreadless / pushpin design\nFlatback labret style\nPost Length Options\n6 mm for a more snug fit\n8 mm for a little extra room\n\nBecause everyone’s anatomy and piercing placement are different, the best post length will vary.\n\nPerfect for\n\nHelix • Flat • Lobe • Tragus • Cartilage • Minimal Ear Stacks • Curated Ear Stacks\n\nSoft lines. Tiny bow. Easy everyday styling. 🎀\n\nMicknack Stacks\nCurated ear jewelry with love from Colorado.",
+      "images": [
+        "https://i.etsystatic.com/67609393/r/il/2590a4/8559063703/il_fullxfull.8559063703_a2on.jpg"
+      ],
+      "video": "",
+      "tags": [
+        "gold bow earring",
+        "bow flatback",
+        "threadless earring",
+        "push pin earring",
+        "titanium labret",
+        "flatback earring",
+        "cartilage earring",
+        "helix earring",
+        "tragus earring",
+        "dainty gold earring",
+        "cute ear stack",
+        "curated ear",
+        "gold cartilage"
+      ],
+      "quantity": 1,
+      "created": "2026-09-11T23:40:39.000Z",
+      "views": 27,
+      "num_favorers": 2,
+      "etsy_active": true,
+      "added_at": "2026-09-30T19:35:47.289Z"
+    },
     {
       "listing_id": "4640243591",
       "title": "Bubbles Vertical Helix 18G Threadless Flatback | G23 ASTM F136 Titanium | 3mm & 4mm Clear AB CZ Dangle | 6mm or 8mm Post",
@@ -35,7 +102,7 @@ window.MICKNACK_PRODUCTS = {
       "quantity": 4,
       "created": "2026-12-14T18:50:30.000Z",
       "views": 1,
-      "num_favorers": 0,
+      "num_favorers": 2,
       "etsy_active": true,
       "added_at": "2026-12-14T22:07:14.599Z"
     },
@@ -140,40 +207,6 @@ window.MICKNACK_PRODUCTS = {
       "num_favorers": 2,
       "etsy_active": true,
       "added_at": "2026-11-29T22:08:51.464Z"
-    },
-    {
-      "listing_id": "4591313547",
-      "title": "Everyday 18g G23 ASTM F136 Titanium Gold Clicker Hoop | 18K PVD Implant Grade Cartilage Ring | Helix Conch Lobe 5mm–12mm",
-      "price": "15.99",
-      "currency_code": "USD",
-      "url": "https://www.etsy.com/listing/4591313547/everyday-g23-astm-f136-titanium-gold",
-      "description": "18G Everyday Gold Clicker Hoop ✨\n\nThe little gold hoop that does everything.\nClean, simple, and ridiculously easy to style, these hoops are made from G23 titanium listed by the manufacturer as meeting ASTM F136 implant-grade specifications, then finished in 18K gold PVD for that polished gold look.\n\nWear one alone for a minimal stack, layer several sizes together, or use them as the base for your favorite Micknack chains and removable charms.\n\nAvailable from a tiny 5 mm through 12 mm, giving you plenty of options for different piercing placements and ear anatomy.\n\nWhy G23 ASTM F136 Titanium?\nThe material that actually sits inside your piercing matters.\n✨ Implant-grade titanium: These hoops are made from G23 titanium manufactured to ASTM F136 specifications, a titanium alloy specification widely used for implant applications and quality body jewelry.\n✨ Nickel-conscious: Titanium is a popular option for people who want to avoid jewelry made from nickel-containing alloys.\n✨ Lightweight: Titanium is noticeably lighter than many traditional jewelry metals, making it especially nice for everyday ear stacks.\n✨ Corrosion resistant: Titanium has excellent resistance to corrosion and everyday moisture.\n✨ Comfortable hinged design: The smooth clicker closure eliminates traditional butterfly backs, loose balls, and separate pieces.\n✨ Easy styling: Wear them alone or add compatible chains and charms to completely change the look.\n\nAvailable Sizes\n5 mm • 6 mm • 7 mm • 8 mm • 10 mm • 11 mm • 12 mm\nAs a general styling guide:\n5–6 mm: Extra petite or very snug placements\n7–8 mm: Great for many lobe and helix placements\n10 mm: More room for larger placements\n11 mm: A popular starting point for a closer-fitting conch hoop\n12 mm: Great when you want a little more room around the conch\nFor conch piercings: I’d especially look at 11 mm and 12 mm. An 11 mm hoop may give a more fitted look, while 12 mm offers a little more clearance. Ear anatomy and piercing placement vary, so measurements are always the safest way to choose your fit.\n\nMaterials & Details\nG23 titanium\nASTM F136 implant-grade specification\n18K gold PVD finish\nHinged segment clicker closure\nAvailable in 5, 6, 7, 8, 10, 11 & 12 mm\nSmooth polished finish\nSold individually\n\nPerfect for\nLobe • Helix • Conch • Cartilage • Curated Ear Stacks • Chain & Charm Styling\nThe basic hoop your ear stack will keep finding excuses to use. ✨",
-      "images": [
-        "https://i.etsystatic.com/67609393/r/il/93fb41/8988349080/il_fullxfull.8988349080_tu2b.jpg",
-        "https://i.etsystatic.com/67609393/r/il/bda76b/8645133202/il_fullxfull.8645133202_7t5g.jpg"
-      ],
-      "video": "",
-      "tags": [
-        "titanium clicker",
-        "18g clicker hoop",
-        "gold clicker hoop",
-        "f136 titanium",
-        "implant grade hoop",
-        "cartilage hoop",
-        "helix hoop earring",
-        "conch hoop",
-        "tragus hoop",
-        "daith hoop",
-        "tiny hoop earring",
-        "ear stack jewelry",
-        "hinged hoop earring"
-      ],
-      "quantity": 102,
-      "created": "2026-10-08T17:47:55.000Z",
-      "views": 128,
-      "num_favorers": 11,
-      "etsy_active": true,
-      "added_at": "2026-10-08T19:10:48.816Z"
     },
     {
       "listing_id": "4633123478",
@@ -715,7 +748,7 @@ window.MICKNACK_PRODUCTS = {
       "quantity": 4,
       "created": "2026-10-22T21:40:02.000Z",
       "views": 61,
-      "num_favorers": 6,
+      "num_favorers": 7,
       "etsy_active": true,
       "added_at": "2026-10-22T22:07:53.714Z"
     },
@@ -750,7 +783,7 @@ window.MICKNACK_PRODUCTS = {
       "quantity": 3,
       "created": "2026-11-12T20:10:55.000Z",
       "views": 31,
-      "num_favorers": 3,
+      "num_favorers": 4,
       "etsy_active": true,
       "added_at": "2026-11-12T20:36:32.110Z"
     },
@@ -1814,39 +1847,6 @@ window.MICKNACK_PRODUCTS = {
       "created": "2026-09-12T00:05:44.000Z",
       "views": 35,
       "num_favorers": 1,
-      "etsy_active": true,
-      "added_at": "2026-09-30T19:35:47.289Z"
-    },
-    {
-      "listing_id": "4573631273",
-      "title": "Soft Bow Threadless Flatback Earring | Minimal Gold Bow Stud | ASTM F136 G23 Implant Grade Titanium  | Dainty Cartilage Jewelry",
-      "price": "16.99",
-      "currency_code": "USD",
-      "url": "https://www.etsy.com/listing/4573631273/soft-bow-threadless-flatback-earring",
-      "description": "Soft Bow 🎀\n\nSimple, delicate, and intentionally understated.\n\nSoft Bow features a clean open-line bow design with a smooth gold finish for a soft, minimal look. With no stones and no extra sparkle, it’s perfect for anyone who wants a tiny feminine detail that blends effortlessly into an everyday ear stack.\n\nIt’s polished, lightweight-looking, and easy to style whether you wear it alone or pair it with more detailed pieces.\n\nWhy you’ll love it:\nMinimal open-line bow design\nSmooth gold finish\nNo stones for a clean, simple look\nDainty and feminine\nEasy to mix into curated ear stacks\nPerfect for everyday wear\n\nWhy titanium?\n\n✨ More piercing-friendly: Implant-grade titanium is widely used in professional body jewelry and is a popular choice for people who are sensitive to many traditional jewelry metals.\n\n✨ Nickel-conscious: Titanium is especially popular for those concerned about nickel sensitivity.\n\n✨ Lightweight: Titanium is naturally lightweight, making it comfortable for everyday wear and especially nice for cartilage piercings.\n\n✨ Smooth flatback comfort: No traditional butterfly backing poking behind your ear. The flat disk sits comfortably against the back of the piercing for a smooth, low-profile fit.\n\n✨ Threadless design: The pushpin-style top means there are no external screw threads traveling through the piercing channel during insertion.\n\nMaterials:\nASTM F136 G23 Implant-grade titanium\nFinish: Gold PVD\nThreadless / pushpin design\nFlatback labret style\nPost Length Options\n6 mm for a more snug fit\n8 mm for a little extra room\n\nBecause everyone’s anatomy and piercing placement are different, the best post length will vary.\n\nPerfect for\n\nHelix • Flat • Lobe • Tragus • Cartilage • Minimal Ear Stacks • Curated Ear Stacks\n\nSoft lines. Tiny bow. Easy everyday styling. 🎀\n\nMicknack Stacks\nCurated ear jewelry with love from Colorado.",
-      "images": [
-        "https://i.etsystatic.com/67609393/r/il/2590a4/8559063703/il_fullxfull.8559063703_a2on.jpg"
-      ],
-      "video": "",
-      "tags": [
-        "gold bow earring",
-        "bow flatback",
-        "threadless earring",
-        "push pin earring",
-        "titanium labret",
-        "flatback earring",
-        "cartilage earring",
-        "helix earring",
-        "tragus earring",
-        "dainty gold earring",
-        "cute ear stack",
-        "curated ear",
-        "gold cartilage"
-      ],
-      "quantity": 2,
-      "created": "2026-09-11T23:40:39.000Z",
-      "views": 27,
-      "num_favorers": 2,
       "etsy_active": true,
       "added_at": "2026-09-30T19:35:47.289Z"
     },
