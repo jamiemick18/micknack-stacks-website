@@ -8,14 +8,6 @@ window.MICKNACK_FAVORITES = {
    "title": "Little Orbit Threadless Flatback Earring | Gold Celestial Cartilage Stud | ASTM F136 G23 Implant Grade Titanium  | Dainty CZ Helix Jewelry",
    "image": "https://i.etsystatic.com/67609393/r/il/12b397/8558847219/il_fullxfull.8558847219_78so.jpg",
    "gained": 1,
-   "total": 13,
-   "at": "2026-11-19T11:28:52.596Z"
-  },
-  {
-   "id": "4573616908",
-   "title": "Little Orbit Threadless Flatback Earring | Gold Celestial Cartilage Stud | ASTM F136 G23 Implant Grade Titanium  | Dainty CZ Helix Jewelry",
-   "image": "https://i.etsystatic.com/67609393/r/il/12b397/8558847219/il_fullxfull.8558847219_78so.jpg",
-   "gained": 1,
    "total": 14,
    "at": "2026-11-19T20:15:13.085Z"
   },
@@ -1124,5 +1116,5 @@ window.MICKNACK_FAVORITES = {
    "at": "2026-12-19T05:59:57.649Z"
   }
  ],
- "updated_at": "2026-12-19T05:59:57.649Z"
+ "updated_at": "2026-12-19T11:53:10.684Z"
 };
