@@ -8,14 +8,6 @@ window.MICKNACK_FAVORITES = {
    "title": "Little Orbit Threadless Flatback Earring | Gold Celestial Cartilage Stud | ASTM F136 G23 Implant Grade Titanium  | Dainty CZ Helix Jewelry",
    "image": "https://i.etsystatic.com/67609393/r/il/12b397/8558847219/il_fullxfull.8558847219_78so.jpg",
    "gained": 1,
-   "total": 14,
-   "at": "2026-11-19T20:15:13.085Z"
-  },
-  {
-   "id": "4573616908",
-   "title": "Little Orbit Threadless Flatback Earring | Gold Celestial Cartilage Stud | ASTM F136 G23 Implant Grade Titanium  | Dainty CZ Helix Jewelry",
-   "image": "https://i.etsystatic.com/67609393/r/il/12b397/8558847219/il_fullxfull.8558847219_78so.jpg",
-   "gained": 1,
    "total": 15,
    "at": "2026-11-20T02:08:30.178Z"
   },
@@ -1114,7 +1106,23 @@ window.MICKNACK_FAVORITES = {
    "gained": 1,
    "total": 25,
    "at": "2026-12-19T05:59:57.649Z"
+  },
+  {
+   "id": "4571571883",
+   "title": "Sprinkle Chain | 3×5mm Pear CZ Ear Connector Chain | 2mm Dainty Gold Earring Chain | Helix Conch Lobe Ear Stack Jewelry",
+   "image": "https://i.etsystatic.com/67609393/r/il/b6fe06/8496164574/il_fullxfull.8496164574_o4lp.jpg",
+   "gained": 1,
+   "total": 12,
+   "at": "2026-12-19T23:47:42.878Z"
+  },
+  {
+   "id": "4623368643",
+   "title": "Snowy Smooch Vertical Helix Earring | 4mm AB CZ Dangle | G23 Titanium Threadless Labret | 6mm or 8mm Post",
+   "image": "https://i.etsystatic.com/67609393/r/il/16a271/8908587310/il_fullxfull.8908587310_k0cu.jpg",
+   "gained": 1,
+   "total": 4,
+   "at": "2026-12-19T23:47:42.878Z"
   }
  ],
- "updated_at": "2026-12-19T20:07:41.235Z"
+ "updated_at": "2026-12-19T23:47:42.878Z"
 };
