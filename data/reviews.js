@@ -7,7 +7,7 @@
 // No names and no buyer photos: Etsy does not provide a name, and the photos
 // belong to the buyers who took them.
 //
-// Last read from Etsy: 2026-12-18T20:59:44.223Z
+// Last read from Etsy: 2026-12-19T00:20:29.500Z
 window.MICKNACK_REVIEWS = {
   "count": 16,
   "average": 4.94,
