@@ -1066,7 +1066,15 @@ window.MICKNACK_FAVORITES = {
    "gained": 1,
    "total": 4,
    "at": "2026-12-19T23:47:42.878Z"
+  },
+  {
+   "id": "4566919003",
+   "title": "Triple Drip Earring Connector Chain, 18K Gold Plated Tarnish Resistant Ear Chain, 40mm",
+   "image": "https://i.etsystatic.com/67609393/r/il/f4861b/8463678850/il_fullxfull.8463678850_svri.jpg",
+   "gained": 1,
+   "total": 28,
+   "at": "2026-12-20T23:20:30.028Z"
   }
  ],
- "updated_at": "2026-12-20T19:57:26.328Z"
+ "updated_at": "2026-12-20T23:20:30.028Z"
 };
