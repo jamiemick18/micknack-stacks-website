@@ -8,22 +8,6 @@ window.MICKNACK_FAVORITES = {
    "title": "Little Orbit Threadless Flatback Earring | Gold Celestial Cartilage Stud | ASTM F136 G23 Implant Grade Titanium  | Dainty CZ Helix Jewelry",
    "image": "https://i.etsystatic.com/67609393/r/il/12b397/8558847219/il_fullxfull.8558847219_78so.jpg",
    "gained": 1,
-   "total": 16,
-   "at": "2026-11-20T19:48:30.048Z"
-  },
-  {
-   "id": "4579741852",
-   "title": "SLIMED Green CZ Ear Chain | 40mm Apple Green Marquise Cartilage Chain Connector",
-   "image": "https://i.etsystatic.com/67609393/r/il/be1136/8822145238/il_fullxfull.8822145238_t7lq.jpg",
-   "gained": 1,
-   "total": 1,
-   "at": "2026-11-20T19:48:30.048Z"
-  },
-  {
-   "id": "4573616908",
-   "title": "Little Orbit Threadless Flatback Earring | Gold Celestial Cartilage Stud | ASTM F136 G23 Implant Grade Titanium  | Dainty CZ Helix Jewelry",
-   "image": "https://i.etsystatic.com/67609393/r/il/12b397/8558847219/il_fullxfull.8558847219_78so.jpg",
-   "gained": 1,
    "total": 17,
    "at": "2026-11-21T09:25:39.748Z"
   },
@@ -1084,5 +1068,5 @@ window.MICKNACK_FAVORITES = {
    "at": "2026-12-19T23:47:42.878Z"
   }
  ],
- "updated_at": "2026-12-20T16:00:10.935Z"
+ "updated_at": "2026-12-20T19:57:26.328Z"
 };
