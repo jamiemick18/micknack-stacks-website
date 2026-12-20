@@ -4,30 +4,6 @@
 window.MICKNACK_FAVORITES = {
  "events": [
   {
-   "id": "4615185157",
-   "title": "Pearly Palomino Clear AB Ear Chain | 40mm 18K Gold Plated Chain | 6 Iridescent CZ Earring Connector | Curated Ear Jewelry",
-   "image": "https://i.etsystatic.com/67609393/r/il/d8ede2/8840852328/il_fullxfull.8840852328_m53s.jpg",
-   "gained": 1,
-   "total": 1,
-   "at": "2026-11-20T11:05:57.015Z"
-  },
-  {
-   "id": "4576742876",
-   "title": "Alpenglow Ear Chain | 30mm Gold Connector Chain | 4mm Amethyst CZ Dangles | Dainty Draped Ear Stack Jewelry",
-   "image": "https://i.etsystatic.com/67609393/r/il/af4b6c/8534298038/il_fullxfull.8534298038_jq78.jpg",
-   "gained": 1,
-   "total": 21,
-   "at": "2026-11-20T11:05:57.015Z"
-  },
-  {
-   "id": "4571571883",
-   "title": "Sprinkle Chain | 3×5mm Pear CZ Ear Connector Chain | 2mm Dainty Gold Earring Chain | Helix Conch Lobe Ear Stack Jewelry",
-   "image": "https://i.etsystatic.com/67609393/r/il/b6fe06/8496164574/il_fullxfull.8496164574_o4lp.jpg",
-   "gained": 1,
-   "total": 9,
-   "at": "2026-11-20T11:05:57.015Z"
-  },
-  {
    "id": "4573616908",
    "title": "Little Orbit Threadless Flatback Earring | Gold Celestial Cartilage Stud | ASTM F136 G23 Implant Grade Titanium  | Dainty CZ Helix Jewelry",
    "image": "https://i.etsystatic.com/67609393/r/il/12b397/8558847219/il_fullxfull.8558847219_78so.jpg",
@@ -1108,5 +1084,5 @@ window.MICKNACK_FAVORITES = {
    "at": "2026-12-19T23:47:42.878Z"
   }
  ],
- "updated_at": "2026-12-20T10:39:48.229Z"
+ "updated_at": "2026-12-20T16:00:10.935Z"
 };
