@@ -1090,7 +1090,23 @@ window.MICKNACK_FAVORITES = {
    "gained": 1,
    "total": 3,
    "at": "2026-12-21T12:45:58.098Z"
+  },
+  {
+   "id": "4623368643",
+   "title": "Snowy Smooch Vertical Helix Earring | 4mm AB CZ Dangle | G23 Titanium Threadless Labret | 6mm or 8mm Post",
+   "image": "https://i.etsystatic.com/67609393/r/il/16a271/8908587310/il_fullxfull.8908587310_k0cu.jpg",
+   "gained": 1,
+   "total": 5,
+   "at": "2026-12-21T21:32:56.267Z"
+  },
+  {
+   "id": "4576742876",
+   "title": "Alpenglow Ear Chain | 30mm Gold Connector Chain | 4mm Amethyst CZ Dangles | Dainty Draped Ear Stack Jewelry",
+   "image": "https://i.etsystatic.com/67609393/r/il/af4b6c/8534298038/il_fullxfull.8534298038_jq78.jpg",
+   "gained": 1,
+   "total": 26,
+   "at": "2026-12-21T21:32:56.267Z"
   }
  ],
- "updated_at": "2026-12-21T12:45:58.098Z"
+ "updated_at": "2026-12-21T21:32:56.267Z"
 };
