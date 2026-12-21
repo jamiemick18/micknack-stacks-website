@@ -4,14 +4,6 @@
 window.MICKNACK_FAVORITES = {
  "events": [
   {
-   "id": "4573616908",
-   "title": "Little Orbit Threadless Flatback Earring | Gold Celestial Cartilage Stud | ASTM F136 G23 Implant Grade Titanium  | Dainty CZ Helix Jewelry",
-   "image": "https://i.etsystatic.com/67609393/r/il/12b397/8558847219/il_fullxfull.8558847219_78so.jpg",
-   "gained": 1,
-   "total": 17,
-   "at": "2026-11-21T09:25:39.748Z"
-  },
-  {
    "id": "4615037352",
    "title": "Moonlit Mischief Moonstone AB Ear Chain | 40mm 18K Gold Plated Chain | 6 Iridescent CZ Earring Connector | Curated Ear Jewelry",
    "image": "https://i.etsystatic.com/67609393/r/il/c64912/8839526634/il_fullxfull.8839526634_6ji8.jpg",
@@ -1090,7 +1082,15 @@ window.MICKNACK_FAVORITES = {
    "gained": 1,
    "total": 21,
    "at": "2026-12-21T04:46:20.449Z"
+  },
+  {
+   "id": "4640243591",
+   "title": "Bubbles Vertical Helix 18G Threadless Flatback | G23 ASTM F136 Titanium | 3mm & 4mm Clear AB CZ Dangle | 6mm or 8mm Post",
+   "image": "https://i.etsystatic.com/67609393/r/il/e2f2c5/9040227218/il_fullxfull.9040227218_h78d.jpg",
+   "gained": 1,
+   "total": 3,
+   "at": "2026-12-21T12:45:58.098Z"
   }
  ],
- "updated_at": "2026-12-21T04:46:20.449Z"
+ "updated_at": "2026-12-21T12:45:58.098Z"
 };
