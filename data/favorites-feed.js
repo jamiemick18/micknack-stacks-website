@@ -1074,7 +1074,23 @@ window.MICKNACK_FAVORITES = {
    "gained": 1,
    "total": 28,
    "at": "2026-12-20T23:20:30.028Z"
+  },
+  {
+   "id": "4601255929",
+   "title": "Baby Pink CZ Earring Connector Chain | 40mm Dainty Gold Ear Chain | Gemstone Dangle Chain | Ear Stack Accessory",
+   "image": "https://i.etsystatic.com/67609393/r/il/387ab7/8870084295/il_fullxfull.8870084295_ekyd.jpg",
+   "gained": 1,
+   "total": 8,
+   "at": "2026-12-21T04:46:20.449Z"
+  },
+  {
+   "id": "4573472494",
+   "title": "Barely There Threadless Flatback Earring | Minimal Gold Cartilage Stud | ASTM F136 G23 Implant Grade Titanium | Dainty Two Stone Earring",
+   "image": "https://i.etsystatic.com/67609393/r/il/3e57de/8557813877/il_fullxfull.8557813877_cfpb.jpg",
+   "gained": 1,
+   "total": 21,
+   "at": "2026-12-21T04:46:20.449Z"
   }
  ],
- "updated_at": "2026-12-20T23:20:30.028Z"
+ "updated_at": "2026-12-21T04:46:20.449Z"
 };
