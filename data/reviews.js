@@ -7,7 +7,7 @@
 // No names and no buyer photos: Etsy does not provide a name, and the photos
 // belong to the buyers who took them.
 //
-// Last read from Etsy: 2026-12-22T18:57:56.123Z
+// Last read from Etsy: 2026-12-22T23:46:36.246Z
 window.MICKNACK_REVIEWS = {
   "count": 16,
   "average": 4.94,
@@ -95,7 +95,7 @@ window.MICKNACK_REVIEWS = {
       "rating": 5,
       "text": "Most beautiful piece of jewelry iv bought ill definitely be buying from her again . Great quality",
       "listing_id": "4599803201",
-      "piece": "Green With Envy G23 Titanium Labret to Ear Chain",
+      "piece": "Green Ear Chain with G23 Titanium Labret, ASTM F136 Threadless Connector, 40mm Emerald Green CZ Dangle, Cartilage Chain",
       "date": "2026-10-28"
     },
     {
@@ -109,7 +109,7 @@ window.MICKNACK_REVIEWS = {
       "rating": 5,
       "text": "I love this chain! I can’t wait to wear it. It shipped super quick and she even gave me a free chain. That was so thoughtful. Thank you! I will be ordering again.",
       "listing_id": "4574722466",
-      "piece": "Pink Poppies 18K Gold-Plated Ear Chain",
+      "piece": "Pink Ear Chain, 18K Gold Plated Earring Connector, Pink Synthetic Corundum Sapphire Cartilage Chain, Ear Stack Jewelry",
       "date": "2026-10-10"
     },
     {

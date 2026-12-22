@@ -10,7 +10,7 @@
 // case each size has its own count (see data/variant-stock.json). All options
 // of a piece share its price.
 //
-// Last read from Etsy: 2026-12-22T18:57:56.123Z
+// Last read from Etsy: 2026-12-22T23:46:36.246Z
 
 window.MICKNACK_VARIATIONS = {
   // Gold Titanium Clicker Hoop 18G, G23 ASTM F136 18K PVD Implan
@@ -45,42 +45,42 @@ window.MICKNACK_VARIATIONS = {
   "4616052816": [{ name: "Post Length", options: ["6 mm", "8 mm"] }],
   // Purple Ear Chain with Titanium Labret, 31mm Violet and Laven
   "4616034803": [{ name: "Post Length", options: ["6 mm", "8 mm"] }],
-  // Polar Flare Threadless Flatback Earring | Tiny CZ Starburst 
+  // Starburst Threadless Flatback Earring, Tiny CZ Titanium Stud
   "4615880727": [{ name: "Post Length", options: ["8 mm", "6 mm"] }, { name: "Primary color", options: ["Titanium Silver", "18K Gold Plated"] }],
-  // Baby Brick Threadless Flatback Earring | 3 CZ Titanium Stud 
+  // Three Stone CZ Threadless Flatback Earring, Titanium Cartila
   "4615873918": [{ name: "Post Length", options: ["8 mm", "6 mm"] }, { name: "Primary color", options: ["Titanium Silver", "18K Gold Plated"] }],
-  // Golden Delicate Ridgeline 18G Threadless Flatback Earring | 
+  // Gold Curved CZ Threadless Flatback Earring 18G, Clear CZ Cur
   "4614386350": [{ name: "Post Length", options: ["8 mm", "6 mm"] }],
-  // Delicate Ridgeline 18G Threadless Flatback Earring | Clear C
+  // Curved CZ Threadless Flatback Earring 18G, Clear CZ Curve St
   "4614342317": [{ name: "Post Length", options: ["8 mm", "6 mm"] }],
-  // Tiny Hummingbird Threadless Flatback Earring | 18G - G23 AST
+  // Hummingbird Threadless Flatback Earring 18G, G23 ASTM F136 T
   "4613628567": [{ name: "Post Length", options: ["8 mm", "6 mm"] }],
-  // Green With Envy G23 Titanium Labret to Ear Chain | ASTM F136
+  // Green Ear Chain with G23 Titanium Labret, ASTM F136 Threadle
   "4599803201": [{ name: "Post Length", options: ["6 mm", "8 mm"] }],
-  // Soft Spark G23 Titanium Labret to Sterling Silver Ear Chain 
+  // Sterling Silver Ear Chain with G23 Titanium Labret, ASTM F13
   "4599690242": [{ name: "Post Length", options: ["6 mm", "8 mm"] }, { name: "Stone Color", options: ["Baby Pink CZ", "Lavendar CZ", "Crystal Clear CZ"] }],
-  // Prism Spell Double Draped Ear Chain | ASTM F136 G23 Titanium
+  // Double Ear Chain, Gold Labret to Earring Connector, ASTM F13
   "4581913102": [{ name: "Post Length", options: ["6 mm", "8 mm"] }],
-  // Alpenglow Labret to Earring Connector | Gold CZ Ear Chain | 
+  // Labret to Earring Connector Chain, ASTM F136 G23 Titanium Fl
   "4579820434": [{ name: "Post Length", options: ["6 mm", "8 mm"] }],
-  // Pikes Peak Summit Threadless Flatback Earring | Gold CZ Chai
+  // Mountain Threadless Flatback Earring, Gold CZ Chain Dangle, 
   "4573640401": [{ name: "Post Length", options: ["6 mm", "8 mm"] }],
-  // Honey Bear Threadless Flatback Earring | Gold Bear Cartilage
+  // Gold Bear Threadless Flatback Earring, Bear Cartilage Stud, 
   "4573623947": [{ name: "Post Length", options: ["6 mm", "8 mm"] }],
-  // Double Diamond Run Threadless Flatback Earring | Gold Geomet
+  // Gold Ear Climber Threadless Flatback Earring, Geometric Cart
   "4573632540": [{ name: "Post Length", options: ["6 mm", "8 mm"] }],
-  // Mountain Climber Love Threadless Flatback Earring | Gold CZ 
+  // Gold CZ Ear Climber Threadless Flatback Earring, Titanium La
   "4573609723": [{ name: "Post Length", options: ["6 mm", "8 mm"] }],
-  // Midnight Battie Threadless Flatback Earring | Gold Bat Carti
+  // Gold Bat Threadless Flatback Earring, Bat Cartilage Stud, Ti
   "4573623776": [{ name: "Post Length", options: ["6 mm", "8 mm"] }],
-  // Drip Threadless Flatback Earring | Dainty Gold Dangle | Tita
+  // Gold Dangle Threadless Flatback Earring, Titanium Labret Pos
   "4573601729": [{ name: "Post Length", options: ["6 mm", "8 mm"] }],
-  // Lotus Glow Threadless Flatback Earring | Gold Lotus Cartilag
+  // Gold Lotus Threadless Flatback Earring, Lotus Cartilage Stud
   "4573594151": [{ name: "Post Length", options: ["6 mm", "8 mm"] }],
-  // Barely There Threadless Flatback Earring | Minimal Gold Cart
+  // Two Stone Threadless Flatback Earring, Minimal Gold Cartilag
   "4573472494": [{ name: "Post Length", options: ["6 mm", "8 mm"] }],
-  // Cosmic Supernova Threadless Flatback Earring | Gold Starburs
+  // Gold Starburst Threadless Flatback Earring, Celestial Cartil
   "4573443165": [{ name: "Post Length", options: ["6 mm", "8 mm"] }],
-  // Alpen Glow Threadless Flatback Earring | Dainty Mountain Stu
+  // Mountain Threadless Flatback Earring, Dainty Gold Cartilage 
   "4573438832": [{ name: "Post Length", options: ["6 mm", "8 mm"] }],
 };

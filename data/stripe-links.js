@@ -3,7 +3,7 @@
 // from test links on localhost only. Live links show everywhere.
 window.MICKNACK_STRIPE_LINKS = {
   "mode": "live",
-  "generated_at": "2026-12-22T18:58:32.913Z",
+  "generated_at": "2026-12-22T23:47:15.079Z",
   "links": {
     "4584458361": {
       "url": "https://buy.stripe.com/7sYeV66b7dTZf09dZGaZi1s",
@@ -33,7 +33,7 @@ window.MICKNACK_STRIPE_LINKS = {
       "link_id": "plink_1ULScq680JvUCS8JNsEmKsJJ",
       "price_id": "price_1ULScp680JvUCS8J06imwlGN",
       "product_id": "prod_VMAyyk8dUCgYvn",
-      "name": "Prism Spell Double Draped Ear Chain | ASTM F136 G23 Titanium Flatback | Gold Labret to Earring Connector | Iridescent AB CZ Jewelry"
+      "name": "Double Ear Chain, Gold Labret to Earring Connector, ASTM F136 G23 Titanium Flatback, Iridescent AB CZ Draped Chain | Prism Spell"
     },
     "4579820434": {
       "url": "https://buy.stripe.com/cNi7sEbvr8zF19jf3KaZi1n",
@@ -43,7 +43,7 @@ window.MICKNACK_STRIPE_LINKS = {
       "link_id": "plink_1UTTeQ680JvUCS8JGIDcQAVH",
       "price_id": "price_1UTTeP680JvUCS8JJ5mDSNT3",
       "product_id": "prod_VUSZoCr1m9pYqI",
-      "name": "Alpenglow Labret to Earring Connector | Gold CZ Ear Chain | ASTM F136 G23 Titanium Flatback Connector | Pink Lavender Cartilage Chain"
+      "name": "Labret to Earring Connector Chain, ASTM F136 G23 Titanium Flatback, Gold CZ Ear Chain, Pink Lavender Cartilage Chain | Alpenglow"
     },
     "4576742876": {
       "url": "https://buy.stripe.com/00w28k6b79DJdW5aNuaZi0F",
@@ -53,11 +53,11 @@ window.MICKNACK_STRIPE_LINKS = {
       "link_id": "plink_1ULScr680JvUCS8JioUF34xi",
       "price_id": "price_1ULScr680JvUCS8Jj0NnRc1a",
       "product_id": "prod_VMAyFDOstBO2A4",
-      "name": "Alpenglow Ear Chain | 30mm Gold Connector Chain | 4mm Amethyst CZ Dangles | Dainty Draped Ear Stack Jewelry"
+      "name": "Purple Ear Chain, 30mm Gold Connector Chain, 4mm Amethyst CZ Dangle Cartilage Chain, Draped Ear Stack Jewelry | Alpenglow"
     },
     "4577301519": {
       "url": "https://buy.stripe.com/7sY28karncPVcS16xeaZi27",
-      "name": "Lime Light Neon Green 32mm Ear Chain | Gold Earring Connector | Bright Green Stone & Gold Charm Dangles | Curated Ear Jewelry",
+      "name": "Neon Green Ear Chain, 32mm Gold Earring Connector, Bright Green Stone and Gold Charm Dangle, Cartilage Chain | Lime Light",
       "price": "25.00",
       "shipping_cents": 500,
       "config": 2,
@@ -83,7 +83,7 @@ window.MICKNACK_STRIPE_LINKS = {
       "link_id": "plink_1ULScu680JvUCS8JUCX3NQRl",
       "price_id": "price_1ULScu680JvUCS8J9vLO5O7L",
       "product_id": "prod_VMAywpOY1wwf9W",
-      "name": "Lilac Drop Ear Chain | 30mm Gold Connector Chain | 4mm Amethyst CZ Dangles | Dainty Draped Ear Stack Jewelry"
+      "name": "Purple Ear Chain, 30mm Gold Connector Chain, 4mm Amethyst CZ Dangle Cartilage Chain, Dainty Draped Ear Stack Jewelry | Lilac Drop"
     },
     "4573651300": {
       "url": "https://buy.stripe.com/6oUcMYdDz7vB9FP8FmaZi1A",
@@ -113,7 +113,7 @@ window.MICKNACK_STRIPE_LINKS = {
       "link_id": "plink_1UTlqI680JvUCS8J0c03oFNY",
       "price_id": "price_1UTlqI680JvUCS8JXuryUnXu",
       "product_id": "prod_VUlNuquFkzx7RT",
-      "name": "Pink Poppies 18K Gold-Plated Ear Chain | Pink Synthetic Corundum Sapphire Connector Chain | Dainty Gold Ear Stack Jewelry"
+      "name": "Pink Ear Chain, 18K Gold Plated Earring Connector, Pink Synthetic Corundum Sapphire Cartilage Chain, Ear Stack Jewelry | Pink Poppies"
     },
     "4574696395": {
       "url": "https://buy.stripe.com/5kQdR28jfg277xH1cUaZi1w",
@@ -123,11 +123,11 @@ window.MICKNACK_STRIPE_LINKS = {
       "link_id": "plink_1UTlqJ680JvUCS8JCCpCPzYb",
       "price_id": "price_1UTlqJ680JvUCS8JSRSaSsXi",
       "product_id": "prod_VUlNaEcpDqKxYn",
-      "name": "Periwinkle 32mm Purple Ear Chain | Gold Earring Connector | Purple Stone & Gold Bar Dangles | Curated Ear Jewelry"
+      "name": "Purple Ear Chain, 32mm Gold Earring Connector, Purple Stone and Gold Bar Dangle, Cartilage Chain, Ear Stack | Periwinkle"
     },
     "4573640401": {
       "url": "https://buy.stripe.com/dRmfZa9nj9DJ4lv7BiaZi1B",
-      "name": "Pikes Peak Summit Threadless Flatback Earring | Gold CZ Chain Dangle | Titanium Labret Post | Colorado Mountain Jewelry",
+      "name": "Mountain Threadless Flatback Earring, Gold CZ Chain Dangle, Titanium Labret Post, Colorado Mountain Jewelry | Pikes Peak Summit",
       "price": "16.99",
       "shipping_cents": 500,
       "config": 2,
@@ -147,7 +147,7 @@ window.MICKNACK_STRIPE_LINKS = {
     },
     "4573623947": {
       "url": "https://buy.stripe.com/00wbIUczv4jpbNX5taaZi1D",
-      "name": "Honey Bear Threadless Flatback Earring | Gold Bear Cartilage Stud | Titanium Labret Post | Dainty Cute Ear Jewelry",
+      "name": "Gold Bear Threadless Flatback Earring, Bear Cartilage Stud, Titanium Labret Post, Dainty Cute Ear Jewelry | Honey Bear",
       "price": "16.99",
       "shipping_cents": 500,
       "config": 2,
@@ -157,7 +157,7 @@ window.MICKNACK_STRIPE_LINKS = {
     },
     "4573632540": {
       "url": "https://buy.stripe.com/4gM6oA1URdTZ3hr5taaZi1E",
-      "name": "Double Diamond Run Threadless Flatback Earring | Gold Geometric Ear Climber | Titanium Labret Post | Ski Inspired Cartilage Jewelry",
+      "name": "Gold Ear Climber Threadless Flatback Earring, Geometric Cartilage Stud, Titanium Labret Post, Ski Jewelry | Double Diamond Run",
       "price": "16.99",
       "shipping_cents": 500,
       "config": 2,
@@ -183,11 +183,11 @@ window.MICKNACK_STRIPE_LINKS = {
       "link_id": "plink_1ULSd1680JvUCS8JCXP13iUI",
       "price_id": "price_1ULSd0680JvUCS8J00SKjzdP",
       "product_id": "prod_VMAy1qasf3Mcz7",
-      "name": "Mountain Climber Love Threadless Flatback Earring | Gold CZ Ear Climber | Titanium Labret Post | Dainty Cartilage Jewelry"
+      "name": "Gold CZ Ear Climber Threadless Flatback Earring, Titanium Labret Post, Dainty Cartilage Stud | Mountain Climber Love"
     },
     "4573623776": {
       "url": "https://buy.stripe.com/4gM7sEarn7vB3hr7BiaZi1G",
-      "name": "Midnight Battie Threadless Flatback Earring | Gold Bat Cartilage Stud | Titanium Labret Post | Sparkly Gothic Ear Jewelry",
+      "name": "Gold Bat Threadless Flatback Earring, Bat Cartilage Stud, Titanium Labret Post, Sparkly Gothic Ear Jewelry | Midnight Battie",
       "price": "16.99",
       "shipping_cents": 500,
       "config": 2,
@@ -203,7 +203,7 @@ window.MICKNACK_STRIPE_LINKS = {
       "link_id": "plink_1ULSd2680JvUCS8JXWzDuXDA",
       "price_id": "price_1ULSd2680JvUCS8Ju8l7ciMt",
       "product_id": "prod_VMAz9szBlBiHYw",
-      "name": "Drip Threadless Flatback Earring | Dainty Gold Dangle | Titanium Labret Post | Minimal Cartilage Jewelry"
+      "name": "Gold Dangle Threadless Flatback Earring, Titanium Labret Post, Minimal Cartilage Stud for Helix and Tragus | Drip"
     },
     "4573616908": {
       "url": "https://buy.stripe.com/3cI00c9nj03905fg7OaZi1H",
@@ -217,7 +217,7 @@ window.MICKNACK_STRIPE_LINKS = {
     },
     "4573594151": {
       "url": "https://buy.stripe.com/9B63co9nj9DJ9FP8FmaZi1I",
-      "name": "Lotus Glow Threadless Flatback Earring | Gold Lotus Cartilage Stud | Titanium Labret Post | Dainty Marquise CZ Jewelry",
+      "name": "Gold Lotus Threadless Flatback Earring, Lotus Cartilage Stud, Titanium Labret Post, Dainty Marquise CZ Jewelry | Lotus Glow",
       "price": "16.99",
       "shipping_cents": 500,
       "config": 2,
@@ -243,7 +243,7 @@ window.MICKNACK_STRIPE_LINKS = {
       "link_id": "plink_1ULSd4680JvUCS8J7H1nVsA9",
       "price_id": "price_1ULSd4680JvUCS8JrwCQLnCk",
       "product_id": "prod_VMAzw2Ey5291eo",
-      "name": "Barely There Threadless Flatback Earring | Minimal Gold Cartilage Stud | ASTM F136 G23 Implant Grade Titanium | Dainty Two Stone Earring"
+      "name": "Two Stone Threadless Flatback Earring, Minimal Gold Cartilage Stud, ASTM F136 G23 Implant Grade Titanium | Barely There"
     },
     "4573443165": {
       "url": "https://buy.stripe.com/5kQ8wI0QN4jp5pzaNuaZi11",
@@ -253,7 +253,7 @@ window.MICKNACK_STRIPE_LINKS = {
       "link_id": "plink_1ULSd5680JvUCS8JnZYG3fns",
       "price_id": "price_1ULSd5680JvUCS8JDPa1vk6U",
       "product_id": "prod_VMAzbf8sXDAWgM",
-      "name": "Cosmic Supernova Threadless Flatback Earring | Gold Starburst Cartilage Stud | ASTM F136 G23 Implant Grade Titanium | Celestial Ear Jewelry"
+      "name": "Gold Starburst Threadless Flatback Earring, Celestial Cartilage Stud, ASTM F136 G23 Implant Grade Titanium | Cosmic Supernova"
     },
     "4573452050": {
       "url": "https://buy.stripe.com/6oU6oA7fb8zF2dncVCaZi12",
@@ -277,7 +277,7 @@ window.MICKNACK_STRIPE_LINKS = {
     },
     "4573438832": {
       "url": "https://buy.stripe.com/aFa5kw573cPVg4d7BiaZi1L",
-      "name": "Alpen Glow Threadless Flatback Earring | Dainty Mountain Stud | Gold Cartilage Earring | Minimal Sparkle Helix Jewelry",
+      "name": "Mountain Threadless Flatback Earring, Dainty Gold Cartilage Stud, Minimal Sparkle Helix Earring | Alpen Glow",
       "price": "16.99",
       "shipping_cents": 500,
       "config": 2,
@@ -313,7 +313,7 @@ window.MICKNACK_STRIPE_LINKS = {
       "link_id": "plink_1ULSdA680JvUCS8JcaEnySRQ",
       "price_id": "price_1ULSd9680JvUCS8JKoW8MQZm",
       "product_id": "prod_VMAzh35QTzmWOX",
-      "name": "Drizzle Chain Ear Connector | 5A CZ Raindrop Earring Chain | Dainty Gold Ear Chain | Ear Stack Jewelry"
+      "name": "Gold Ear Chain, 5A CZ Raindrop Earring Connector, Dainty Cartilage Chain for Helix and Conch, Ear Stack Jewelry | Drizzle Chain"
     },
     "4568279074": {
       "url": "https://buy.stripe.com/aFa7sEgPL7vBbNX1cUaZi19",
@@ -353,11 +353,11 @@ window.MICKNACK_STRIPE_LINKS = {
       "link_id": "plink_1ULtlW680JvUCS8Jnaq4duxX",
       "price_id": "price_1ULtlW680JvUCS8J88gftppE",
       "product_id": "prod_VMd12OO6X855zi",
-      "name": "Badd Mommi Black CZ Ear Chain | 1.5mm Gold Earring Connector | 4mm Black Stone Cartilage Chain | Edgy Curated Ear Jewelry"
+      "name": "Black CZ Ear Chain, 1.5mm Gold Earring Connector, 4mm Black Stone Cartilage Chain, Edgy Ear Stack Jewelry | Badd Mommi"
     },
     "4596333038": {
       "url": "https://buy.stripe.com/00wcMY8jfeY37xHcVCaZi21",
-      "name": "Golden Hour Ear Chain | Champagne & Clear CZ Earring Connector | Gold Cartilage Chain | Dainty Curated Ear Jewelry",
+      "name": "Champagne CZ Ear Chain, Gold Earring Connector, Champagne and Clear CZ Cartilage Chain, Dainty Ear Stack Jewelry | Golden Hour",
       "price": "25.00",
       "shipping_cents": 500,
       "config": 2,
@@ -386,24 +386,24 @@ window.MICKNACK_STRIPE_LINKS = {
       "name": "Gold Titanium Clicker Hoop 18G, G23 ASTM F136 18K PVD Implant Grade Cartilage Ring, Helix Conch Lobe Hoop 5mm to 12mm | Everyday"
     },
     "4589894700": {
-      "url": "https://buy.stripe.com/bJe6oAczv17d4lv5taaZi2m",
-      "name": "Peachy Keen 32mm Peach Ear Chain | Gold Earring Connector | Peach Stone & Chunky Gold Donut Dangles | Curated Ear Jewelry",
-      "price": "25.00",
+      "url": "https://buy.stripe.com/28EbIUgPL4jp8BLdZGaZi2G",
+      "name": "Peach Ear Chain, 32mm Gold Earring Connector, Peach Stone and Chunky Gold Donut Dangle, Cartilage Chain | Peachy Keen",
+      "price": "30.00",
       "shipping_cents": 500,
       "config": 2,
-      "link_id": "plink_1UejDZ680JvUCS8JhjTYFFPQ",
-      "price_id": "price_1UejDY680JvUCS8JSkbXR6oY",
-      "product_id": "prod_Vg5O4XHVFdwGmq"
+      "link_id": "plink_1Upclw680JvUCS8JI69J9W0r",
+      "price_id": "price_1Upclw680JvUCS8JkP1STjxK",
+      "product_id": "prod_VrLSI68fdK81PF"
     },
     "4601250009": {
-      "url": "https://buy.stripe.com/00w8wI7fb0394lvbRyaZi2p",
-      "name": "Geode Dust 32mm AB CZ Ear Chain | Gold Earring Connector | Iridescent Stone & Geometric Charm Dangles | Curated Ear Jewelry",
-      "price": "25.00",
+      "url": "https://buy.stripe.com/6oU8wIdDzaHNaJT8FmaZi2F",
+      "name": "Iridescent AB CZ Ear Chain, 32mm Gold Earring Connector, Geometric Charm Dangle Cartilage Chain, Ear Stack Jewelry | Geode Dust",
+      "price": "30.00",
       "shipping_cents": 500,
       "config": 2,
-      "link_id": "plink_1UekBI680JvUCS8JGMstN4h4",
-      "price_id": "price_1UekBI680JvUCS8JRIp5QFbE",
-      "product_id": "prod_Vg6ONCxUQNbwHx"
+      "link_id": "plink_1Upclv680JvUCS8J4Gg8VlMR",
+      "price_id": "price_1Upclu680JvUCS8JDh5FTOYI",
+      "product_id": "prod_VrLSCbvkNqLIeN"
     },
     "4601274406": {
       "url": "https://buy.stripe.com/4gM00c573aHN05faNuaZi1i",
@@ -413,7 +413,7 @@ window.MICKNACK_STRIPE_LINKS = {
       "link_id": "plink_1UTTeM680JvUCS8JexGDwCaW",
       "price_id": "price_1UTTeM680JvUCS8J9ioA4uap",
       "product_id": "prod_VUSZDQGFc9mmnG",
-      "name": "The Blues CZ Earring Connector Chain | 40mm Dainty Gold Ear Chain | Gemstone Dangle Chain | Ear Stack Accessory"
+      "name": "Blue CZ Ear Chain, 40mm Dainty Gold Earring Connector, Gemstone Dangle Cartilage Chain, Ear Stack Accessory | The Blues"
     },
     "4601246993": {
       "url": "https://buy.stripe.com/14A7sE7fbdTZ4lvbRyaZi1j",
@@ -423,7 +423,7 @@ window.MICKNACK_STRIPE_LINKS = {
       "link_id": "plink_1UTTeN680JvUCS8JKa1SWcvm",
       "price_id": "price_1UTTeN680JvUCS8JIslYgFYd",
       "product_id": "prod_VUSZ2k2j1fIC3B",
-      "name": "Cherry Juice CZ Earring Connector Chain | 40mm Dainty Gold Ear Chain | Gemstone Dangle Chain | Ear Stack Accessory"
+      "name": "Red CZ Ear Chain, 40mm Dainty Gold Earring Connector, Gemstone Dangle Cartilage Chain, Ear Stack Accessory | Cherry Juice"
     },
     "4599803201": {
       "url": "https://buy.stripe.com/fZu28k1URaHN19j9JqaZi1l",
@@ -433,7 +433,7 @@ window.MICKNACK_STRIPE_LINKS = {
       "link_id": "plink_1UTTeO680JvUCS8JyqDQNtV8",
       "price_id": "price_1UTTeO680JvUCS8JT8MzTyfh",
       "product_id": "prod_VUSZLyFmVh7QUB",
-      "name": "Green With Envy G23 Titanium Labret to Ear Chain | ASTM F136 Threadless Connector | 40mm Emerald Green CZ Dangle"
+      "name": "Green Ear Chain with G23 Titanium Labret, ASTM F136 Threadless Connector, 40mm Emerald Green CZ Dangle, Cartilage Chain | Green With Envy"
     },
     "4599690242": {
       "url": "https://buy.stripe.com/5kQaEQ2YV17d3hr8FmaZi1m",
@@ -443,7 +443,7 @@ window.MICKNACK_STRIPE_LINKS = {
       "link_id": "plink_1UTTeP680JvUCS8JHs142cci",
       "price_id": "price_1UTTeP680JvUCS8Jq0pH2C8V",
       "product_id": "prod_VUSZsR85CVcUsL",
-      "name": "Soft Spark G23 Titanium Labret to Sterling Silver Ear Chain | ASTM F136 Threadless Connector | 40mm Pink Lavender Clear CZ Dangle"
+      "name": "Sterling Silver Ear Chain with G23 Titanium Labret, ASTM F136 Threadless Connector, 40mm Pink Lavender Clear CZ Dangle | Soft Spark"
     },
     "4601257943": {
       "url": "https://buy.stripe.com/9B6bIUeHDeY37xHbRyaZi1o",
@@ -453,7 +453,7 @@ window.MICKNACK_STRIPE_LINKS = {
       "link_id": "plink_1UTU9V680JvUCS8JIGUUOgH0",
       "price_id": "price_1UTU9V680JvUCS8JOqiE365I",
       "product_id": "prod_VUT54n7BlPicsg",
-      "name": "Sweet Champagne CZ Earring Connector Chain | 40mm Dainty Gold Ear Chain | Gemstone Dangle Chain | Ear Stack Accessory"
+      "name": "Champagne CZ Ear Chain, 40mm Dainty Gold Earring Connector, Gemstone Dangle Cartilage Chain, Ear Stack Accessory | Sweet Champagne"
     },
     "4601282092": {
       "url": "https://buy.stripe.com/3cIbIUbvr6rx4lv3l2aZi1p",
@@ -463,7 +463,7 @@ window.MICKNACK_STRIPE_LINKS = {
       "link_id": "plink_1UTU9W680JvUCS8JV3lqqTsL",
       "price_id": "price_1UTU9W680JvUCS8JJ3YkSquL",
       "product_id": "prod_VUT59V7qPulFim",
-      "name": "Lavendar CZ Earring Connector Chain | 40mm Dainty Gold Ear Chain | Gemstone Dangle Chain | Ear Stack Accessory"
+      "name": "Lavender CZ Ear Chain, 40mm Dainty Gold Earring Connector, Gemstone Dangle Cartilage Chain, Ear Stack Accessory | Lavender"
     },
     "4601255929": {
       "url": "https://buy.stripe.com/8x200c9njdTZdW5g7OaZi1q",
@@ -483,11 +483,11 @@ window.MICKNACK_STRIPE_LINKS = {
       "link_id": "plink_1UTU9Y680JvUCS8JR3dyiEv6",
       "price_id": "price_1UTU9X680JvUCS8JkPDcfhUp",
       "product_id": "prod_VUT5vvAF88Vj4m",
-      "name": "Clementine CZ Earring Connector Chain | 40mm Dainty Gold Ear Chain | Gemstone Dangle Chain | Ear Stack Accessory"
+      "name": "Orange CZ Ear Chain, 40mm Dainty Gold Earring Connector, Gemstone Dangle Cartilage Chain, Ear Stack Accessory | Clementine"
     },
     "4601338080": {
       "url": "https://buy.stripe.com/eVq6oA9nj4jp9FPcVCaZi2r",
-      "name": "Hot Mess Pink  Corundum Stone Ear Chain | 18K Gold PVD Earring Connector | Hot Pink Marquise Dangle | Dainty Cartilage Chain Jewelry",
+      "name": "Hot Pink Ear Chain, 18K Gold PVD Earring Connector, Pink Corundum Marquise Dangle, Dainty Cartilage Chain Jewelry | Hot Mess",
       "price": "25.00",
       "shipping_cents": 500,
       "config": 2,
@@ -503,7 +503,7 @@ window.MICKNACK_STRIPE_LINKS = {
       "link_id": "plink_1UTlqH680JvUCS8JEbKPxljR",
       "price_id": "price_1UTlqH680JvUCS8JyvzEWTzw",
       "product_id": "prod_VUlNOkgMxNtQpk",
-      "name": "Bubblegum Babe Pink Corundum Ear Chain | 32mm Gold Earring Connector | Hot Pink Stone & Gold Ball Dangles | Curated Ear Jewelry"
+      "name": "Hot Pink Corundum Ear Chain, 32mm Gold Earring Connector, Pink Stone and Gold Ball Dangle, Cartilage Chain | Bubblegum Babe"
     },
     "starfall-cz-ear-chain-45mm-18k-gold-pvd-satellit": {
       "url": "https://buy.stripe.com/14AdR2arn4jp2dn4p6aZi1O",
@@ -527,7 +527,7 @@ window.MICKNACK_STRIPE_LINKS = {
     },
     "4608450426": {
       "url": "https://buy.stripe.com/6oUeV6gPL3flcS13l2aZi1T",
-      "name": "Stack Staple - 18K Gold Plated Huggie Earrings Pair | Clear Marquise CZ Dangles | Everyday Ear Stack Earrings | Dainty Stacking Jewelry",
+      "name": "Gold Huggie Earrings Pair, 18K Gold Plated Hoops with Clear Marquise CZ Dangle, Everyday Ear Stack Earrings | Stack Staple",
       "price": "19.99",
       "shipping_cents": 500,
       "config": 2,
@@ -547,7 +547,7 @@ window.MICKNACK_STRIPE_LINKS = {
     },
     "4613628567": {
       "url": "https://buy.stripe.com/4gM4gs8jf0397xHaNuaZi26",
-      "name": "Tiny Hummingbird Threadless Flatback Earring | 18G - G23 ASTM F136 Titanium | Dainty CZ Cartilage Stud | 6mm 8mm",
+      "name": "Hummingbird Threadless Flatback Earring 18G, G23 ASTM F136 Titanium CZ Cartilage Stud, 6mm or 8mm Post | Tiny Hummingbird",
       "price": "25.00",
       "shipping_cents": 500,
       "config": 2,
@@ -567,7 +567,7 @@ window.MICKNACK_STRIPE_LINKS = {
     },
     "4614342317": {
       "url": "https://buy.stripe.com/9B66oA42Z9DJ6tD9JqaZi2c",
-      "name": "Delicate Ridgeline 18G Threadless Flatback Earring | Clear CZ Curved Stud | G23 ASTM F136 Titanium Cartilage Jewelry",
+      "name": "Curved CZ Threadless Flatback Earring 18G, Clear CZ Curve Stud, G23 ASTM F136 Titanium Cartilage Jewelry | Delicate Ridgeline",
       "price": "22.00",
       "shipping_cents": 500,
       "config": 2,
@@ -597,7 +597,7 @@ window.MICKNACK_STRIPE_LINKS = {
     },
     "4614386350": {
       "url": "https://buy.stripe.com/4gMeV60QNg2705f3l2aZi2b",
-      "name": "Golden Delicate Ridgeline 18G Threadless Flatback Earring | Clear CZ Curved Stud | 18K Gold Plated G23 Titanium Cartilage Jewelry",
+      "name": "Gold Curved CZ Threadless Flatback Earring 18G, Clear CZ Curve Stud, 18K Gold Plated G23 Titanium Cartilage | Golden Delicate Ridgeline",
       "price": "22.00",
       "shipping_cents": 500,
       "config": 2,
@@ -607,7 +607,7 @@ window.MICKNACK_STRIPE_LINKS = {
     },
     "4615880727": {
       "url": "https://buy.stripe.com/14A5kwgPL4jpaJTg7OaZi28",
-      "name": "Polar Flare Threadless Flatback Earring | Tiny CZ Starburst Titanium Stud | Silver or 18K Gold Plated | Single Cartilage Earring",
+      "name": "Starburst Threadless Flatback Earring, Tiny CZ Titanium Stud, Silver or 18K Gold Plated, Single Cartilage Earring | Polar Flare",
       "price": "25.00",
       "shipping_cents": 500,
       "config": 2,
@@ -627,7 +627,7 @@ window.MICKNACK_STRIPE_LINKS = {
     },
     "4615873918": {
       "url": "https://buy.stripe.com/5kQeV60QN7vB4lvdZGaZi2a",
-      "name": "Baby Brick Threadless Flatback Earring | 3 CZ Titanium Stud | Silver or 18K Gold Plated | 6mm or 8mm Cartilage Jewelry",
+      "name": "Three Stone CZ Threadless Flatback Earring, Titanium Cartilage Stud, Silver or 18K Gold Plated, 6mm or 8mm Post | Baby Brick",
       "price": "22.00",
       "shipping_cents": 500,
       "config": 2,

@@ -4,14 +4,6 @@
 window.MICKNACK_FAVORITES = {
  "events": [
   {
-   "id": "4601255929",
-   "title": "Baby Pink CZ Earring Connector Chain | 40mm Dainty Gold Ear Chain | Gemstone Dangle Chain | Ear Stack Accessory",
-   "image": "https://i.etsystatic.com/67609393/r/il/387ab7/8870084295/il_fullxfull.8870084295_ekyd.jpg",
-   "gained": 1,
-   "total": 4,
-   "at": "2026-11-22T21:30:13.545Z"
-  },
-  {
    "id": "4573616908",
    "title": "Little Orbit Threadless Flatback Earring | Gold Celestial Cartilage Stud | ASTM F136 G23 Implant Grade Titanium  | Dainty CZ Helix Jewelry",
    "image": "https://i.etsystatic.com/67609393/r/il/12b397/8558847219/il_fullxfull.8558847219_78so.jpg",
@@ -1090,7 +1082,15 @@ window.MICKNACK_FAVORITES = {
    "gained": 1,
    "total": 13,
    "at": "2026-12-22T18:57:56.123Z"
+  },
+  {
+   "id": "4628479771",
+   "title": "Silver Paw Print Threadless Flatback Earring, Clear CZ Paw Stud, G23 ASTM F136 Titanium Cartilage Stud, Pet Lover Gift | Pawfect",
+   "image": "https://i.etsystatic.com/67609393/r/il/9e6cc0/8950759916/il_fullxfull.8950759916_gkkm.jpg",
+   "gained": 1,
+   "total": 2,
+   "at": "2026-12-22T23:46:36.246Z"
   }
  ],
- "updated_at": "2026-12-22T18:57:56.123Z"
+ "updated_at": "2026-12-22T23:46:36.246Z"
 };
