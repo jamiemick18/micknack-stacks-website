@@ -4,46 +4,6 @@
 window.MICKNACK_FAVORITES = {
  "events": [
   {
-   "id": "4615037352",
-   "title": "Moonlit Mischief Moonstone AB Ear Chain | 40mm 18K Gold Plated Chain | 6 Iridescent CZ Earring Connector | Curated Ear Jewelry",
-   "image": "https://i.etsystatic.com/67609393/r/il/c64912/8839526634/il_fullxfull.8839526634_6ji8.jpg",
-   "gained": 1,
-   "total": 2,
-   "at": "2026-11-21T22:55:20.887Z"
-  },
-  {
-   "id": "4596333038",
-   "title": "Golden Hour Ear Chain | Champagne & Clear CZ Earring Connector | Gold Cartilage Chain | Dainty Curated Ear Jewelry",
-   "image": "https://i.etsystatic.com/67609393/r/il/7af1d9/8685010060/il_fullxfull.8685010060_6un0.jpg",
-   "gained": 1,
-   "total": 28,
-   "at": "2026-11-21T22:55:20.887Z"
-  },
-  {
-   "id": "4579820434",
-   "title": "Alpenglow Labret to Earring Connector | Gold CZ Ear Chain | ASTM F136 G23 Titanium Flatback Connector | Pink Lavender Cartilage Chain",
-   "image": "https://i.etsystatic.com/67609393/r/il/949235/8557324058/il_fullxfull.8557324058_npvr.jpg",
-   "gained": 1,
-   "total": 2,
-   "at": "2026-11-21T22:55:20.887Z"
-  },
-  {
-   "id": "4566919003",
-   "title": "Triple Drip Earring Connector Chain, 18K Gold Plated Tarnish Resistant Ear Chain, 40mm",
-   "image": "https://i.etsystatic.com/67609393/r/il/f4861b/8463678850/il_fullxfull.8463678850_svri.jpg",
-   "gained": 1,
-   "total": 22,
-   "at": "2026-11-22T02:54:57.710Z"
-  },
-  {
-   "id": "4608450426",
-   "title": "Stack Staple - 18K Gold Plated Huggie Earrings Pair | Clear Marquise CZ Dangles | Everyday Ear Stack Earrings | Dainty Stacking Jewelry",
-   "image": "https://i.etsystatic.com/67609393/r/il/124e06/8834008575/il_fullxfull.8834008575_1z3i.jpg",
-   "gained": 1,
-   "total": 3,
-   "at": "2026-11-22T02:54:57.710Z"
-  },
-  {
    "id": "4596333038",
    "title": "Golden Hour Ear Chain | Champagne & Clear CZ Earring Connector | Gold Cartilage Chain | Dainty Curated Ear Jewelry",
    "image": "https://i.etsystatic.com/67609393/r/il/7af1d9/8685010060/il_fullxfull.8685010060_6un0.jpg",
@@ -1108,5 +1068,5 @@ window.MICKNACK_FAVORITES = {
    "at": "2026-12-21T21:32:56.267Z"
   }
  ],
- "updated_at": "2026-12-21T21:32:56.267Z"
+ "updated_at": "2026-12-22T03:09:02.603Z"
 };
