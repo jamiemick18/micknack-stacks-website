@@ -3,7 +3,7 @@
 // from test links on localhost only. Live links show everywhere.
 window.MICKNACK_STRIPE_LINKS = {
   "mode": "live",
-  "generated_at": "2026-12-22T11:11:38.529Z",
+  "generated_at": "2026-12-22T18:58:32.913Z",
   "links": {
     "4584458361": {
       "url": "https://buy.stripe.com/7sYeV66b7dTZf09dZGaZi1s",
@@ -13,7 +13,7 @@ window.MICKNACK_STRIPE_LINKS = {
       "link_id": "plink_1UTU9Y680JvUCS8J5c5k5O2Y",
       "price_id": "price_1UTU9Y680JvUCS8Ja47RjjtW",
       "product_id": "prod_VUT5SsOsoMTEbh",
-      "name": "Checkered Black & Clear CZ Ear Chain | 30mm Gold Connector Chain | ASTM F136 Titanium Labret Option | 6mm or 8mm Flatback"
+      "name": "Black and Clear CZ Ear Chain, 30mm Gold Connector Chain, ASTM F136 Titanium Labret Option, 6mm or 8mm Flatback | Checkered"
     },
     "4579868601": {
       "url": "https://buy.stripe.com/9B64gsdDz4jpdW57BiaZi1k",
@@ -23,7 +23,7 @@ window.MICKNACK_STRIPE_LINKS = {
       "link_id": "plink_1UTTeO680JvUCS8JeDk3U7az",
       "price_id": "price_1UTTeN680JvUCS8JsVKxvtRC",
       "product_id": "prod_VUSZtmR2cPMVml",
-      "name": "Unicorn Chaos Labret to Earring Connector | ASTM F136 G23 Titanium Flatback | AB Stone Ear Chain | Gold Cartilage Connecto"
+      "name": "Labret to Earring Connector Chain, ASTM F136 G23 Titanium Flatback, Iridescent AB Stone Gold Cartilage Ear Chain | Unicorn Chaos"
     },
     "4581913102": {
       "url": "https://buy.stripe.com/fZubIU42ZeY3cS1aNuaZi0D",
@@ -303,7 +303,7 @@ window.MICKNACK_STRIPE_LINKS = {
       "link_id": "plink_1ULSd9680JvUCS8J18Dz8ld1",
       "price_id": "price_1ULSd9680JvUCS8J3OPbiOX6",
       "product_id": "prod_VMAzmlaKItDymC",
-      "name": "Sprinkle Chain | 3×5mm Pear CZ Ear Connector Chain | 2mm Dainty Gold Earring Chain | Helix Conch Lobe Ear Stack Jewelry"
+      "name": "Gold Ear Chain, 3x5mm Pear CZ Earring Connector, 2mm Dainty Cartilage Chain, Helix Conch Lobe Ear Stack Jewelry | Sprinkle"
     },
     "4571494427": {
       "url": "https://buy.stripe.com/4gMcMYarn4jpaJT08QaZi18",
@@ -337,7 +337,7 @@ window.MICKNACK_STRIPE_LINKS = {
     },
     "4566277207": {
       "url": "https://buy.stripe.com/fZu4gsfLH6rx05f3l2aZi2j",
-      "name": "Midnight Ember Black CZ Ear Chain | 32mm Gold Earring Connector | 4mm Black CZ Dangles | 3mm End Loops | Curated Ear Jewelry",
+      "name": "Black CZ Ear Chain, 32mm Gold Earring Connector, 4mm Black CZ Dangle Cartilage Chain, Edgy Ear Stack Jewelry | Midnight Ember",
       "price": "25.00",
       "shipping_cents": 500,
       "config": 2,
@@ -373,7 +373,7 @@ window.MICKNACK_STRIPE_LINKS = {
       "link_id": "plink_1US3Bj680JvUCS8JJitnXbM1",
       "price_id": "price_1US3Bj680JvUCS8JTDyuszFE",
       "product_id": "prod_VSzAKgQb1j4raf",
-      "name": "Sterling Silver Drizzle Ear Chain | 40mm Earring Connector | 3x5mm CZ Drop Dangles | Dainty Cartilage Chain Jewelry"
+      "name": "Sterling Silver Ear Chain, 40mm Earring Connector, 3x5mm CZ Drop Dangle Cartilage Chain, Dainty Helix Ear Stack Jewelry | Drizzle"
     },
     "4591313547": {
       "url": "https://buy.stripe.com/00wdR25737vBaJTf3KaZi1f",
@@ -383,7 +383,7 @@ window.MICKNACK_STRIPE_LINKS = {
       "link_id": "plink_1US3Bk680JvUCS8J8pBtRgAn",
       "price_id": "price_1US3Bk680JvUCS8JJtnUduGD",
       "product_id": "prod_VSzAhylIXj4edf",
-      "name": "Everyday 18g G23 ASTM F136 Titanium Gold Clicker Hoop | 18K PVD Implant Grade Cartilage Ring | Helix Conch Lobe 5mm–12mm"
+      "name": "Gold Titanium Clicker Hoop 18G, G23 ASTM F136 18K PVD Implant Grade Cartilage Ring, Helix Conch Lobe Hoop 5mm to 12mm | Everyday"
     },
     "4589894700": {
       "url": "https://buy.stripe.com/bJe6oAczv17d4lv5taaZi2m",
@@ -473,7 +473,7 @@ window.MICKNACK_STRIPE_LINKS = {
       "link_id": "plink_1UTU9X680JvUCS8J6N3TTrA3",
       "price_id": "price_1UTU9W680JvUCS8J7EzfQDkC",
       "product_id": "prod_VUT51CArUnoJgO",
-      "name": "Baby Pink CZ Earring Connector Chain | 40mm Dainty Gold Ear Chain | Gemstone Dangle Chain | Ear Stack Accessory"
+      "name": "Pink CZ Ear Chain, 40mm Dainty Gold Earring Connector, Gemstone Dangle Cartilage Chain, Ear Stack Accessory | Baby Pink"
     },
     "4601276860": {
       "url": "https://buy.stripe.com/28EaEQ9nj9DJ2dnf3KaZi1r",
@@ -537,7 +537,7 @@ window.MICKNACK_STRIPE_LINKS = {
     },
     "4613750630": {
       "url": "https://buy.stripe.com/5kQ7sE5735nt19jaNuaZi25",
-      "name": "Leaf Me Alone 18G Threadless Flatback Earring | Clear Marquise CZ Leaf Stud | G23 ASTM F136 Gold Plated Titanium Cartilage Jewelry",
+      "name": "Gold Leaf Threadless Flatback Earring 18G, Clear Marquise CZ Leaf Stud, G23 ASTM F136 Gold Plated Titanium Cartilage Stud | Leaf Me Alone",
       "price": "25.00",
       "shipping_cents": 500,
       "config": 2,
@@ -557,7 +557,7 @@ window.MICKNACK_STRIPE_LINKS = {
     },
     "4579741852": {
       "url": "https://buy.stripe.com/6oU00c1UR5nt19jaNuaZi22",
-      "name": "SLIMED Green CZ Ear Chain | 40mm Apple Green Marquise Cartilage Chain Connector",
+      "name": "Green CZ Ear Chain, 40mm Apple Green Marquise Earring Connector, Cartilage Chain for Helix and Conch, Ear Stack Jewelry | SLIMED",
       "price": "25.00",
       "shipping_cents": 500,
       "config": 2,
@@ -576,24 +576,24 @@ window.MICKNACK_STRIPE_LINKS = {
       "product_id": "prod_VcJNWAU6knDINj"
     },
     "4615185157": {
-      "url": "https://buy.stripe.com/3cI7sE2YV2bh5pz1cUaZi1Y",
-      "name": "Pearly Palomino Clear AB Ear Chain | 40mm 18K Gold Plated Chain | 6 Iridescent CZ Earring Connector | Curated Ear Jewelry",
-      "price": "25.00",
+      "url": "https://buy.stripe.com/8x228karn3fldW53l2aZi2D",
+      "name": "Clear AB Ear Chain, 40mm 18K Gold Plated Earring Connector, 6 Iridescent CZ Cartilage Chain, Ear Stack Jewelry | Pearly Palomino",
+      "price": "30.00",
       "shipping_cents": 500,
       "config": 2,
-      "link_id": "plink_1Uazm8680JvUCS8JKEEBRvCh",
-      "price_id": "price_1Uazm8680JvUCS8JZwAYzTOk",
-      "product_id": "prod_VcEEzyRQOaPrP8"
+      "link_id": "plink_1UpYGW680JvUCS8JuoYh3RvU",
+      "price_id": "price_1UpYGV680JvUCS8JZcFdqyZG",
+      "product_id": "prod_VrGoZppaQCHIWx"
     },
     "4615037352": {
-      "url": "https://buy.stripe.com/9B628kczv6rxg4d4p6aZi1Z",
-      "name": "Moonlit Mischief Moonstone AB Ear Chain | 40mm 18K Gold Plated Chain | 6 Iridescent CZ Earring Connector | Curated Ear Jewelry",
-      "price": "25.00",
+      "url": "https://buy.stripe.com/5kQfZa8jfg272dn1cUaZi2E",
+      "name": "Moonstone AB Ear Chain, 40mm 18K Gold Plated Earring Connector, 6 Iridescent CZ Cartilage Chain, Ear Stack Jewelry | Moonlit Mischief",
+      "price": "30.00",
       "shipping_cents": 500,
       "config": 2,
-      "link_id": "plink_1Uazm9680JvUCS8JbYJPv18i",
-      "price_id": "price_1Uazm9680JvUCS8JzMYirV3E",
-      "product_id": "prod_VcEEu1JX3MlA1E"
+      "link_id": "plink_1UpYGY680JvUCS8JlURJ54SY",
+      "price_id": "price_1UpYGX680JvUCS8JCMqbMwXj",
+      "product_id": "prod_VrGoJj9RrjD06W"
     },
     "4614386350": {
       "url": "https://buy.stripe.com/4gMeV60QNg2705f3l2aZi2b",
@@ -617,7 +617,7 @@ window.MICKNACK_STRIPE_LINKS = {
     },
     "4615880970": {
       "url": "https://buy.stripe.com/28E00ceHD8zF4lv8FmaZi29",
-      "name": "Love Bug Threadless Flatback Earring | Tiny Heart CZ Titanium Stud | Silver or 18K Gold Plated Cartilage Jewelry | Single Earring",
+      "name": "Heart Threadless Flatback Earring, Tiny Heart CZ Titanium Stud, Silver or 18K Gold Plated Cartilage Earring, Single | Love Bug",
       "price": "22.00",
       "shipping_cents": 500,
       "config": 2,
@@ -647,7 +647,7 @@ window.MICKNACK_STRIPE_LINKS = {
     },
     "4616052816": {
       "url": "https://buy.stripe.com/8x26oAfLH9DJ8BLg7OaZi2e",
-      "name": "The Maddix, Pink Ear Chain with Titanium Labret | Corundum & CZ Dangle Connector | 6mm or 8mm Star Flatback | Dainty Cartilage Jewelry",
+      "name": "Pink Ear Chain with Titanium Labret, Corundum and CZ Dangle Connector, 6mm or 8mm Star Flatback, Cartilage Chain | The Maddix",
       "price": "30.00",
       "shipping_cents": 500,
       "config": 2,
@@ -657,7 +657,7 @@ window.MICKNACK_STRIPE_LINKS = {
     },
     "4616034803": {
       "url": "https://buy.stripe.com/9B614g9nj5ntg4d6xeaZi2f",
-      "name": "The Aspyn, Purple Ear Chain with Titanium Labret | 31mm Violet & Lavender CZ Connector | 6mm or 8mm Star Flatback",
+      "name": "Purple Ear Chain with Titanium Labret, 31mm Violet and Lavender CZ Connector, 6mm or 8mm Star Flatback, Cartilage Chain | The Aspyn",
       "price": "30.00",
       "shipping_cents": 500,
       "config": 2,
@@ -677,7 +677,7 @@ window.MICKNACK_STRIPE_LINKS = {
     },
     "4623368643": {
       "url": "https://buy.stripe.com/bJe6oA9njbLRcS1g7OaZi2i",
-      "name": "Snowy Smooch Vertical Helix Earring | 4mm AB CZ Dangle | G23 Titanium Threadless Labret | 6mm or 8mm Post",
+      "name": "Vertical Helix Earring, G23 Titanium Threadless Labret, 4mm AB CZ Dangle, 6mm or 8mm Post, Cartilage Jewelry | Snowy Smooch",
       "price": "25.00",
       "shipping_cents": 500,
       "config": 2,
@@ -727,7 +727,7 @@ window.MICKNACK_STRIPE_LINKS = {
     },
     "4628507262": {
       "url": "https://buy.stripe.com/fZu8wI9njcPV4lvg7OaZi2s",
-      "name": "Free Rein Horse 18G Threadless Flatback Earring | G23 ASTM F136 Titanium | Tiny Gold Horse Stud | Equestrian Cartilage Jewelry",
+      "name": "Gold Horse Threadless Flatback Earring 18G, G23 ASTM F136 Titanium Tiny Horse Stud, Equestrian Cartilage Jewelry | Free Rein",
       "price": "25.00",
       "shipping_cents": 500,
       "config": 2,
@@ -737,7 +737,7 @@ window.MICKNACK_STRIPE_LINKS = {
     },
     "4628487769": {
       "url": "https://buy.stripe.com/cNi6oAarn7vBbNX7BiaZi2t",
-      "name": "Snow Bunnies Gold Snowflake Threadless Flatback | Clear CZ G23 ASTM F136 Titanium Earring | 6mm or 8mm Post | Winter Cartilage Jewelry",
+      "name": "Gold Snowflake Threadless Flatback Earring, Clear CZ G23 ASTM F136 Titanium Cartilage Stud, 6mm or 8mm Post, Winter Jewelry | Snow Bunnies",
       "price": "25.00",
       "shipping_cents": 500,
       "config": 2,
@@ -747,7 +747,7 @@ window.MICKNACK_STRIPE_LINKS = {
     },
     "4628479771": {
       "url": "https://buy.stripe.com/4gM3co5734jp3hr6xeaZi2u",
-      "name": "Pawfect Silver Paw Threadless Flatback Earring | Clear CZ Paw Stud | G23 ASTM F136 Titanium | Pet Lover Cartilage Jewelry",
+      "name": "Silver Paw Print Threadless Flatback Earring, Clear CZ Paw Stud, G23 ASTM F136 Titanium Cartilage Stud, Pet Lover Gift | Pawfect",
       "price": "25.00",
       "shipping_cents": 500,
       "config": 2,
@@ -757,7 +757,7 @@ window.MICKNACK_STRIPE_LINKS = {
     },
     "4628478494": {
       "url": "https://buy.stripe.com/fZu28k7fbbLR5pz4p6aZi2v",
-      "name": "Little Peak 18G Threadless Flatback Earring | Clear CZ Mountain Stud | G23 Titanium Gold Plated | 6mm or 8mm Cartilage Jewelry",
+      "name": "Gold Mountain Threadless Flatback Earring 18G, Clear CZ Mountain Stud, G23 Titanium Gold Plated, 6mm or 8mm Post | Little Peak",
       "price": "25.00",
       "shipping_cents": 500,
       "config": 2,
@@ -767,7 +767,7 @@ window.MICKNACK_STRIPE_LINKS = {
     },
     "4628472270": {
       "url": "https://buy.stripe.com/bJe8wI8jfcPV7xHaNuaZi2w",
-      "name": "Little Peak 18G Threadless Flatback Earring | Clear CZ Mountain Stud | G23 Titanium Silver | 6mm or 8mm Cartilage Jewelry",
+      "name": "Silver Mountain Threadless Flatback Earring 18G, Clear CZ Mountain Stud, G23 Titanium Silver, 6mm or 8mm Post | Little Peak",
       "price": "25.00",
       "shipping_cents": 500,
       "config": 2,
@@ -777,7 +777,7 @@ window.MICKNACK_STRIPE_LINKS = {
     },
     "4628462874": {
       "url": "https://buy.stripe.com/00wfZa8jfbLR6tDg7OaZi2x",
-      "name": "Leaf Me Alone 18G Threadless Flatback Earring | Clear Marquise CZ Leaf Stud | G23 ASTM F136 Silver Titanium Cartilage Jewelry",
+      "name": "Silver Leaf Threadless Flatback Earring 18G, Clear Marquise CZ Leaf Stud, G23 ASTM F136 Titanium Cartilage Stud | Leaf Me Alone",
       "price": "25.00",
       "shipping_cents": 500,
       "config": 2,
@@ -787,7 +787,7 @@ window.MICKNACK_STRIPE_LINKS = {
     },
     "4628528680": {
       "url": "https://buy.stripe.com/7sY5kw0QN17df09aNuaZi2y",
-      "name": "December 32mm Blue Ear Chain | Gold Earring Connector | Blue Stone & Gold Ball Dangles | Winter Ear Stack Jewelry | Curated Ear",
+      "name": "Blue Ear Chain, 32mm Gold Earring Connector, Blue Stone and Gold Ball Dangle Cartilage Chain, Winter Ear Stack Jewelry | December",
       "price": "25.00",
       "shipping_cents": 500,
       "config": 2,
@@ -797,7 +797,7 @@ window.MICKNACK_STRIPE_LINKS = {
     },
     "4633123478": {
       "url": "https://buy.stripe.com/aFaeV642Z5nt7xH4p6aZi2A",
-      "name": "Cloud Candy 35mm Pink Corundum & Clear AB CZ Ear Chain | G23 ASTM F136 Titanium Star Flatback | Gold Labret Connector",
+      "name": "Pink Ear Chain with G23 Titanium Star Flatback, 35mm Pink Corundum and Clear AB CZ Gold Labret Connector, Cartilage Chain | Cloud Candy",
       "price": "30.00",
       "shipping_cents": 500,
       "config": 2,
@@ -807,7 +807,7 @@ window.MICKNACK_STRIPE_LINKS = {
     },
     "4638044833": {
       "url": "https://buy.stripe.com/fZu14gczv9DJg4d7BiaZi2B",
-      "name": "Watermelon Sugar 35mm Pink Ear Chain | Gold Filled Chain | G23 Titanium Threadless Labret | Iridescent AB Cartilage Connector",
+      "name": "Pink Ear Chain with G23 Titanium Threadless Labret, 35mm Gold Filled Cartilage Connector, Iridescent AB Helix Chain | Watermelon Sugar",
       "price": "30.00",
       "shipping_cents": 500,
       "config": 2,
@@ -817,7 +817,7 @@ window.MICKNACK_STRIPE_LINKS = {
     },
     "4640243591": {
       "url": "https://buy.stripe.com/eVqcMYarn2bh19jaNuaZi2C",
-      "name": "Bubbles Vertical Helix 18G Threadless Flatback | G23 ASTM F136 Titanium | 3mm & 4mm Clear AB CZ Dangle | 6mm or 8mm Post",
+      "name": "Vertical Helix Earring 18G Threadless Flatback, G23 ASTM F136 Titanium, 3mm and 4mm Clear AB CZ Dangle, 6mm or 8mm Post | Bubbles",
       "price": "25.00",
       "shipping_cents": 500,
       "config": 2,

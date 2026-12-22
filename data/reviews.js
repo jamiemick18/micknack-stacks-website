@@ -7,7 +7,7 @@
 // No names and no buyer photos: Etsy does not provide a name, and the photos
 // belong to the buyers who took them.
 //
-// Last read from Etsy: 2026-12-22T11:11:06.485Z
+// Last read from Etsy: 2026-12-22T18:57:56.123Z
 window.MICKNACK_REVIEWS = {
   "count": 16,
   "average": 4.94,
@@ -18,28 +18,28 @@ window.MICKNACK_REVIEWS = {
       "rating": 5,
       "text": "Loved so much I immediately placed another order ♥️",
       "listing_id": "4615185157",
-      "piece": "Pearly Palomino Clear AB Ear Chain",
+      "piece": "Clear AB Ear Chain, 40mm 18K Gold Plated Earring Connector, 6 Iridescent CZ Cartilage Chain, Ear Stack Jewelry",
       "date": "2026-12-18"
     },
     {
       "rating": 5,
       "text": "I absolutely love these chains! They were the perfect accessory to complete my earring curation. I trimmed one down to the size that I needed and the other one wrapped around my ear perfectly. I would definitely purchase from this shop again! The items came fast and are absolutely beautiful!",
       "listing_id": "4615185157",
-      "piece": "Pearly Palomino Clear AB Ear Chain",
+      "piece": "Clear AB Ear Chain, 40mm 18K Gold Plated Earring Connector, 6 Iridescent CZ Cartilage Chain, Ear Stack Jewelry",
       "date": "2026-12-18"
     },
     {
       "rating": 5,
       "text": "Love this tiny hoops for my piercings❣️",
       "listing_id": "4591313547",
-      "piece": "Everyday 18g G23 ASTM F136 Titanium Gold Clicker Hoop",
+      "piece": "Gold Titanium Clicker Hoop 18G, G23 ASTM F136 18K PVD Implant Grade Cartilage Ring, Helix Conch Lobe Hoop 5mm to 12mm",
       "date": "2026-12-12"
     },
     {
       "rating": 5,
       "text": "Beautiful color",
       "listing_id": "4579741852",
-      "piece": "SLIMED Green CZ Ear Chain",
+      "piece": "Green CZ Ear Chain, 40mm Apple Green Marquise Earring Connector, Cartilage Chain for Helix and Conch, Ear Stack Jewelry",
       "date": "2026-12-09"
     },
     {
@@ -60,14 +60,14 @@ window.MICKNACK_REVIEWS = {
       "rating": 5,
       "text": "Absolutely loved the items! Pieces were absolutely beautiful and as described. Will buy more pieces from the seller as the quality of the items is excellent. Fit is perfect and overall look, adorable!",
       "listing_id": "4615880970",
-      "piece": "Love Bug Threadless Flatback Earring",
+      "piece": "Heart Threadless Flatback Earring, Tiny Heart CZ Titanium Stud, Silver or 18K Gold Plated Cartilage Earring, Single",
       "date": "2026-11-22"
     },
     {
       "rating": 5,
       "text": "She is such an awesome person to work with! She customized the jewelry to a length that worked for me, and i got a freebie! My orders also vane quickly in the mail, and packaged with care!",
       "listing_id": "4566277207",
-      "piece": "Midnight Ember Black CZ Ear Chain",
+      "piece": "Black CZ Ear Chain, 32mm Gold Earring Connector, 4mm Black CZ Dangle Cartilage Chain, Edgy Ear Stack Jewelry",
       "date": "2026-11-07"
     },
     {
@@ -88,7 +88,7 @@ window.MICKNACK_REVIEWS = {
       "rating": 5,
       "text": "Love this piece I’m\nWearing another piece from the same company right now so I don’t have it in, but I love it and I’m definitely gonna be wearing it and ordering more from her store",
       "listing_id": "4579868601",
-      "piece": "Unicorn Chaos Labret to Earring Connector",
+      "piece": "Labret to Earring Connector Chain, ASTM F136 G23 Titanium Flatback, Iridescent AB Stone Gold Cartilage Ear Chain",
       "date": "2026-10-29"
     },
     {
@@ -102,7 +102,7 @@ window.MICKNACK_REVIEWS = {
       "rating": 5,
       "text": "Thanks for a great product",
       "listing_id": "4579868601",
-      "piece": "Unicorn Chaos Labret to Earring Connector",
+      "piece": "Labret to Earring Connector Chain, ASTM F136 G23 Titanium Flatback, Iridescent AB Stone Gold Cartilage Ear Chain",
       "date": "2026-10-22"
     },
     {

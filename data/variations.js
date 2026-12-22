@@ -10,40 +10,40 @@
 // case each size has its own count (see data/variant-stock.json). All options
 // of a piece share its price.
 //
-// Last read from Etsy: 2026-12-22T11:11:06.485Z
+// Last read from Etsy: 2026-12-22T18:57:56.123Z
 
 window.MICKNACK_VARIATIONS = {
-  // Everyday 18g G23 ASTM F136 Titanium Gold Clicker Hoop | 18K 
+  // Gold Titanium Clicker Hoop 18G, G23 ASTM F136 18K PVD Implan
   "4591313547": [{ name: "Hoop Diameter", options: ["5 mm", "6 mm", "7 mm", "8 mm", "10 mm", "11 mm", "12 mm"] }],
-  // Leaf Me Alone 18G Threadless Flatback Earring | Clear Marqui
+  // Gold Leaf Threadless Flatback Earring 18G, Clear Marquise CZ
   "4613750630": [{ name: "Post Length", options: ["8 mm", "6 mm"] }],
-  // Watermelon Sugar 35mm Pink Ear Chain | Gold Filled Chain | G
+  // Pink Ear Chain with G23 Titanium Threadless Labret, 35mm Gol
   "4638044833": [{ name: "Post Length", options: ["6 mm", "8 mm"] }],
-  // Snow Bunnies Gold Snowflake Threadless Flatback | Clear CZ G
+  // Gold Snowflake Threadless Flatback Earring, Clear CZ G23 AST
   "4628487769": [{ name: "Post Length", options: ["6 mm", "8 mm"] }],
-  // Cloud Candy 35mm Pink Corundum & Clear AB CZ Ear Chain | G23
+  // Pink Ear Chain with G23 Titanium Star Flatback, 35mm Pink Co
   "4633123478": [{ name: "Post Length", options: ["6 mm", "8 mm"] }],
-  // SLIMED Green CZ Ear Chain | 40mm Apple Green Marquise Cartil
+  // Green CZ Ear Chain, 40mm Apple Green Marquise Earring Connec
   "4579741852": [{ name: "Post Length", options: ["Chain Only"] }],
-  // Pawfect Silver Paw Threadless Flatback Earring | Clear CZ Pa
+  // Silver Paw Print Threadless Flatback Earring, Clear CZ Paw S
   "4628479771": [{ name: "Post Length", options: ["6 mm", "8 mm"] }],
-  // Unicorn Chaos Labret to Earring Connector | ASTM F136 G23 Ti
+  // Labret to Earring Connector Chain, ASTM F136 G23 Titanium Fl
   "4579868601": [{ name: "Post Length", options: ["6 mm", "8 mm"] }],
-  // Free Rein Horse 18G Threadless Flatback Earring | G23 ASTM F
+  // Gold Horse Threadless Flatback Earring 18G, G23 ASTM F136 Ti
   "4628507262": [{ name: "Post Length", options: ["6 mm", "8 mm"] }],
-  // Little Peak 18G Threadless Flatback Earring | Clear CZ Mount
+  // Gold Mountain Threadless Flatback Earring 18G, Clear CZ Moun
   "4628478494": [{ name: "Post Length", options: ["8 mm", "6 mm"] }],
-  // Little Peak 18G Threadless Flatback Earring | Clear CZ Mount
+  // Silver Mountain Threadless Flatback Earring 18G, Clear CZ Mo
   "4628472270": [{ name: "Post Length", options: ["8 mm", "6 mm"] }],
-  // Leaf Me Alone 18G Threadless Flatback Earring | Clear Marqui
+  // Silver Leaf Threadless Flatback Earring 18G, Clear Marquise 
   "4628462874": [{ name: "Post Length", options: ["8 mm", "6 mm"] }],
-  // Love Bug Threadless Flatback Earring | Tiny Heart CZ Titaniu
+  // Heart Threadless Flatback Earring, Tiny Heart CZ Titanium St
   "4615880970": [{ name: "Post Length", options: ["8 mm", "6 mm"] }, { name: "Primary color", options: ["Titanium Silver", "18K Gold Plated"] }],
-  // Checkered Black & Clear CZ Ear Chain | 30mm Gold Connector C
+  // Black and Clear CZ Ear Chain, 30mm Gold Connector Chain, AST
   "4584458361": [{ name: "Post Length", options: ["6 mm", "8 mm"] }],
-  // The Maddix, Pink Ear Chain with Titanium Labret | Corundum &
+  // Pink Ear Chain with Titanium Labret, Corundum and CZ Dangle 
   "4616052816": [{ name: "Post Length", options: ["6 mm", "8 mm"] }],
-  // The Aspyn, Purple Ear Chain with Titanium Labret | 31mm Viol
+  // Purple Ear Chain with Titanium Labret, 31mm Violet and Laven
   "4616034803": [{ name: "Post Length", options: ["6 mm", "8 mm"] }],
   // Polar Flare Threadless Flatback Earring | Tiny CZ Starburst 
   "4615880727": [{ name: "Post Length", options: ["8 mm", "6 mm"] }, { name: "Primary color", options: ["Titanium Silver", "18K Gold Plated"] }],
