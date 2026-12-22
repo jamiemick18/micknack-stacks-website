@@ -4,14 +4,6 @@
 window.MICKNACK_FAVORITES = {
  "events": [
   {
-   "id": "4596333038",
-   "title": "Golden Hour Ear Chain | Champagne & Clear CZ Earring Connector | Gold Cartilage Chain | Dainty Curated Ear Jewelry",
-   "image": "https://i.etsystatic.com/67609393/r/il/7af1d9/8685010060/il_fullxfull.8685010060_6un0.jpg",
-   "gained": 2,
-   "total": 30,
-   "at": "2026-11-22T10:54:58.062Z"
-  },
-  {
    "id": "4573616908",
    "title": "Little Orbit Threadless Flatback Earring | Gold Celestial Cartilage Stud | ASTM F136 G23 Implant Grade Titanium  | Dainty CZ Helix Jewelry",
    "image": "https://i.etsystatic.com/67609393/r/il/12b397/8558847219/il_fullxfull.8558847219_78so.jpg",
@@ -1066,7 +1058,39 @@ window.MICKNACK_FAVORITES = {
    "gained": 1,
    "total": 26,
    "at": "2026-12-21T21:32:56.267Z"
+  },
+  {
+   "id": "4615185157",
+   "title": "Pearly Palomino Clear AB Ear Chain | 40mm 18K Gold Plated Chain | 6 Iridescent CZ Earring Connector | Curated Ear Jewelry",
+   "image": "https://i.etsystatic.com/67609393/r/il/d8ede2/8840852328/il_fullxfull.8840852328_m53s.jpg",
+   "gained": 1,
+   "total": 6,
+   "at": "2026-12-22T11:11:06.485Z"
+  },
+  {
+   "id": "4640243591",
+   "title": "Bubbles Vertical Helix 18G Threadless Flatback | G23 ASTM F136 Titanium | 3mm & 4mm Clear AB CZ Dangle | 6mm or 8mm Post",
+   "image": "https://i.etsystatic.com/67609393/r/il/e2f2c5/9040227218/il_fullxfull.9040227218_h78d.jpg",
+   "gained": 1,
+   "total": 4,
+   "at": "2026-12-22T11:11:06.485Z"
+  },
+  {
+   "id": "4579868601",
+   "title": "Unicorn Chaos Labret to Earring Connector | ASTM F136 G23 Titanium Flatback | AB Stone Ear Chain | Gold Cartilage Connecto",
+   "image": "https://i.etsystatic.com/67609393/r/il/8841bd/8557802610/il_fullxfull.8557802610_oea8.jpg",
+   "gained": 1,
+   "total": 31,
+   "at": "2026-12-22T11:11:06.485Z"
+  },
+  {
+   "id": "4576033359",
+   "title": "Lilac Drop Ear Chain | 30mm Gold Connector Chain | 4mm Amethyst CZ Dangles | Dainty Draped Ear Stack Jewelry",
+   "image": "https://i.etsystatic.com/67609393/r/il/3f3f24/8577000729/il_fullxfull.8577000729_f2zn.jpg",
+   "gained": 1,
+   "total": 11,
+   "at": "2026-12-22T11:11:06.485Z"
   }
  ],
- "updated_at": "2026-12-22T03:09:02.603Z"
+ "updated_at": "2026-12-22T11:11:06.485Z"
 };
