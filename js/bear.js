@@ -68,10 +68,31 @@
     return out.canvas.toDataURL();
   }
 
+  function flannel() {
+    return layer("flannel", function (x, rnd) {
+      var shirt = function (c) { c.moveTo(8, 120); c.quadraticCurveTo(18, 103, 40, 101); c.quadraticCurveTo(60, 116, 80, 101); c.quadraticCurveTo(102, 103, 112, 120); c.closePath(); };
+      solid(x, shirt, "#8f1420");
+      x.save(); x.beginPath(); shirt(x); x.clip();
+      for (var i = 6; i < 116; i += 11) { x.fillStyle = "rgba(12,8,10,.5)"; x.fillRect(i, 96, 5, 28); x.fillStyle = "rgba(255,226,200,.35)"; x.fillRect(i + 7.5, 96, 0.8, 28); }
+      for (var j = 101; j < 122; j += 9) { x.fillStyle = "rgba(12,8,10,.5)"; x.fillRect(0, j, 120, 4); x.fillStyle = "rgba(255,226,200,.3)"; x.fillRect(0, j + 6, 120, 0.8); }
+      x.restore();
+      grain(x, rnd, shirt, [8, 100, 104, 20], 1400, ["rgba(255,255,255,.13)", "rgba(0,0,0,.22)"], 1, 0.3, 0.8);
+      [[9, 40, 1], [111, 80, -1]].forEach(function (side) {
+        var vest = function (c) { c.moveTo(side[0], 120); c.quadraticCurveTo(side[0] + side[2] * 9, 104, side[1] - side[2] * 6, 103); c.lineTo(side[1] + side[2] * 6, 120); c.closePath(); };
+        solid(x, vest, ramp(x, 0, 102, 0, 120, ["#2f6f8f", "#163a4f"]));
+        x.strokeStyle = "rgba(0,0,0,.35)"; x.lineWidth = 0.9;
+        [110, 116].forEach(function (q) { x.beginPath(); x.moveTo(Math.min(side[0], side[1]), q); x.quadraticCurveTo(60 - side[2] * 34, q - 3, side[1] + side[2] * 8, q); x.stroke(); });
+      });
+      [[40, 101, 50, 113, 58, 110], [80, 101, 70, 113, 62, 110]].forEach(function (c) {
+        solid(x, function (k) { k.moveTo(c[0], c[1]); k.lineTo(c[2], c[3]); k.lineTo(c[4], c[5]); k.closePath(); }, ramp(x, c[0], 101, c[4], 113, ["#b81f2c", "#6d0c15"]));
+      });
+    });
+  }
+
   function face() {
     coat = coat || paintCoat();
     return '<svg viewBox="-6 -14 132 134" role="img" aria-label="Walter the grizzly bear"><g class="bw-bear">' +
-      '<image href="' + coat + '" width="120" height="120"/>' +
+      '<image href="' + coat + '" width="120" height="120"/>' + flannel() +
       [43, 77].map(function (x) {
         return '<g><ellipse cx="' + x + '" cy="58.5" rx="3.7" ry="2.8" fill="#0d0603"/><circle cx="' + x + '" cy="58.6" r="2.2" fill="#3d1d0b"/>' +
           '<circle cx="' + x + '" cy="58.6" r="1.2" fill="#050201"/><circle cx="' + (x + 1.1) + '" cy="57.4" r=".7" fill="#fff" opacity=".9"/>' +
@@ -550,36 +571,36 @@
 
   // Walter's own sayings, one a day.
   var SAYINGS = [
-      "A small shop grows like a good trail gets built: one shovelful at a time.",
-      "Finish one piece today. Finished beats perfect sitting on the bench.",
-      "Look where you want to ride, not at the rock you are afraid of.",
-      "Every regular customer was once a stranger you treated well.",
-      "Your hands learn by doing. The tenth ring will thank the first nine.",
-      "Show the work. People love to buy from someone they watched make it.",
-      "Slow is smooth, and smooth is fast. That goes for torches and switchbacks.",
-      "One honest post beats a week of waiting for the perfect one.",
-      "A quiet sales day is still a good day to make something worth selling.",
-      "Price your work like your time matters, because it does.",
-      "First chair goes to the one who got up. Start before you feel ready.",
-      "Ask a buyer what they loved, then make more of that.",
-      "You don’t climb the whole mountain at once. Pick the next switchback.",
-      "A mistake in wax costs almost nothing. Experiment while it is cheap.",
-      "Thank every order like it is your first one.",
-      "Consistency is the four-wheel drive of a small business.",
-      "Comparison is a poor map. Check your own trail from last month.",
-      "Rest is part of the build. Go outside and come back with ideas.",
-      "Your story is the one thing a big factory cannot copy.",
-      "Keep the campfire fed: a little marketing every day, not a bonfire once a month.",
-      "When you stall, kick it over again. Plenty of good rides start on the third try.",
-      "Take the photo while the light is good. The inbox will wait.",
-      "Make it well, pack it kindly, and send it with a note.",
-      "Small and steady still crosses the whole county.",
-      "Nobody can buy what they have not seen. Put it where they can find it.",
-      "Write it down when it is a spark. Ideas wander off like camp socks.",
-      "Proud of you for showing up. That is the hard part, kiddo.",
-      "Tune one thing at a time, then take it for a spin.",
-      "Good work carries. Let happy people tell their friends.",
-      "Count the wins too, not just the to-do list."
+      "Oh, you betcha you can. Start with one ring, bud.",
+      "Send it, eh? A posted photo beats a perfect one in your camera roll.",
+      "Fresh powder and fresh ideas: get on ’em early.",
+      "Finish one piece today. That’s a clean run, my dude.",
+      "Look where you wanna ride, not at the tree. Same goes for goals, eh.",
+      "Every regular was a stranger you treated real nice.",
+      "Your hands learn by doing. Tenth ring’s gonna be sick.",
+      "Show the work, bud. Folks love buying from someone they watched make it.",
+      "Slow is smooth and smooth is fast. Goes double with a torch, for sure.",
+      "Quiet sales day? No biggie. Wax up and make somethin’ good.",
+      "Price it like your time matters, ’cause it sure does.",
+      "First chair goes to whoever got up. Let’s go, eh.",
+      "Ask a buyer what they loved, then make more of that. Easy peasy.",
+      "Ya don’t hike the whole mountain in one step. Next switchback, bud.",
+      "Wiped out on a wax carve? Brush off the snow and go again.",
+      "Thank every order like it’s your first. That’s just good manners up here.",
+      "Consistency is four-wheel drive for a small shop, oh yah.",
+      "Don’t eyeball the other guy’s run. Ride your own line.",
+      "Rest day counts. Get outside and bring an idea home.",
+      "No factory’s got your story, bud. Tell it.",
+      "Little marketing every day keeps the campfire goin’.",
+      "Stalled out? Kick it over again. Third try rips.",
+      "Grab the photo while the light’s good. Inbox can chill.",
+      "Make it good, pack it nice, toss in a note. You betcha.",
+      "Small and steady still gets ya across the county.",
+      "Nobody buys what they can’t find. Get it out there, eh.",
+      "Jot that idea down before it wanders off like a camp sock.",
+      "Proud of ya for showin’ up. That’s the gnarly part.",
+      "Tune one thing, take it for a rip, then tune the next.",
+      "Count the wins, bud. You stacked more than you think."
   ];
 
   var IDEAS = ["I\u2019m carving wax ring designs", "What should I do first today?", "Help me write a post", "How do I get more sales?"];
@@ -594,12 +615,12 @@
   window.Bear = function (host, ask) {
     host.className = "bear";
     host.innerHTML =
-      '<div class="bear-head">' + face() + '<div><b>Walter</b><span class="bear-date"></span><p class="bear-tip">Waking up\u2026</p></div></div>' +
+      '<div class="bear-head">' + face() + '<div><b>Walter</b><span class="bear-date"></span><p class="bear-tip">Wakin\u2019 up, bud\u2026</p></div></div>' +
       '<p class="bear-saying"></p>' +
       '<p class="bear-focus" hidden></p>' +
       '<div class="bear-chat" aria-live="polite"></div>' +
       '<div class="bear-ideas"></div>' +
-      '<form class="bear-form"><textarea rows="2" maxlength="1200" aria-label="Talk to Walter" placeholder="What are you working on today?"></textarea><button type="submit">Send</button></form>' +
+      '<form class="bear-form"><textarea rows="2" maxlength="1200" aria-label="Talk to Walter" placeholder="Whatcha workin\u2019 on today, eh?"></textarea><button type="submit">Send</button></form>' +
       '<p class="bear-small"><button type="button" class="bear-forget">Start a fresh chat</button></p>' +
       '<h3>What people are saying</h3><div class="bear-said"></div>';
     var q = function (s) { return host.querySelector(s); };
@@ -621,11 +642,11 @@
       state = d;
       dress(d.focus);
       q(".bear-date").textContent = d.today;
-      q(".bear-tip").textContent = d.tip || "Tell me what you are making and I will keep you company.";
+      q(".bear-tip").textContent = d.tip || "Whatcha makin\u2019 today, bud? I\u2019ll ride along, eh.";
       var f = q(".bear-focus");
       f.hidden = !d.focus;
       f.textContent = "Today: " + d.focus;
-      box.placeholder = d.focus ? "Tell Walter how it is going\u2026" : "What are you working on today?";
+      box.placeholder = d.focus ? "How\u2019s it goin\u2019, bud?" : "Whatcha workin\u2019 on today, eh?";
       log.textContent = "";
       d.chat.forEach(function (m) { log.appendChild(el("p", m.role === "user" ? "me" : "her", m.content)); });
       log.scrollTop = log.scrollHeight;
@@ -671,7 +692,7 @@
       var waiting = null;
       if (text) {
         log.appendChild(el("p", "me", text));
-        waiting = log.appendChild(el("p", "her", "Walter is thinking\u2026"));
+        waiting = log.appendChild(el("p", "her", "Hang tight, bud, I\u2019m thinkin\u2019\u2026"));
         log.scrollTop = log.scrollHeight;
       }
       ask(extra).then(paint).catch(function (err) {
