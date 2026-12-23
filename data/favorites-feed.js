@@ -1090,7 +1090,15 @@ window.MICKNACK_FAVORITES = {
    "gained": 1,
    "total": 2,
    "at": "2026-12-22T23:46:36.246Z"
+  },
+  {
+   "id": "4579868601",
+   "title": "Labret to Earring Connector Chain, ASTM F136 G23 Titanium Flatback, Iridescent AB Stone Gold Cartilage Ear Chain | Unicorn Chaos",
+   "image": "https://i.etsystatic.com/67609393/r/il/8841bd/8557802610/il_fullxfull.8557802610_oea8.jpg",
+   "gained": 1,
+   "total": 32,
+   "at": "2026-12-23T05:24:58.724Z"
   }
  ],
- "updated_at": "2026-12-22T23:46:36.246Z"
+ "updated_at": "2026-12-23T05:24:58.724Z"
 };

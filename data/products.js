@@ -2,7 +2,7 @@
 window.MICKNACK_PRODUCTS = {
   "shop_name": "MicknackStacks",
   "shop_url": "https://www.etsy.com/shop/MicknackStacks",
-  "synced_at": "2026-12-22T23:46:36.246Z",
+  "synced_at": "2026-12-23T05:24:58.724Z",
   "listings": [
     {
       "listing_id": "4575212975",
@@ -441,7 +441,7 @@ window.MICKNACK_PRODUCTS = {
       "quantity": 1,
       "created": "2026-09-21T19:48:13.000Z",
       "views": 244,
-      "num_favorers": 31,
+      "num_favorers": 32,
       "etsy_active": true,
       "added_at": "2026-09-30T19:35:47.289Z"
     },
@@ -2215,7 +2215,7 @@ window.MICKNACK_PRODUCTS = {
       "num_favorers": 2,
       "etsy_active": false,
       "added_at": "2026-09-30T19:35:47.289Z",
-      "etsy_state": "inactive",
+      "etsy_state": "gone",
       "left_etsy_at": "2026-12-18T20:59:44.223Z"
     },
     {
@@ -2359,7 +2359,7 @@ window.MICKNACK_PRODUCTS = {
       "num_favorers": 9,
       "etsy_active": false,
       "added_at": "2026-09-30T19:35:47.289Z",
-      "etsy_state": "inactive",
+      "etsy_state": "gone",
       "left_etsy_at": "2026-11-09T07:46:05.251Z"
     },
     {
@@ -2570,7 +2570,7 @@ window.MICKNACK_PRODUCTS = {
       "num_favorers": 1,
       "etsy_active": false,
       "added_at": "2026-09-30T19:35:47.289Z",
-      "etsy_state": "inactive",
+      "etsy_state": "gone",
       "left_etsy_at": "2026-10-29T19:51:07.524Z"
     },
     {
