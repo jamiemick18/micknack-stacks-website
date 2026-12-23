@@ -310,6 +310,132 @@
     x.strokeStyle = "rgba(255,255,255,.5)"; x.lineWidth = 0.8; x.beginPath(); lens(x); x.stroke();
   }
 
+  // Sporty headwear for ordinary days.
+  function shell(x, rnd, path, colours, box4) {
+    solid(x, path, ramp(x, 30, -6, 92, 32, colours));
+    grain(x, rnd, path, box4, 260, ["rgba(255,255,255,.16)", "rgba(0,0,0,.2)"], 0.6, 0.5);
+  }
+  function gloss(x, a, b, c, d, e, f) {
+    x.strokeStyle = "rgba(255,255,255,.6)"; x.lineWidth = 2.2; x.beginPath(); x.moveTo(a, b); x.quadraticCurveTo(c, d, e, f); x.stroke();
+  }
+  HATS.mtb = function (x, rnd) {
+    var dome = function (c) { c.moveTo(29, 29); c.bezierCurveTo(27, 2, 45, -8, 62, -7); c.bezierCurveTo(82, -6, 94, 8, 92, 29); c.quadraticCurveTo(60, 20, 29, 29); };
+    shell(x, rnd, dome, ["#ff8a3d", "#e0461a", "#8e250a"], [28, -9, 66, 40]);
+    [[40, 8, -0.7], [50, 1, -0.3], [61, -1, 0], [72, 1, 0.3], [82, 8, 0.7]].forEach(function (v) {
+      x.fillStyle = "#160c08"; x.beginPath(); x.ellipse(v[0], v[1] + 4, 2.3, 8, v[2], 0, 7); x.fill();
+    });
+    solid(x, function (c) { c.moveTo(30, 22); c.quadraticCurveTo(60, 8, 91, 22); c.quadraticCurveTo(60, 18, 30, 28); c.closePath(); }, ramp(x, 30, 12, 30, 28, ["#4a4f5a", "#14161b"]));
+    gloss(x, 36, 8, 45, -4, 60, -5);
+  };
+  HATS.moto = function (x, rnd) {
+    var dome = function (c) { c.moveTo(24, 36); c.bezierCurveTo(18, 2, 40, -10, 60, -10); c.bezierCurveTo(82, -10, 102, 2, 96, 36); c.lineTo(88, 30); c.quadraticCurveTo(60, 18, 32, 30); c.closePath(); };
+    shell(x, rnd, dome, ["#f4f6fa", "#2a5fd0", "#10225c"], [20, -11, 82, 48]);
+    solid(x, function (c) { c.moveTo(52, -10); c.lineTo(68, -10); c.lineTo(64, 18); c.lineTo(56, 18); c.closePath(); }, ramp(x, 52, 0, 68, 0, ["#a10d1c", "#ff4a55", "#a10d1c"]));
+    var peak = function (c) { c.moveTo(27, 24); c.quadraticCurveTo(60, -2, 93, 24); c.lineTo(99, 17); c.quadraticCurveTo(60, -20, 21, 17); c.closePath(); };
+    shell(x, rnd, peak, ["#2b2f38", "#0d0f14"], [20, -14, 80, 40]);
+    gloss(x, 30, 16, 60, -8, 90, 16);
+    [29, 91].forEach(function (m) { x.fillStyle = ball(x, m, 27, 2.6, ["#f4f6fa", "#6e737d"]); x.beginPath(); x.arc(m, 27, 2.4, 0, 7); x.fill(); });
+  };
+  HATS.snow = function (x, rnd) {
+    var dome = function (c) { c.moveTo(27, 34); c.bezierCurveTo(23, 2, 42, -8, 60, -8); c.bezierCurveTo(78, -8, 97, 2, 93, 34); c.quadraticCurveTo(84, 26, 82, 22); c.quadraticCurveTo(60, 15, 38, 22); c.quadraticCurveTo(36, 26, 27, 34); };
+    shell(x, rnd, dome, ["#7d8696", "#323845", "#12151c"], [24, -9, 72, 44]);
+    for (var i = 0; i < 5; i++) { x.fillStyle = "#0a0b0f"; x.beginPath(); x.roundRect(45 + i * 6.4, 0 + Math.abs(i - 2), 3.4, 9, 1.6); x.fill(); }
+    x.strokeStyle = "#35c9e0"; x.lineWidth = 2.4; x.beginPath(); x.moveTo(32, 19); x.quadraticCurveTo(60, 8, 88, 19); x.stroke();
+    gloss(x, 34, 12, 42, -5, 60, -5);
+  };
+  HATS.cap = function (x, rnd) {
+    var mesh = function (c) { c.moveTo(34, 27); c.bezierCurveTo(33, 2, 48, -5, 60, -5); c.bezierCurveTo(74, -5, 87, 2, 86, 27); c.closePath(); };
+    solid(x, mesh, ramp(x, 34, 0, 86, 27, ["#4c5560", "#23282f"]));
+    grain(x, rnd, mesh, [33, -5, 54, 33], 900, ["rgba(0,0,0,.55)", "rgba(255,255,255,.18)"], 1.2, 0.4, 0.8);
+    var front = function (c) { c.moveTo(45, 27); c.bezierCurveTo(43, 2, 52, -4, 60, -4); c.bezierCurveTo(68, -4, 77, 2, 75, 27); c.closePath(); };
+    solid(x, front, ramp(x, 45, 0, 75, 0, ["#cdb48a", "#f2e2c0", "#b99c6e"]));
+    // a mountain patch
+    x.fillStyle = "#2e5c46"; x.beginPath(); x.moveTo(49, 20); x.lineTo(56, 8); x.lineTo(60, 14); x.lineTo(64, 6); x.lineTo(71, 20); x.fill();
+    x.fillStyle = "#fff"; x.beginPath(); x.moveTo(64, 6); x.lineTo(66.5, 11); x.lineTo(61.8, 10.5); x.fill();
+    var bill = function (c) { c.moveTo(31, 27); c.quadraticCurveTo(60, 17, 89, 27); c.quadraticCurveTo(60, 38, 31, 27); };
+    shell(x, rnd, bill, ["#c2661f", "#7a3a0d"], [30, 20, 60, 18]);
+  };
+
+  // What is beside him on a day with nothing set: the things Jamie loves.
+  function tyre(x, cx, cy, r, knobby) {
+    x.strokeStyle = "#0e0e11"; x.lineWidth = r * 0.34; x.beginPath(); x.arc(cx, cy, r, 0, 7); x.stroke();
+    if (knobby) { x.strokeStyle = "#2b2b31"; x.lineWidth = 1.2; for (var i = 0; i < 18; i++) { var a = i / 18 * 6.283; x.beginPath(); x.moveTo(cx + Math.cos(a) * r, cy + Math.sin(a) * r); x.lineTo(cx + Math.cos(a) * r * 1.25, cy + Math.sin(a) * r * 1.25); x.stroke(); } }
+    x.fillStyle = ball(x, cx, cy, r * 0.6, ["#f4f6fa", "#868c97", "#33363d"]); x.beginPath(); x.arc(cx, cy, r * (knobby ? 0.22 : 0.6), 0, 7); x.fill();
+    x.strokeStyle = "#b9bec8"; x.lineWidth = 0.4;
+    for (var j = 0; j < 8; j++) { var b = j / 8 * 6.283; x.beginPath(); x.moveTo(cx, cy); x.lineTo(cx + Math.cos(b) * r * 0.82, cy + Math.sin(b) * r * 0.82); x.stroke(); }
+  }
+  function tube(x, points, colours, width) {
+    x.save(); x.shadowColor = "rgba(0,0,0,.5)"; x.shadowBlur = 5; x.shadowOffsetY = 2;
+    x.strokeStyle = ramp(x, points[0][0], points[0][1] - 4, points[0][0], points[0][1] + 5, colours); x.lineWidth = width; x.lineJoin = "round";
+    x.beginPath(); points.forEach(function (p, i) { x[i ? "lineTo" : "moveTo"](p[0], p[1]); }); x.stroke(); x.restore();
+  }
+  function poly(points) { return function (c) { points.forEach(function (p, i) { c[i ? "lineTo" : "moveTo"](p[0], p[1]); }); c.closePath(); }; }
+  var TOYS = {
+    mtb: function (x) {
+      tyre(x, 80, 108, 9, true); tyre(x, 112, 108, 9, true);
+      tube(x, [[80, 108], [93, 108], [88, 95], [104, 95], [93, 108]], ["#6ff0d0", "#12997c"], 2.6);
+      tube(x, [[88, 95], [80, 108]], ["#6ff0d0", "#12997c"], 2);
+      tube(x, [[112, 108], [103, 90], [108, 88]], ["#f4f6fa", "#777d88"], 2.4);
+      tube(x, [[84, 92], [92, 92]], ["#444", "#0c0c0f"], 3); tube(x, [[88, 93], [89, 97]], ["#ccc", "#555"], 1.6);
+      x.fillStyle = "#1a1a20"; x.beginPath(); x.arc(93, 108, 3, 0, 7); x.fill();
+    },
+    moto: function (x, rnd) {
+      tyre(x, 81, 109, 9, true); tyre(x, 114, 109, 9, true);
+      tube(x, [[81, 109], [94, 104], [103, 108]], ["#999", "#333"], 3);
+      tube(x, [[114, 109], [105, 90], [103, 86]], ["#f4f6fa", "#6e737d"], 2.8);
+      var body = poly([[76, 92], [92, 94], [99, 91], [108, 93], [104, 103], [92, 106], [88, 99]]);
+      shell(x, rnd, body, ["#ffe14d", "#f08a00", "#9a4a00"], [76, 90, 33, 17]);
+      solid(x, poly([[84, 92], [99, 90], [98, 94], [86, 95]]), "#15151a");
+      solid(x, poly([[105, 94], [120, 96], [118, 98], [105, 98]]), ramp(x, 105, 94, 105, 98, ["#ffd84d", "#c96a00"]));
+      tube(x, [[101, 87], [108, 84]], ["#555", "#111"], 2.4);
+      solid(x, box(93, 101, 11, 7, 3), ramp(x, 93, 101, 93, 108, ["#c9ccd4", "#474b54"]));
+    },
+    corvette: function (x, rnd) {
+      var body = function (c) { c.moveTo(70, 110); c.quadraticCurveTo(70, 103, 78, 101); c.lineTo(91, 99); c.quadraticCurveTo(98, 90, 108, 91); c.lineTo(117, 98); c.quadraticCurveTo(126, 99, 126, 105); c.lineTo(125, 111); c.lineTo(72, 112); c.closePath(); };
+      solid(x, body, ramp(x, 0, 90, 0, 113, ["#ff6a6a", "#d60b1c", "#6d0009"]));
+      solid(x, poly([[94, 99], [100, 93], [108, 93], [114, 99]]), ramp(x, 94, 92, 114, 100, ["#bfe6ff", "#1d3a55"]));
+      x.strokeStyle = "rgba(60,0,0,.7)"; x.lineWidth = 1; x.beginPath(); x.moveTo(84, 107); x.quadraticCurveTo(102, 103, 122, 104); x.stroke();
+      gloss(x, 76, 103, 92, 100, 122, 101);
+      solid(x, box(71, 104, 6, 2.4, 1), "#fff3b0"); solid(x, box(121, 101.5, 5, 2.4, 1), "#ff9a3d");
+      tyre(x, 83, 112, 6.5); tyre(x, 114, 112, 6.5);
+    },
+    jeep: function (x, rnd) {
+      var body = poly([[76, 108], [76, 98], [88, 97], [92, 85], [118, 85], [121, 97], [122, 108]]);
+      solid(x, body, ramp(x, 0, 85, 0, 108, ["#8fae6a", "#55733a", "#2d401e"]));
+      grain(x, rnd, body, [76, 85, 46, 24], 200, ["rgba(120,90,50,.45)"], 0.8, 0.8);
+      solid(x, poly([[91, 96], [94, 88], [104, 88], [104, 96]]), ramp(x, 91, 88, 104, 96, ["#bfe6ff", "#1d3a55"]));
+      solid(x, poly([[107, 88], [116, 88], [118, 96], [107, 96]]), ramp(x, 107, 88, 118, 96, ["#bfe6ff", "#1d3a55"]));
+      tube(x, [[92, 82], [119, 82]], ["#555", "#111"], 1.6); solid(x, box(95, 79, 20, 3, 1), "#1b1b1f");
+      for (var i = 0; i < 4; i++) solid(x, box(97 + i * 4.5, 79.6, 2.6, 1.8, 0.5), "#fff6c2");
+      solid(x, box(73, 103, 7, 4, 1), "#22242a");
+      tyre(x, 86, 110, 8.5, true); tyre(x, 113, 110, 8.5, true);
+    },
+    board: function (x, rnd) {
+      x.save(); x.translate(108, 100); x.rotate(0.3);
+      var deck = box(-8, -27, 16, 50, 8);
+      solid(x, deck, ramp(x, -8, -27, 8, 23, ["#35f0e0", "#4a6bff", "#d63ad8"]));
+      x.save(); x.beginPath(); deck(x); x.clip();
+      x.fillStyle = "#fff"; x.beginPath(); x.moveTo(-9, 4); x.lineTo(-2, -9); x.lineTo(1, -3); x.lineTo(4, -8); x.lineTo(9, 4); x.fill(); x.restore();
+      [-15, 7].forEach(function (m) { solid(x, box(-9, m, 18, 7, 2), ramp(x, -9, m, -9, m + 7, ["#444a55", "#0e1014"])); solid(x, box(-5, m + 2.4, 10, 2.2, 1), "#c9ccd4"); });
+      gloss(x, -5, -20, -7, -2, -5, 16);
+      x.restore();
+    },
+    camp: function (x, rnd) {
+      var tent = poly([[72, 116], [91, 90], [110, 116]]);
+      solid(x, tent, ramp(x, 72, 90, 110, 116, ["#ffb347", "#e06a14", "#8a3a06"]));
+      solid(x, poly([[83, 116], [91, 99], [99, 116]]), "#2a1408");
+      tube(x, [[91, 90], [91, 99]], ["#5a2a08", "#3a1a04"], 0.8);
+      grain(x, rnd, tent, [72, 90, 38, 26], 200, ["rgba(0,0,0,.18)", "rgba(255,255,255,.2)"], 3, 0.3, 1);
+      var boot = function (c) { c.moveTo(108, 95); c.lineTo(117, 95); c.lineTo(117, 105); c.quadraticCurveTo(126, 107, 126, 114); c.lineTo(108, 114); c.closePath(); };
+      shell(x, rnd, boot, ["#b9824a", "#7a4a20", "#452608"], [108, 95, 18, 19]);
+      solid(x, box(107, 113, 20, 4, 1.5), "#1d1a18");
+      x.strokeStyle = "#e8452f"; x.lineWidth = 0.9; [98, 101.500, 105].forEach(function (m) { x.beginPath(); x.moveTo(109, m); x.lineTo(115, m + 2.500); x.moveTo(115, m); x.lineTo(109, m + 2.500); x.stroke(); });
+    }
+  };
+  function toy(name) {
+    return '<g transform="translate(108 118) scale(1.25) translate(-108 -118)">' + moving(name === "board" || name === "camp" ? "" : "bw-bob", "toy-" + name, TOYS[name]) + "</g>";
+  }
+
   function season(now) {
     var md = (now.getMonth() + 1) * 100 + now.getDate();
     function drift(mark, colour, spots) {
@@ -319,17 +445,20 @@
           : "<circle " + at + ' cx="' + p + '" cy="0" r="' + (1 + (i % 3) * 0.5) + '" opacity=".85" filter="blur(.6px)"/>';
       }).join("");
     }
+    var day = Math.floor(now.getTime() / 864e5);
+    function pick(list) { return list[day % list.length]; }
+    var cold = ["snow", "beanie"], warm = ["mtb", "moto", "cap", "straw"];
     if (md >= 1227 || md <= 102) return { shades: "newyear", hat: hat("party"), air: drift("\u2726", "#ffd27a") };
     if (md >= 1201) return { shades: "christmas", hat: hat("santa"), air: drift("", "#eef5ff") };
     if (md >= 201 && md <= 214) return { shades: "valentine", hat: hat("flowers"), air: drift("\u2665", "#ff6fa5") };
     if (md >= 314 && md <= 317) return { shades: "stpatrick", hat: hat("flowers"), air: drift("\u2618", "#6fcf7c") };
     if (md >= 701 && md <= 704) return { shades: "july", hat: hat("straw"), air: drift("\u2605", "#ff6f6f") };
     if (md >= 1001 && md <= 1031) return { shades: "halloween", hat: hat("witch"), air: drift("", "#ff8a2b", [4, 110]) };
-    if (md >= 1101 && md <= 1130) return { shades: "autumn", hat: hat("beanie"), air: drift("\u2767", "#e08a3c") };
-    if (md >= 103 && md <= 319) return { shades: "winter", hat: hat("beanie"), air: drift("", "#eef5ff") };
-    if (md <= 620) return { shades: "spring", hat: hat("flowers"), air: drift("\u273f", "#ffc3da", [4, 110]) };
-    if (md <= 922) return { shades: "summer", hat: hat("straw"), air: "" };
-    return { shades: "autumn", hat: "", air: drift("\u2767", "#e08a3c") };
+    if (md >= 1120 && md <= 1130) return { shades: "autumn", hat: hat("beanie"), air: drift("\u2767", "#e08a3c") };
+    if (md >= 103 && md <= 319) return { shades: "winter", hat: hat(pick(cold)), air: drift("", "#eef5ff"), winter: true };
+    if (md <= 620) return { shades: "spring", hat: hat(pick(warm)), air: drift("\u273f", "#ffc3da", [4, 110]) };
+    if (md <= 922) return { shades: "summer", hat: hat(pick(warm)), air: "" };
+    return { shades: "autumn", hat: hat(pick(warm)), air: drift("\u2767", "#e08a3c") };
   }
 
   // What he is busy with, from what Jamie says today is about.
@@ -391,6 +520,12 @@
         x.fillStyle = "rgba(255,255,255,.28)"; x.beginPath(); x.moveTo(97, 90); x.lineTo(110, 90); x.lineTo(97, 112); x.fill();
       }) + '<text class="bw-rise" x="101" y="85" font-size="12" fill="#ff4f8f">\u2665</text>';
     }],
+    [/dirt ?bik|moto/i, function () { return toy("moto"); }],
+    [/\bbik|mtb|trail ride/i, function () { return toy("mtb"); }],
+    [/snowboard|\bpowder\b|slopes/i, function () { return toy("board"); }],
+    [/corvette|\bvette\b|\bcars?\b/i, function () { return toy("corvette"); }],
+    [/off-?road|jeep|4x4|overland/i, function () { return toy("jeep"); }],
+    [/hik|camp|outdoor|adventur/i, function () { return toy("camp"); }],
     [/design|sketch|draw|idea|plan/i, function () {
       return layer("pad", function (x, rnd) {
         var page = box(83, 90, 30, 28, 2);
@@ -405,20 +540,47 @@
       });
     }]
   ];
-  function mug() {
-    return layer("mug", function (x, rnd) {
-      x.strokeStyle = ramp(x, 108, 100, 120, 114, ["#ffc3da", "#a93d68"]); x.lineWidth = 3.6; x.beginPath(); x.arc(108, 107, 7, -1.4, 1.4); x.stroke();
-      var body = function (c) { c.moveTo(87, 97); c.lineTo(110, 97); c.quadraticCurveTo(110, 119, 103, 118); c.lineTo(94, 118); c.quadraticCurveTo(87, 119, 87, 97); };
-      solid(x, body, ramp(x, 87, 0, 110, 0, ["#a93d68", "#ffb3d0", "#e0679a", "#8c2f55"]));
-      grain(x, rnd, body, [87, 97, 23, 22], 120, ["rgba(255,255,255,.5)"], 0.4, 0.6);
-      x.fillStyle = "#f7d9e5"; x.beginPath(); x.ellipse(98.5, 97, 11.5, 3.4, 0, 0, 7); x.fill();
-      x.fillStyle = ball(x, 98.5, 97, 10, ["#9a5a2c", "#4a2410"]); x.beginPath(); x.ellipse(98.5, 97.3, 10, 2.6, 0, 0, 7); x.fill();
-    }) + '<path class="bw-steam" d="M95 92q-5-6 0-12M102 92q-5-6 0-12" fill="none" stroke="#e8e8ee" stroke-width="2" stroke-linecap="round" filter="blur(1.2px)"/>';
-  }
-  function prop(focus) {
+  function prop(focus, now) {
     for (var i = 0; i < PROPS.length; i++) if (PROPS[i][0].test(focus || "")) return PROPS[i][1]();
-    return mug();
+    // December counts as snow season for what is beside him.
+    var month = now.getMonth() + 1, day = Math.floor(now.getTime() / 864e5);
+    var list = month === 12 || month <= 3 ? ["board", "jeep", "corvette", "board", "camp"] : ["mtb", "moto", "jeep", "corvette", "camp"];
+    return toy(list[day % list.length]);
   }
+
+  // Walter's own sayings, one a day.
+  var SAYINGS = [
+      "A small shop grows like a good trail gets built: one shovelful at a time.",
+      "Finish one piece today. Finished beats perfect sitting on the bench.",
+      "Look where you want to ride, not at the rock you are afraid of.",
+      "Every regular customer was once a stranger you treated well.",
+      "Your hands learn by doing. The tenth ring will thank the first nine.",
+      "Show the work. People love to buy from someone they watched make it.",
+      "Slow is smooth, and smooth is fast. That goes for torches and switchbacks.",
+      "One honest post beats a week of waiting for the perfect one.",
+      "A quiet sales day is still a good day to make something worth selling.",
+      "Price your work like your time matters, because it does.",
+      "First chair goes to the one who got up. Start before you feel ready.",
+      "Ask a buyer what they loved, then make more of that.",
+      "You don’t climb the whole mountain at once. Pick the next switchback.",
+      "A mistake in wax costs almost nothing. Experiment while it is cheap.",
+      "Thank every order like it is your first one.",
+      "Consistency is the four-wheel drive of a small business.",
+      "Comparison is a poor map. Check your own trail from last month.",
+      "Rest is part of the build. Go outside and come back with ideas.",
+      "Your story is the one thing a big factory cannot copy.",
+      "Keep the campfire fed: a little marketing every day, not a bonfire once a month.",
+      "When you stall, kick it over again. Plenty of good rides start on the third try.",
+      "Take the photo while the light is good. The inbox will wait.",
+      "Make it well, pack it kindly, and send it with a note.",
+      "Small and steady still crosses the whole county.",
+      "Nobody can buy what they have not seen. Put it where they can find it.",
+      "Write it down when it is a spark. Ideas wander off like camp socks.",
+      "Proud of you for showing up. That is the hard part, kiddo.",
+      "Tune one thing at a time, then take it for a spin.",
+      "Good work carries. Let happy people tell their friends.",
+      "Count the wins too, not just the to-do list."
+  ];
 
   var IDEAS = ["I\u2019m carving wax ring designs", "What should I do first today?", "Help me write a post", "How do I get more sales?"];
 
@@ -433,6 +595,7 @@
     host.className = "bear";
     host.innerHTML =
       '<div class="bear-head">' + face() + '<div><b>Walter</b><span class="bear-date"></span><p class="bear-tip">Waking up\u2026</p></div></div>' +
+      '<p class="bear-saying"></p>' +
       '<p class="bear-focus" hidden></p>' +
       '<div class="bear-chat" aria-live="polite"></div>' +
       '<div class="bear-ideas"></div>' +
@@ -444,13 +607,15 @@
     var state = null, busy = false;
 
     function dress(focus) {
-      var s = season(window.BearDate || new Date());
+      var now = window.BearDate || new Date(), s = season(now);
       q(".bw-hat").innerHTML = s.hat;
       q(".bw-shades").innerHTML = shades(s.shades);
       q(".bw-air").innerHTML = s.air;
-      q(".bw-prop").innerHTML = prop(focus);
+      q(".bw-prop").innerHTML = prop(focus, now);
     }
     dress("");
+    var today = window.BearDate || new Date();
+    q(".bear-saying").textContent = "\u201c" + SAYINGS[Math.floor((today.getTime() - today.getTimezoneOffset() * 6e4) / 864e5) % SAYINGS.length] + "\u201d";
 
     function paint(d) {
       state = d;

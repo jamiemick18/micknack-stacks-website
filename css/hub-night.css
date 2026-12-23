@@ -137,3 +137,4 @@ details.more .tiles { margin-top: 10px; }
 @keyframes bw-flash { 0%, 86%, 100% { opacity: .2; } 90% { opacity: 1; } }
 @keyframes bw-rise { from { transform: translateY(4px); opacity: 1; } to { transform: translateY(-14px); opacity: 0; } }
 @media (prefers-reduced-motion: reduce) { .bear svg * { animation: none !important; } }
+.bear .bear-saying { margin: 12px 0 0; padding: 10px 16px; border-left: 3px solid #f3c56b; font-style: italic; color: #f4e3c4; }
