@@ -180,3 +180,8 @@ details.more .tiles { margin-top: 10px; }
 .bear .bear-cheer i { position: absolute; top: -12px; width: 7px; height: 12px; border-radius: 2px; animation: bear-confetti 2.4s ease-in 3 both; }
 @keyframes bear-confetti { to { transform: translateY(160px) rotate(540deg); opacity: 0; } }
 @media (prefers-reduced-motion: reduce) { .bear .bear-cheer i { display: none; } }
+.bear .bear-plan { margin: 18px 0; }
+.bear .plan-item .plan-hook { font-size: 18px; font-style: italic; }
+.bear .plan-item ol { margin: 6px 0; padding-left: 20px; font-size: 14px; }
+.bear .plan-caption { white-space: pre-line; font-size: 14px; color: #c9ccd4; user-select: all; }
+.bear .plan-item .mail-bar button, .bear .plan-more { border: 1px solid rgba(255,255,255,.18); border-radius: 999px; background: none; color: #f4eee9; font: inherit; font-size: 14px; padding: 8px 16px; margin: 4px 8px 0 0; cursor: pointer; }

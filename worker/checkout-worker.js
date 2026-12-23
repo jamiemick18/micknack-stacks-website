@@ -1832,6 +1832,78 @@ async function saveSteps(env, body) {
   }
 }
 
+// ---- Weekly video planner ----
+// Four videos a week from pieces that are in stock. The words are written here,
+// not by the AI, so that nothing is claimed that the listing does not say.
+const VIDEO_KINDS = [
+  { format: "On the ear",
+    hooks: ["Wait for the sparkle", "This is your sign to add one more", "One piece, whole new ear"],
+    shots: ["First 2 seconds: the piece already on your ear, turning so the light moves across it.", "Slow head turn left, then right, hair tucked back.", "End on a close-up, held still for 2 seconds."],
+    captions: ["{name} doing the most. Send this to the friend who needs one more piece.", "Say hi to {name}. Which side are you wearing it on?"] },
+  { format: "Make it with me",
+    hooks: ["Watch this one come together", "Made by me, at my own bench", "From a tray of bits to your ear"],
+    shots: ["First 2 seconds: your hands already working, close up.", "Three or four short clips of making or assembling it.", "Cut to the finished piece on your ear."],
+    captions: ["{name}, start to finish. Made by hand in Colorado.", "A little bench time with {name}. What should I make next?"] },
+  { format: "Pack an order",
+    hooks: ["Pack an order with me", "Someone picked a good one", "Off to its new ear"],
+    shots: ["First 2 seconds: the piece dropping into its packaging.", "Card, sticker and wrap, each in one quick clip.", "Seal it and show the finished parcel with no name or address in view."],
+    captions: ["Packing up {name}. Thank you for supporting my small shop.", "{name} is headed out. Tag someone who loves happy mail."] },
+  { format: "Style the stack",
+    hooks: ["Build an ear stack with me", "Plain ear to full stack", "Three ways to wear it"],
+    shots: ["First 2 seconds: your bare ear.", "Add one piece per clip, {name} last.", "Turn to show the whole stack."],
+    captions: ["Stacking with {name}. Stop at two or keep going?", "Built around {name}. Send this to your stacking buddy."] },
+];
+const VIDEO_TAGS = { chain: "#earchain", connector: "#earstack #earchain", flatback: "#flatbackearrings", hoop: "#cartilagehoop", ring: "#stackingrings", other: "#handmadejewelry" };
+
+async function siteData(path) {
+  const res = await fetch("https://micknackstacks.com/data/" + path, { cf: { cacheTtl: 600 } });
+  if (!res.ok) throw new Error("The product list did not load.");
+  return res.text();
+}
+
+async function videoList(env) {
+  const docs = (await handleStudio(env, { list: "videos", what: "read" })).docs || {};
+  return Object.entries(docs).map(([id, v]) => ({ ...v, id })).sort((a, b) => String(a.date).localeCompare(String(b.date)));
+}
+
+async function planVideos(env) {
+  const [text, stock, hidden] = await Promise.all([siteData("products.js"), allStock(env), readHidden(env)]);
+  const listings = JSON.parse(text.slice(text.indexOf("{"), text.lastIndexOf("}") + 1)).listings;
+  const have = await videoList(env);
+  const used = new Set(have.map((v) => String(v.piece_id)));
+  let pieces = listings.filter((p) => stock[p.listing_id] > 0 && !hidden[p.listing_id]);
+  // Pieces that have not had a video yet go first, in a new order each time.
+  pieces = pieces.map((p) => ({ p, at: (used.has(String(p.listing_id)) ? 1 : 0) + Math.random() })).sort((a, b) => a.at - b.at).map((x) => x.p);
+  if (!pieces.length) return;
+
+  const today = new Date().toLocaleDateString("en-CA", { timeZone: "America/Denver" });
+  const day = (n) => new Date(Date.parse(today + "T12:00:00Z") + n * 864e5).toISOString().slice(0, 10);
+  const taken = new Set(have.map((v) => v.date));
+  // The first stretch of seven days that does not yet hold four videos.
+  let start = 1;
+  while (start < 57 && have.filter((v) => v.date >= day(start) && v.date <= day(start + 6)).length >= 4) start += 7;
+  const already = have.filter((v) => v.date >= day(start) && v.date <= day(start + 6)).length;
+  const free = [0, 2, 4, 5, 1, 3, 6].map((n) => day(start + n)).filter((d) => !taken.has(d)).slice(0, Math.max(0, 4 - already)).sort();
+
+  for (let i = 0; i < free.length; i++) {
+    const n = have.length + i;
+    const kind = VIDEO_KINDS[n % VIDEO_KINDS.length];
+    const piece = pieces[i % pieces.length];
+    // TikTok captions go without metal wording.
+    const name = piece.title.split(/[|,]/)[0].replace(/\s+with\s.*(titanium|labret).*$/i, "")
+      .replace(/\b(G23|implant[- ]grade|titanium|gold[- ]plated|sterling|silver|gold|threadless|\d+G)\b/gi, "").replace(/\s+/g, " ").trim();
+    const type = (piece.title.match(/connector|flatback|chain|hoop|ring/i) || ["other"])[0].toLowerCase();
+    const turn = Math.floor(n / VIDEO_KINDS.length);
+    const fill = (s) => s.split("{name}").join(name);
+    await handleStudio(env, { list: "videos", what: "write", id: free[i], value: {
+      date: free[i], status: "new", format: kind.format, piece: name, piece_id: String(piece.listing_id),
+      onscreen: kind.hooks[turn % kind.hooks.length], shots: kind.shots.map(fill),
+      caption: fill(kind.captions[turn % kind.captions.length]),
+      hashtags: (VIDEO_TAGS[type] + " #earstack #handmadejewelry #smallbusiness").split(" ").filter((t, at, all) => all.indexOf(t) === at).slice(0, 5).join(" "),
+    } });
+  }
+}
+
 async function handleBear(env, body) {
   const now = new Date();
   const day = now.toLocaleDateString("en-CA", { timeZone: "America/Denver" });
@@ -1853,6 +1925,14 @@ async function handleBear(env, body) {
   shop.mail = await mailSummary(env);
   // Orders waiting to go out, with the steps already ticked on each.
   if (body.what === "steps") await saveSteps(env, body);
+  if (body.what === "plan") {
+    try { await planVideos(env); } catch (err) { return { error: err.message }; }
+  }
+  if (body.what === "posted" && /^[\w-]{1,80}$/.test(String(body.id || ""))) {
+    await handleStudio(env, { list: "videos", what: "write", id: String(body.id), merge: true, value: { status: "done" } });
+  }
+  const weekAgo = new Date(now.getTime() - 7 * 864e5).toLocaleDateString("en-CA", { timeZone: "America/Denver" });
+  shop.videos = (await videoList(env)).filter((v) => v.status !== "done" && v.date >= weekAgo).slice(0, 4);
   const orders = await hubOrders(env);
   shop.orders = await Promise.all(orders.all.map(async (o) => ({ ...o, done: (await env.STOCK.get(`steps:${o.id}`, "json")) || [] })));
   const system = { role: "system", content: bearPrompt(memory, shop, today) };
