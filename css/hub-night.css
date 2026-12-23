@@ -124,7 +124,7 @@ details.more .tiles { margin-top: 10px; }
 .bear .bw-fall { animation: bw-fall 5.5s linear infinite; }
 .bear .bw-work { animation: bw-work .9s ease-in-out infinite; }
 .bear .bw-bob { animation: bw-bob 1.8s ease-in-out infinite; }
-.bear .bw-flame { transform-box: fill-box; transform-origin: bottom; animation: bw-flame .45s ease-in-out infinite alternate; }
+.bear .bw-flame { transform-origin: 100px 99px; animation: bw-flame .45s ease-in-out infinite alternate; }
 .bear .bw-flash { animation: bw-flash 3s infinite; }
 .bear .bw-rise, .bear .bw-steam { animation: bw-rise 2.4s ease-out infinite; }
 @keyframes bw-breathe { 50% { transform: scale(1.015, 1.028); } }

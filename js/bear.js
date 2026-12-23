@@ -89,50 +89,251 @@
       '<g class="bw-hat"></g></g><g class="bw-prop"></g><g class="bw-air"></g></svg>';
   }
 
-  // What he wears and what drifts past him, by the calendar.
-  function flakes(mark, colour, spots) {
-    return spots.map(function (p, i) {
-      return '<text class="bw-fall" style="animation-delay:-' + (i * 0.9) + 's" x="' + p + '" y="0" font-size="7" fill="' + colour + '">' + mark + "</text>";
-    }).join("");
+  // Hats and tools are painted on canvas like his coat: shading first, then the
+  // grain of the thing, fur, felt, straw, knit, steel, wax or card.
+  var kept = {};
+  function layer(key, draw) {
+    if (!kept[key]) {
+      var c = document.createElement("canvas");
+      c.width = 528; c.height = 536;
+      var x = c.getContext("2d");
+      x.scale(4, 4); x.translate(6, 14); x.lineCap = "round";
+      var seed = 5 + key.length;
+      draw(x, function () { seed = (seed * 16807) % 2147483647; return seed / 2147483647; });
+      kept[key] = '<image href="' + c.toDataURL() + '" x="-6" y="-14" width="132" height="134"/>';
+    }
+    return kept[key];
   }
-  var EDGES = [-2, 8, 104, 116, 20, 96];
+  function ramp(x, x0, y0, x1, y1, colours) {
+    var g = x.createLinearGradient(x0, y0, x1, y1);
+    colours.forEach(function (c, i) { g.addColorStop(i / (colours.length - 1), c); });
+    return g;
+  }
+  function ball(x, cx, cy, r, colours) {
+    var g = x.createRadialGradient(cx - r * 0.35, cy - r * 0.4, r * 0.1, cx, cy, r);
+    colours.forEach(function (c, i) { g.addColorStop(i / (colours.length - 1), c); });
+    return g;
+  }
+  function solid(x, path, fill) {
+    x.save();
+    x.shadowColor = "rgba(0,0,0,.55)"; x.shadowBlur = 8; x.shadowOffsetY = 4;
+    x.fillStyle = fill; x.beginPath(); path(x); x.fill();
+    x.restore();
+  }
+  // short strokes scattered inside a shape
+  function grain(x, rnd, path, box, n, colours, len, width, angle) {
+    x.save(); x.beginPath(); path(x); x.clip(); x.lineWidth = width;
+    for (var i = 0; i < n; i++) {
+      var px = box[0] + rnd() * box[2], py = box[1] + rnd() * box[3], a = angle == null ? rnd() * 7 : angle + (rnd() - 0.5) * 0.5;
+      x.strokeStyle = colours[Math.floor(rnd() * colours.length)];
+      x.beginPath(); x.moveTo(px, py); x.lineTo(px + Math.cos(a) * len, py + Math.sin(a) * len); x.stroke();
+    }
+    x.restore();
+  }
+  // loose fibres around an ellipse, for fur trim and pompoms
+  function fluff(x, rnd, cx, cy, rx, ry, n, len) {
+    x.fillStyle = ball(x, cx, cy, Math.max(rx, ry) * 1.2, ["#ffffff", "#e9e3da", "#b9b0a6"]);
+    x.beginPath(); x.ellipse(cx, cy, rx, ry, 0, 0, 7); x.fill();
+    x.lineWidth = 0.35;
+    for (var i = 0; i < n; i++) {
+      var t = rnd() * 7, d = Math.sqrt(rnd()), px = cx + Math.cos(t) * d * rx, py = cy + Math.sin(t) * d * ry, a = t + (rnd() - 0.5) * 1.6;
+      var shade = Math.floor(205 + rnd() * 50 - Math.max(0, py - cy) * 5);
+      x.strokeStyle = "rgba(" + shade + "," + (shade - 4) + "," + (shade - 10) + ",.85)";
+      x.beginPath(); x.moveTo(px, py); x.lineTo(px + Math.cos(a) * len * rnd(), py + Math.sin(a) * len * rnd()); x.stroke();
+    }
+  }
+  function oval(cx, cy, rx, ry) { return function (x) { x.ellipse(cx, cy, rx, ry, 0, 0, 7); }; }
+  function box(a, b, w, h, r) { return function (x) { x.roundRect(a, b, w, h, r); }; }
+
+  var HATS = {
+    santa: function (x, rnd) {
+      var cap = function (c) { c.moveTo(33, 27); c.bezierCurveTo(38, 2, 55, -9, 76, -5); c.bezierCurveTo(94, -1, 103, 10, 103, 27); c.lineTo(93, 24); c.bezierCurveTo(90, 12, 86, 10, 82, 10); c.bezierCurveTo(86, 16, 87, 22, 87, 27); c.closePath(); };
+      solid(x, cap, ramp(x, 35, -5, 98, 28, ["#8e0a18", "#e0202f", "#a80f1e", "#5f0610"]));
+      grain(x, rnd, cap, [30, -10, 76, 40], 2600, ["rgba(255,120,120,.35)", "rgba(40,0,0,.35)"], 1.1, 0.25);
+      x.strokeStyle = "rgba(50,0,5,.45)"; x.lineWidth = 1.6;
+      [[52, 22, 62, 2, 80, -2], [66, 24, 74, 10, 88, 6]].forEach(function (f) { x.beginPath(); x.moveTo(f[0], f[1]); x.quadraticCurveTo(f[2], f[3], f[4], f[5]); x.stroke(); });
+      for (var i = 0; i < 13; i++) fluff(x, rnd, 33 + i * 4.6, 27 + Math.sin(i) * 0.6, 4.6, 4.8, 150, 2.4);
+      fluff(x, rnd, 101, 30, 7, 7, 420, 3.4);
+    },
+    party: function (x, rnd) {
+      var cone = function (c) { c.moveTo(45, 26); c.lineTo(61.5, -11); c.lineTo(77, 26); c.quadraticCurveTo(61, 32, 45, 26); };
+      solid(x, cone, ramp(x, 45, 0, 77, 0, ["#4b2a86", "#d9b6ff", "#8a55d0", "#3d1f70"]));
+      x.save(); x.beginPath(); cone(x); x.clip();
+      for (var s = -8; s < 32; s += 9) { x.strokeStyle = ramp(x, 45, s, 77, s, ["#8a6420", "#ffe7a3", "#a67c2a"]); x.lineWidth = 3; x.beginPath(); x.moveTo(40, s + 8); x.lineTo(82, s - 6); x.stroke(); }
+      x.restore();
+      grain(x, rnd, cone, [44, -12, 34, 44], 500, ["rgba(255,255,255,.7)"], 0.5, 0.5);
+      x.lineWidth = 0.5;
+      for (var i = 0; i < 260; i++) { var a = rnd() * 7, l = 3 + rnd() * 4; x.strokeStyle = ["#ff9fc4", "#ffd1e3", "#d0487f"][Math.floor(rnd() * 3)]; x.beginPath(); x.moveTo(61.5, -11); x.lineTo(61.5 + Math.cos(a) * l, -11 + Math.sin(a) * l); x.stroke(); }
+    },
+    beanie: function (x, rnd) {
+      var crown = function (c) { c.moveTo(31, 29); c.bezierCurveTo(31, 6, 45, -3, 60, -3); c.bezierCurveTo(76, -3, 89, 6, 89, 29); c.closePath(); };
+      var cuff = box(28, 22, 64, 11, 5);
+      function knit(path, top, bottom) {
+        x.save(); x.beginPath(); path(x); x.clip(); x.lineWidth = 1.1;
+        for (var row = top; row < bottom; row += 2.6) for (var col = 26; col < 96; col += 3.1) {
+          var bend = (col - 60) * (col - 60) * 0.002;
+          x.strokeStyle = rnd() < 0.5 ? "rgba(214,160,226,.55)" : "rgba(52,22,62,.55)";
+          x.beginPath(); x.moveTo(col, row + bend); x.lineTo(col + 1.5, row + 2.4 + bend); x.lineTo(col + 3, row + bend); x.stroke();
+        }
+        x.restore();
+      }
+      solid(x, crown, ball(x, 60, 14, 34, ["#a870b8", "#7a4a8c", "#3f2249"])); knit(crown, -5, 30);
+      solid(x, cuff, ramp(x, 28, 22, 28, 33, ["#b27cc2", "#6d3f7e"])); knit(cuff, 22, 34);
+      fluff(x, rnd, 60, -3, 7, 6.5, 380, 3.2);
+    },
+    witch: function (x, rnd) {
+      var cone = function (c) { c.moveTo(37, 26); c.bezierCurveTo(48, 16, 56, -2, 66, -13); c.quadraticCurveTo(64, -3, 72, 2); c.bezierCurveTo(74, 12, 78, 20, 83, 26); c.closePath(); };
+      var brim = oval(60, 27, 42, 6.5);
+      solid(x, brim, ramp(x, 18, 22, 100, 33, ["#120a1c", "#3d2a56", "#150c20"])); grain(x, rnd, brim, [18, 20, 84, 14], 1200, ["rgba(150,120,190,.25)", "rgba(0,0,0,.4)"], 1, 0.3);
+      solid(x, cone, ramp(x, 40, 0, 80, 20, ["#150c20", "#4a3368", "#1a0f28"])); grain(x, rnd, cone, [36, -14, 48, 42], 1500, ["rgba(160,130,200,.25)", "rgba(0,0,0,.4)"], 1, 0.3);
+      solid(x, function (c) { c.moveTo(43, 18); c.quadraticCurveTo(60, 23, 79, 18); c.lineTo(82, 24); c.quadraticCurveTo(60, 30, 39, 24); c.closePath(); }, ramp(x, 40, 0, 82, 0, ["#8a3d00", "#ffa13b", "#a84c00"]));
+      x.strokeStyle = ramp(x, 54, 17, 66, 28, ["#fff0b0", "#b98a22", "#ffe38a"]); x.lineWidth = 1.8; x.strokeRect(55, 19, 10, 8);
+    },
+    straw: function (x, rnd) {
+      var brim = oval(60, 26, 45, 8), crown = function (c) { c.moveTo(38, 26); c.bezierCurveTo(39, -2, 81, -2, 82, 26); c.quadraticCurveTo(60, 31, 38, 26); };
+      function weave(path, b) {
+        grain(x, rnd, path, b, 900, ["#f4d998", "#a77b32", "#d5ad60"], 3.6, 0.55, 0.45);
+        grain(x, rnd, path, b, 900, ["#f8e4ae", "#8f682a", "#cfa557"], 3.6, 0.55, 2.7);
+      }
+      solid(x, brim, ramp(x, 20, 20, 100, 34, ["#8d6628", "#e2bc72", "#94692b"])); weave(brim, [13, 16, 94, 20]);
+      grain(x, rnd, brim, [13, 16, 94, 20], 0, [], 0, 0);
+      solid(x, crown, ball(x, 58, 10, 28, ["#f2d594", "#c89b50", "#7a561f"])); weave(crown, [36, -2, 48, 34]);
+      var band = function (c) { c.moveTo(39, 19); c.quadraticCurveTo(60, 24, 81, 19); c.lineTo(82, 25); c.quadraticCurveTo(60, 31, 38, 25); c.closePath(); };
+      solid(x, band, ramp(x, 38, 0, 82, 0, ["#6d1f40", "#d26890", "#7c2849"]));
+    },
+    flowers: function (x, rnd) {
+      [28, 40, 53, 66, 80, 91].forEach(function (lx, i) {
+        var leaf = function (c) { c.ellipse(lx, 26 - (i % 3) * 2, 7, 2.8, (i % 2 ? 0.6 : -0.6), 0, 7); };
+        solid(x, leaf, ramp(x, lx - 7, 20, lx + 7, 30, ["#254d22", "#6fae52", "#2f5f29"]));
+      });
+      [34, 47, 60, 73, 86].forEach(function (cx, i) {
+        var cy = 25 - (i === 2 ? 7 : i % 2 ? 4 : 0), pink = i % 2 === 0;
+        for (var p = 0; p < 8; p++) {
+          var a = p / 8 * 6.283 + i;
+          solid(x, function (c) { c.ellipse(cx + Math.cos(a) * 4, cy + Math.sin(a) * 4, 4.2, 2.3, a, 0, 7); }, ball(x, cx, cy, 8, pink ? ["#c23a6c", "#ff8fb8", "#ffd9e6"] : ["#d8a82c", "#ffe9a0", "#fffaf0"]));
+        }
+        x.fillStyle = ball(x, cx, cy, 2.8, ["#ffe27a", "#d98e16", "#7a4a08"]); x.beginPath(); x.arc(cx, cy, 2.6, 0, 7); x.fill();
+        grain(x, rnd, oval(cx, cy, 2.6, 2.6), [cx - 3, cy - 3, 6, 6], 40, ["#fff1a8", "#6d3f05"], 0.4, 0.5);
+      });
+    }
+  };
+
+  function hat(name) { return name ? layer("hat-" + name, HATS[name]) : ""; }
+
+  function steel(x, a, b, c, d, w) {
+    x.strokeStyle = ramp(x, a - 2, b - 2, a + 3, b + 3, ["#5d626b", "#f4f6fa", "#8b919c"]); x.lineWidth = w;
+    x.beginPath(); x.moveTo(a, b); x.lineTo(c, d); x.stroke();
+  }
+  function moving(cls, key, draw) { return '<g class="' + cls + '">' + layer(key, draw) + "</g>"; }
+
   function season(now) {
     var md = (now.getMonth() + 1) * 100 + now.getDate();
-    var santa = '<path d="M34 27Q46-10 78-4Q96 1 101 26L90 19Q86 8 80 12Q84 18 84 27Z" fill="#c1121f"/><rect x="30" y="22" width="60" height="9" rx="4.500" fill="#f5f1ec"/><circle cx="101" cy="28" r="6" fill="#f5f1ec"/>';
-    var party = '<path d="M46 25L62-11L76 25Z" fill="#c9a0ff"/><path d="M52 12l17 4M56 3l10 2" stroke="#ffd27a" stroke-width="3"/><circle cx="62" cy="-11" r="4" fill="#ff9fc4"/>';
-    var beanie = '<path d="M31 29Q33 2 60 1Q87 2 89 29Z" fill="#7a4a8c"/><rect x="29" y="24" width="62" height="8" rx="4" fill="#9b66ad"/><circle cx="60" cy="0" r="6" fill="#f2e7f5"/>';
-    var witch = '<path d="M38 26L66-13L70 4L82 26Z" fill="#2b1b3d"/><ellipse cx="60" cy="27" rx="40" ry="5" fill="#2b1b3d"/><path d="M43 19h34" stroke="#ff8a2b" stroke-width="4"/>';
-    var straw = '<ellipse cx="60" cy="26" rx="44" ry="7" fill="#c99a52"/><path d="M38 26Q40 4 60 4Q80 4 82 26Z" fill="#dcb46c"/><path d="M39 22h42" stroke="#b04a6e" stroke-width="5"/>';
-    var flowers = [34, 47, 60, 73, 86].map(function (x, i) {
-      var y = 26 - (i === 2 ? 6 : i % 2 ? 4 : 0);
-      return '<circle cx="' + x + '" cy="' + y + '" r="5.500" fill="' + (i % 2 ? "#fff0b8" : "#ff9fc4") + '"/><circle cx="' + x + '" cy="' + y + '" r="2" fill="#f3b23c"/>';
-    }).join("");
-    if (md >= 1227 || md <= 102) return { hat: party, air: flakes("\u2726", "#ffd27a", EDGES) };
-    if (md >= 1201) return { hat: santa, air: flakes("\u2744", "#dceaff", EDGES) };
-    if (md >= 201 && md <= 214) return { hat: flowers, air: flakes("\u2665", "#ff6fa5", EDGES) };
-    if (md >= 314 && md <= 317) return { hat: flowers, air: flakes("\u2618", "#6fcf7c", EDGES) };
-    if (md >= 701 && md <= 704) return { hat: straw, air: flakes("\u2605", "#ff6f6f", EDGES) };
-    if (md >= 1001 && md <= 1031) return { hat: witch, air: flakes("\u25cf", "#ff8a2b", [4, 110]) };
-    if (md >= 1101 && md <= 1130) return { hat: beanie, air: flakes("\u2767", "#e08a3c", EDGES) };
-    if (md >= 103 && md <= 319) return { hat: beanie, air: flakes("\u2744", "#dceaff", EDGES) };
-    if (md <= 620) return { hat: flowers, air: flakes("\u273f", "#ffc3da", [4, 110]) };
-    if (md <= 922) return { hat: straw, air: "" };
-    return { hat: "", air: flakes("\u2767", "#e08a3c", EDGES) };
+    function drift(mark, colour, spots) {
+      return (spots || [-2, 8, 104, 116, 20, 96]).map(function (p, i) {
+        var at = 'class="bw-fall" style="animation-delay:-' + (i * 0.9) + 's" fill="' + colour + '"';
+        return mark ? "<text " + at + ' x="' + p + '" y="0" font-size="7">' + mark + "</text>"
+          : "<circle " + at + ' cx="' + p + '" cy="0" r="' + (1 + (i % 3) * 0.5) + '" opacity=".85" filter="blur(.6px)"/>';
+      }).join("");
+    }
+    if (md >= 1227 || md <= 102) return { hat: hat("party"), air: drift("\u2726", "#ffd27a") };
+    if (md >= 1201) return { hat: hat("santa"), air: drift("", "#eef5ff") };
+    if (md >= 201 && md <= 214) return { hat: hat("flowers"), air: drift("\u2665", "#ff6fa5") };
+    if (md >= 314 && md <= 317) return { hat: hat("flowers"), air: drift("\u2618", "#6fcf7c") };
+    if (md >= 701 && md <= 704) return { hat: hat("straw"), air: drift("\u2605", "#ff6f6f") };
+    if (md >= 1001 && md <= 1031) return { hat: hat("witch"), air: drift("", "#ff8a2b", [4, 110]) };
+    if (md >= 1101 && md <= 1130) return { hat: hat("beanie"), air: drift("\u2767", "#e08a3c") };
+    if (md >= 103 && md <= 319) return { hat: hat("beanie"), air: drift("", "#eef5ff") };
+    if (md <= 620) return { hat: hat("flowers"), air: drift("\u273f", "#ffc3da", [4, 110]) };
+    if (md <= 922) return { hat: hat("straw"), air: "" };
+    return { hat: "", air: drift("\u2767", "#e08a3c") };
   }
 
   // What he is busy with, from what Jamie says today is about.
   var PROPS = [
-    [/cast|torch|burnout|melt|solder/i, '<rect x="88" y="100" width="22" height="14" rx="3" fill="#6b6f78"/><path class="bw-flame" d="M99 76q11 12 5 21q-6 7-11 0q-5-8 6-21z" fill="#ff8a2b"/><path class="bw-flame" d="M99 86q5 6 2 11q-3 3-5 0q-2-4 3-11z" fill="#ffe27a"/>'],
-    [/carv|wax|ring|sculpt/i, '<circle cx="98" cy="103" r="11" fill="none" stroke="#5fb8a5" stroke-width="7"/><g class="bw-work"><path d="M104 92l16-18" stroke="#c9ccd4" stroke-width="3" stroke-linecap="round"/><path d="M114 81l8-9" stroke="#8a5a2b" stroke-width="6" stroke-linecap="round"/></g>'],
-    [/photo|film|video|reel|camera|picture/i, '<rect x="86" y="92" width="32" height="22" rx="4" fill="#2a2a33"/><rect x="92" y="87" width="11" height="7" rx="2" fill="#2a2a33"/><circle cx="102" cy="103" r="7" fill="#9fd4ff" stroke="#ddd" stroke-width="2"/><circle class="bw-flash" cx="113" cy="96" r="3" fill="#fff"/>'],
-    [/pack|ship|order|mail|label/i, '<g class="bw-bob"><rect x="88" y="94" width="30" height="22" rx="2" fill="#b8884f"/><path d="M103 94v22M88 101h30" stroke="#ff9fc4" stroke-width="4"/></g>'],
-    [/post|instagram|tiktok|facebook|pinterest|market|caption|sales/i, '<rect x="94" y="88" width="20" height="30" rx="4" fill="#23232c"/><rect x="97" y="92" width="14" height="20" fill="#c9a0ff"/><text class="bw-rise" x="100" y="86" font-size="11" fill="#ff6fa5">\u2665</text>'],
-    [/design|sketch|draw|idea|plan/i, '<rect x="88" y="94" width="26" height="22" rx="2" fill="#f5f1ec"/><path class="bw-work" d="M98 108l20-20" stroke="#f3b23c" stroke-width="5" stroke-linecap="round"/>']
+    [/cast|torch|burnout|melt|solder/i, function () {
+      return layer("crucible", function (x, rnd) {
+        var pot = function (c) { c.moveTo(87, 99); c.lineTo(113, 99); c.quadraticCurveTo(111, 116, 100, 117); c.quadraticCurveTo(89, 116, 87, 99); };
+        solid(x, pot, ramp(x, 87, 0, 113, 0, ["#6e655c", "#e8e0d2", "#8d8276"])); grain(x, rnd, pot, [86, 98, 28, 20], 500, ["rgba(0,0,0,.3)", "rgba(255,255,255,.3)"], 0.4, 0.6);
+        x.fillStyle = ball(x, 100, 99, 13, ["#fff3b0", "#ff9a1f", "#8a2a00"]); x.beginPath(); x.ellipse(100, 99, 12, 3.4, 0, 0, 7); x.fill();
+      }) + moving("bw-flame", "flame", function (x) {
+        x.filter = "blur(2.5px)";
+        [[13, 26, "rgba(255,90,20,.75)"], [8, 18, "rgba(255,170,40,.9)"], [4, 10, "rgba(255,250,210,1)"]].forEach(function (f) {
+          x.fillStyle = f[2]; x.beginPath(); x.moveTo(100, 99 - f[1]); x.bezierCurveTo(100 + f[0], 99 - f[1] * 0.45, 100 + f[0] * 0.7, 100, 100, 99); x.bezierCurveTo(100 - f[0] * 0.7, 100, 100 - f[0], 99 - f[1] * 0.45, 100, 99 - f[1]); x.fill();
+        });
+      });
+    }],
+    [/carv|wax|ring|sculpt/i, function () {
+      return layer("wax", function (x, rnd) {
+        var ring = function (c) { c.ellipse(97, 103, 15, 13, 0, 0, 7); c.moveTo(105, 102); c.ellipse(97, 102, 8, 6.5, 0, 0, 7, true); };
+        solid(x, ring, ramp(x, 84, 90, 110, 118, ["#9fe0cf", "#3f9c88", "#175044"]));
+        grain(x, rnd, ring, [81, 89, 33, 29], 260, ["rgba(255,255,255,.35)", "rgba(0,40,30,.35)"], 1.6, 0.3, 0.3);
+        x.strokeStyle = "rgba(255,255,255,.6)"; x.lineWidth = 1.2; x.beginPath(); x.ellipse(97, 103, 12, 10, 0, 3.5, 4.7); x.stroke();
+        for (var i = 0; i < 14; i++) { x.fillStyle = rnd() < 0.5 ? "#6cc3ad" : "#a5e4d4"; x.beginPath(); x.ellipse(82 + rnd() * 34, 116 + rnd() * 3, 1.4, 0.6, rnd() * 3, 0, 7); x.fill(); }
+      }) + moving("bw-work", "graver", function (x, rnd) {
+        steel(x, 103, 94, 113, 83, 2.2);
+        solid(x, function (c) { c.moveTo(111, 81); c.bezierCurveTo(112, 72, 121, 66, 125, 71); c.bezierCurveTo(128, 75, 121, 84, 115, 85); c.closePath(); }, ramp(x, 111, 70, 124, 84, ["#c98d52", "#8a5527", "#4d2c10"]));
+        grain(x, rnd, oval(119, 76, 8, 8), [110, 68, 18, 18], 50, ["rgba(50,25,5,.5)"], 4, 0.3, -0.8);
+        steel(x, 112, 81, 115, 84.5, 3);
+      });
+    }],
+    [/photo|film|video|reel|camera|picture/i, function () {
+      return layer("camera", function (x, rnd) {
+        solid(x, box(90, 86, 13, 9, 2), ramp(x, 90, 86, 90, 95, ["#d8dbe2", "#6e737d"]));
+        var body = box(83, 92, 39, 25, 4);
+        solid(x, body, ramp(x, 83, 92, 83, 117, ["#4a4a55", "#1b1b21"])); grain(x, rnd, body, [83, 98, 39, 19], 700, ["rgba(255,255,255,.14)", "rgba(0,0,0,.5)"], 0.5, 0.7);
+        solid(x, box(83, 92, 39, 6, 3), ramp(x, 83, 92, 122, 98, ["#9aa0ab", "#f2f4f8", "#7b818c"]));
+        [[11, ["#f0f2f6", "#5a5f69"]], [9, ["#15151a", "#33333c"]], [6.5, ["#8ec5ff", "#1b3f7a", "#050b18"]]].forEach(function (r) {
+          x.fillStyle = ball(x, 101, 106, r[0], r[1]); x.beginPath(); x.arc(101, 106, r[0], 0, 7); x.fill();
+        });
+        x.fillStyle = "rgba(255,255,255,.75)"; x.beginPath(); x.ellipse(98.5, 103, 2.4, 1.3, -0.7, 0, 7); x.fill();
+      }) + '<circle class="bw-flash" cx="116" cy="95" r="3" fill="#fff" filter="blur(1px)"/>';
+    }],
+    [/pack|ship|order|mail|label/i, function () {
+      return moving("bw-bob", "parcel", function (x, rnd) {
+        var front = box(85, 96, 30, 22, 1), top = function (c) { c.moveTo(85, 96); c.lineTo(94, 89); c.lineTo(123, 89); c.lineTo(115, 96); c.closePath(); }, side = function (c) { c.moveTo(115, 96); c.lineTo(123, 89); c.lineTo(123, 110); c.lineTo(115, 118); c.closePath(); };
+        [[front, ["#c79a62", "#a2753f"]], [top, ["#e6c294", "#c99f69"]], [side, ["#8d6434", "#65451f"]]].forEach(function (f) {
+          solid(x, f[0], ramp(x, 85, 89, 115, 118, f[1])); grain(x, rnd, f[0], [85, 89, 38, 29], 650, ["rgba(90,55,20,.3)", "rgba(255,235,200,.3)"], 1, 0.3, 0.05);
+        });
+        solid(x, box(97, 96, 6, 22, 0), ramp(x, 97, 0, 103, 0, ["#c2487a", "#ffb3d0", "#c2487a"]));
+        solid(x, function (c) { c.moveTo(97, 96); c.lineTo(106, 89); c.lineTo(112, 89); c.lineTo(103, 96); c.closePath(); }, "#ff9fc4");
+        solid(x, box(105, 107, 8, 7, 0.5), "#f6f2ea"); grain(x, rnd, box(105, 107, 8, 7, 0), [105, 108, 6, 5], 14, ["#333"], 2.4, 0.4, 0);
+      });
+    }],
+    [/post|instagram|tiktok|facebook|pinterest|market|caption|sales/i, function () {
+      return layer("phone", function (x) {
+        solid(x, box(94, 86, 24, 33, 5), ramp(x, 94, 86, 118, 119, ["#e8eaf0", "#4c505a", "#c9ccd4"]));
+        solid(x, box(95.5, 87.5, 21, 30, 4), "#0b0b10");
+        x.fillStyle = ramp(x, 97, 90, 115, 116, ["#ffc3da", "#a06bff", "#35c9e0"]); x.beginPath(); x.roundRect(97, 90, 18, 26, 2); x.fill();
+        x.fillStyle = "rgba(255,255,255,.28)"; x.beginPath(); x.moveTo(97, 90); x.lineTo(110, 90); x.lineTo(97, 112); x.fill();
+      }) + '<text class="bw-rise" x="101" y="85" font-size="12" fill="#ff4f8f">\u2665</text>';
+    }],
+    [/design|sketch|draw|idea|plan/i, function () {
+      return layer("pad", function (x, rnd) {
+        var page = box(83, 90, 30, 28, 2);
+        solid(x, page, ramp(x, 83, 90, 113, 118, ["#fffdf7", "#d9d3c6"])); grain(x, rnd, page, [83, 90, 30, 28], 300, ["rgba(120,110,90,.18)"], 0.6, 0.4);
+        x.strokeStyle = "#55535a"; x.lineWidth = 0.6; [[96, 104, 7, 6], [96, 103, 4.5, 3.6]].forEach(function (r) { x.beginPath(); x.ellipse(r[0], r[1], r[2], r[3], -0.3, 0, 7); x.stroke(); });
+        for (var i = 0; i < 9; i++) steel(x, 86 + i * 3, 89, 86 + i * 3, 93, 1);
+      }) + moving("bw-work", "pencil", function (x) {
+        x.strokeStyle = ramp(x, 108, 96, 114, 101, ["#b27708", "#ffd34d", "#9a6503"]); x.lineWidth = 5; x.beginPath(); x.moveTo(104, 106); x.lineTo(119, 89); x.stroke();
+        solid(x, function (c) { c.moveTo(102, 103.500); c.lineTo(106.500, 108); c.lineTo(98, 113); c.closePath(); }, "#e0b98a");
+        solid(x, function (c) { c.moveTo(99.800, 110); c.lineTo(101.500, 111.500); c.lineTo(98, 113); c.closePath(); }, "#222");
+        steel(x, 119, 89, 121, 86.7, 5.4); x.strokeStyle = "#ff8fb0"; x.beginPath(); x.moveTo(121.5, 86); x.lineTo(123, 84.3); x.stroke();
+      });
+    }]
   ];
-  var MUG = '<rect x="92" y="98" width="18" height="18" rx="3" fill="#ff9fc4"/><path d="M110 102q9 1 0 10" fill="none" stroke="#ff9fc4" stroke-width="3"/><path class="bw-steam" d="M97 94q-4-5 0-9M105 94q-4-5 0-9" fill="none" stroke="#ddd" stroke-width="1.6" stroke-linecap="round"/>';
+  function mug() {
+    return layer("mug", function (x, rnd) {
+      x.strokeStyle = ramp(x, 108, 100, 120, 114, ["#ffc3da", "#a93d68"]); x.lineWidth = 3.6; x.beginPath(); x.arc(108, 107, 7, -1.4, 1.4); x.stroke();
+      var body = function (c) { c.moveTo(87, 97); c.lineTo(110, 97); c.quadraticCurveTo(110, 119, 103, 118); c.lineTo(94, 118); c.quadraticCurveTo(87, 119, 87, 97); };
+      solid(x, body, ramp(x, 87, 0, 110, 0, ["#a93d68", "#ffb3d0", "#e0679a", "#8c2f55"]));
+      grain(x, rnd, body, [87, 97, 23, 22], 120, ["rgba(255,255,255,.5)"], 0.4, 0.6);
+      x.fillStyle = "#f7d9e5"; x.beginPath(); x.ellipse(98.5, 97, 11.5, 3.4, 0, 0, 7); x.fill();
+      x.fillStyle = ball(x, 98.5, 97, 10, ["#9a5a2c", "#4a2410"]); x.beginPath(); x.ellipse(98.5, 97.3, 10, 2.6, 0, 0, 7); x.fill();
+    }) + '<path class="bw-steam" d="M95 92q-5-6 0-12M102 92q-5-6 0-12" fill="none" stroke="#e8e8ee" stroke-width="2" stroke-linecap="round" filter="blur(1.2px)"/>';
+  }
   function prop(focus) {
-    for (var i = 0; i < PROPS.length; i++) if (PROPS[i][0].test(focus || "")) return PROPS[i][1];
-    return MUG;
+    for (var i = 0; i < PROPS.length; i++) if (PROPS[i][0].test(focus || "")) return PROPS[i][1]();
+    return mug();
   }
 
   var IDEAS = ["I\u2019m carving wax ring designs", "What should I do first today?", "Help me write a post", "How do I get more sales?"];
