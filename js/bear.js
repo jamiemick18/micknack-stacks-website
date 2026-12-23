@@ -339,9 +339,23 @@
   function gloss(x, a, b, c, d, e, f) {
     x.strokeStyle = "rgba(255,255,255,.6)"; x.lineWidth = 2.2; x.beginPath(); x.moveTo(a, b); x.quadraticCurveTo(c, d, e, f); x.stroke();
   }
+  function blocks(x, path, colours) {
+    x.save(); x.beginPath(); path(x); x.clip();
+    colours.forEach(function (c, i) {
+      [-1, 1].forEach(function (side) {
+        var a = 60 + side * (7 + i * 9);
+        x.fillStyle = c; x.beginPath();
+        x.moveTo(a, -14); x.lineTo(a + side * 6, -14); x.lineTo(a + side * 22, 12); x.lineTo(a + side * 14, 14); x.lineTo(a + side * 24, 40); x.lineTo(a + side * 16, 40);
+        x.lineTo(a + side * 7, 12); x.lineTo(a + side * 14, 10); x.closePath(); x.fill();
+      });
+    });
+    x.fillStyle = ramp(x, 0, -10, 0, 34, ["rgba(255,255,255,.25)", "rgba(0,0,0,0)", "rgba(0,0,0,.4)"]); x.fillRect(0, -14, 120, 52);
+    x.restore();
+  }
   HATS.mtb = function (x, rnd) {
     var dome = function (c) { c.moveTo(29, 29); c.bezierCurveTo(27, 2, 45, -8, 62, -7); c.bezierCurveTo(82, -6, 94, 8, 92, 29); c.quadraticCurveTo(60, 20, 29, 29); };
-    shell(x, rnd, dome, ["#ff8a3d", "#e0461a", "#8e250a"], [28, -9, 66, 40]);
+    shell(x, rnd, dome, ["#2b3350", "#151a2e", "#080a14"], [28, -9, 66, 40]);
+    blocks(x, dome, ["#ffd21f", "#ff4f2e", "#f4f6fa"]);
     [[40, 8, -0.7], [50, 1, -0.3], [61, -1, 0], [72, 1, 0.3], [82, 8, 0.7]].forEach(function (v) {
       x.fillStyle = "#160c08"; x.beginPath(); x.ellipse(v[0], v[1] + 4, 2.3, 8, v[2], 0, 7); x.fill();
     });
@@ -350,7 +364,8 @@
   };
   HATS.moto = function (x, rnd) {
     var dome = function (c) { c.moveTo(24, 36); c.bezierCurveTo(18, 2, 40, -10, 60, -10); c.bezierCurveTo(82, -10, 102, 2, 96, 36); c.lineTo(88, 30); c.quadraticCurveTo(60, 18, 32, 30); c.closePath(); };
-    shell(x, rnd, dome, ["#f4f6fa", "#2a5fd0", "#10225c"], [20, -11, 82, 48]);
+    shell(x, rnd, dome, ["#f4f6fa", "#d9dde6", "#8c93a3"], [20, -11, 82, 48]);
+    blocks(x, dome, ["#12b9c9", "#14182b", "#ff3d6e"]);
     solid(x, function (c) { c.moveTo(52, -10); c.lineTo(68, -10); c.lineTo(64, 18); c.lineTo(56, 18); c.closePath(); }, ramp(x, 52, 0, 68, 0, ["#a10d1c", "#ff4a55", "#a10d1c"]));
     var peak = function (c) { c.moveTo(27, 24); c.quadraticCurveTo(60, -2, 93, 24); c.lineTo(99, 17); c.quadraticCurveTo(60, -20, 21, 17); c.closePath(); };
     shell(x, rnd, peak, ["#2b2f38", "#0d0f14"], [20, -14, 80, 40]);
@@ -405,9 +420,10 @@
       tube(x, [[81, 109], [94, 104], [103, 108]], ["#999", "#333"], 3);
       tube(x, [[114, 109], [105, 90], [103, 86]], ["#f4f6fa", "#6e737d"], 2.8);
       var body = poly([[76, 92], [92, 94], [99, 91], [108, 93], [104, 103], [92, 106], [88, 99]]);
-      shell(x, rnd, body, ["#ffe14d", "#f08a00", "#9a4a00"], [76, 90, 33, 17]);
+      solid(x, body, ramp(x, 0, 90, 0, 107, ["#ff7a6e", "#ee1622", "#a3000c"]));
+      solid(x, poly([[92, 96], [101, 95], [99, 101], [91, 100]]), "#f6f4ef");
       solid(x, poly([[84, 92], [99, 90], [98, 94], [86, 95]]), "#15151a");
-      solid(x, poly([[105, 94], [120, 96], [118, 98], [105, 98]]), ramp(x, 105, 94, 105, 98, ["#ffd84d", "#c96a00"]));
+      solid(x, poly([[105, 94], [120, 96], [118, 98], [105, 98]]), ramp(x, 105, 94, 105, 98, ["#ff5a50", "#a80010"]));
       tube(x, [[101, 87], [108, 84]], ["#555", "#111"], 2.4);
       solid(x, box(93, 101, 11, 7, 3), ramp(x, 93, 101, 93, 108, ["#c9ccd4", "#474b54"]));
     },
@@ -434,10 +450,15 @@
     board: function (x, rnd) {
       x.save(); x.translate(108, 100); x.rotate(0.3);
       var deck = box(-8, -27, 16, 50, 8);
-      solid(x, deck, ramp(x, -8, -27, 8, 23, ["#35f0e0", "#4a6bff", "#d63ad8"]));
+      solid(x, deck, ramp(x, -8, -27, 8, 23, ["#23283a", "#0b0d14"]));
       x.save(); x.beginPath(); deck(x); x.clip();
-      x.fillStyle = "#fff"; x.beginPath(); x.moveTo(-9, 4); x.lineTo(-2, -9); x.lineTo(1, -3); x.lineTo(4, -8); x.lineTo(9, 4); x.fill(); x.restore();
-      [-15, 7].forEach(function (m) { solid(x, box(-9, m, 18, 7, 2), ramp(x, -9, m, -9, m + 7, ["#444a55", "#0e1014"])); solid(x, box(-5, m + 2.4, 10, 2.2, 1), "#c9ccd4"); });
+      // sunset over a ridge line
+      x.fillStyle = ramp(x, 0, -27, 0, 2, ["#ffb02e", "#ff4f2e", "#c4206e"]); x.fillRect(-9, -28, 18, 30);
+      x.fillStyle = "#0f1b33"; x.beginPath(); x.moveTo(-9, 3); x.lineTo(-3, -12); x.lineTo(0, -6); x.lineTo(3, -15); x.lineTo(9, 1); x.lineTo(9, 6); x.lineTo(-9, 6); x.fill();
+      x.fillStyle = "#f4f6fa"; x.beginPath(); x.moveTo(3, -15); x.lineTo(5.4, -9); x.lineTo(1.4, -9.5); x.fill();
+      ["#12b9c9", "#f4f6fa", "#ffd21f"].forEach(function (c, i) { x.fillStyle = c; x.beginPath(); x.moveTo(-9, 11 + i * 4); x.lineTo(9, 3 + i * 4); x.lineTo(9, 5.6 + i * 4); x.lineTo(-9, 13.6 + i * 4); x.fill(); });
+      x.restore();
+      [-13, 9].forEach(function (m) { solid(x, box(-9, m, 18, 6, 2), ramp(x, -9, m, -9, m + 6, ["#444a55", "#0e1014"])); solid(x, box(-5, m + 2, 10, 2, 1), "#c9ccd4"); });
       gloss(x, -5, -20, -7, -2, -5, 16);
       x.restore();
     },
