@@ -1,0 +1,53 @@
+/* The HUB's night look, shared by the phone page and the desktop one. Loaded
+   after each page's own styles, so it only has to say what differs: black, with
+   the pink, peach and violet the AB stones throw. */
+:root {
+  color-scheme: dark;
+  --ink: #fbf1ee; --paper: #0b0a0d; --card: #17151b; --gold: #ff9fc4;
+  --line: #342f3c; --muted: #c3b6c0; --bad: #ffb08a;
+  --foil: linear-gradient(105deg, #ffd0b0, #ff9fb4 28%, #f3a2dc 50%, #c3a2ff 74%, #ffdcec);
+}
+body { font-family: "Jost", "Avenir Next", system-ui, sans-serif; }
+
+.hero {
+  display: block; width: min(100%, 720px); aspect-ratio: 2.6; object-fit: cover;
+  object-position: 50% 30%; margin: 0 auto;
+  -webkit-mask-image: radial-gradient(closest-side, #000 72%, transparent);
+  mask-image: radial-gradient(closest-side, #000 72%, transparent);
+}
+.balloon canvas, canvas.balloon-art { display: block; max-width: 100%; height: auto; margin: 0 auto; }
+#page-title { margin: 6px 0 14px; line-height: 0; }
+#page-title canvas { margin: 0; }
+
+/* cards */
+.card, .tile, .purse, .order, .rv, .row, .panel, .door, .stone, .bead-card, .hook { border-radius: 16px; }
+.hello { font-family: "Jost", sans-serif; font-weight: 600; }
+.tile .n, .purse .big, .big-money, .hello em { font-family: "Jost", sans-serif; font-weight: 600; font-style: normal; }
+
+/* buttons and tabs */
+button { border-color: var(--line); background: #201d26; color: var(--ink); }
+button#save, button#publish, button[type=submit], .act:not(.ghost):not(.danger), #gate button, .btn-mail, .view-site, .top .see {
+  background: var(--foil); color: #1c0f1a; border-color: transparent; font-weight: 600;
+}
+.view-site:hover { background: var(--foil); color: #1c0f1a; border-color: transparent; }
+button.ghost, .act.ghost, nav button, .top .out, .piece .eye { background: none; }
+button.danger, .act.danger { background: none; border-color: var(--bad); color: var(--bad); }
+nav a, nav button { border: 0; border-radius: 99px; flex: none; }
+nav a.on, nav button.on { background: var(--foil); color: #1c0f1a; font-weight: 600; }
+nav { padding-bottom: 8px; }
+nav .dot { background: #0b0a0d; color: #fff; }
+
+/* anything that was painted white for daylight */
+input, select, textarea, .note, .stepper button, .stepper .q, .shelf-form input, .shelf-form select,
+.tools input[type=search], #find, #gate input, input[type=number], input[type=text], input[type=file] {
+  background: #0f0e12; color: var(--ink); border-color: var(--line);
+}
+p.note { background: none; }
+.row img, .shot { background: #08070a; }
+.spec, .shelf-form label, .bead-card small { color: var(--muted); }
+.bead-card { background: none; }
+.hook { background: var(--card); }
+main a { color: var(--gold); }
+main a.door, main a.tile { color: inherit; }
+main a.btn-mail { color: #1c0f1a; }
+main .card a + a { margin-left: 16px; }
