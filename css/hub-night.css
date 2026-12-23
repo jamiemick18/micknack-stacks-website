@@ -189,3 +189,6 @@ details.more .tiles { margin-top: 10px; }
 .bear .bear-jump button { display: flex; flex-direction: column; align-items: center; gap: 2px; min-width: 0; padding: 8px 0 6px; border: 1px solid rgba(255,255,255,.14); border-radius: 14px; background: #131013; color: #f4eee9; font: inherit; cursor: pointer; }
 .bear .bear-jump span { font-size: 20px; line-height: 1; }
 .bear .bear-jump small { font-size: 10px; letter-spacing: 0; text-transform: none; }
+.bear .bear-form .bear-mic { flex: 0 0 auto; width: 48px; height: 48px; padding: 0; border: 1px solid rgba(255,255,255,.18); border-radius: 50%; background: #131013; font-size: 22px; cursor: pointer; }
+.bear .bear-form .bear-mic.on { background: #ff9fc4; animation: bear-listen 1.2s ease-in-out infinite; }
+@keyframes bear-listen { 50% { box-shadow: 0 0 0 8px rgba(255,159,196,.25); } }

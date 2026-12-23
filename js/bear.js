@@ -1095,10 +1095,64 @@
         waiting = log.appendChild(el("p", "her", "Hang tight, bud, I\u2019m thinkin\u2019\u2026"));
         log.scrollTop = log.scrollHeight;
       }
-      ask(extra).then(paint).catch(function (err) {
+      ask(extra).then(function (d) {
+        paint(d);
+        // Spoken to, he speaks back.
+        var last = d.chat[d.chat.length - 1];
+        if (text && aloud && last && last.role !== "user" && window.speechSynthesis) {
+          var voice = new SpeechSynthesisUtterance(last.content);
+          voice.lang = "en-US";
+          voice.pitch = 0.7;
+          speechSynthesis.cancel();
+          speechSynthesis.speak(voice);
+        }
+        if (text) aloud = false;
+      }).catch(function (err) {
         if (waiting) { waiting.textContent = err.message; box.value = text; }
         else q(".bear-tip").textContent = err.message;
       }).then(function () { busy = false; send.disabled = false; host.classList.remove("thinking"); });
+    }
+
+    // Tap the mic, talk, and it sends itself. Tap again to stop.
+    var aloud = false;
+    var Hear = window.SpeechRecognition || window.webkitSpeechRecognition;
+    if (Hear) {
+      var mic = el("button", "bear-mic", "\ud83c\udfa4");
+      mic.type = "button";
+      mic.setAttribute("aria-label", "Talk to Walter");
+      var hearing = null;
+      mic.addEventListener("click", function () {
+        if (hearing) return hearing.stop();
+        if (busy) return;
+        if (window.speechSynthesis) {
+          speechSynthesis.cancel();
+          // Phones only allow speech that was started by a tap.
+          speechSynthesis.speak(new SpeechSynthesisUtterance(""));
+        }
+        var heard = "", was = box.placeholder;
+        hearing = new Hear();
+        hearing.lang = "en-US";
+        hearing.interimResults = true;
+        hearing.onresult = function (e) {
+          heard = Array.prototype.map.call(e.results, function (r) { return r[0].transcript; }).join("");
+          box.value = heard;
+        };
+        hearing.onerror = function (e) {
+          box.placeholder = e.error === "not-allowed" ? "Allow the microphone for this site, bud." : "Didn\u2019t catch that. Tap the mic and try again.";
+          was = box.placeholder;
+        };
+        hearing.onend = function () {
+          hearing = null;
+          mic.classList.remove("on");
+          box.placeholder = was;
+          if (heard.trim()) { aloud = true; say(heard); }
+        };
+        mic.classList.add("on");
+        box.value = "";
+        box.placeholder = "Listenin\u2019\u2026 go ahead.";
+        hearing.start();
+      });
+      q(".bear-form").insertBefore(mic, send);
     }
 
     function say(text) {
