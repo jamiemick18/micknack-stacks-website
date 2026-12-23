@@ -8,7 +8,7 @@
 
 <!-- Added to a phone's home screen, this is what it looks like. -->
 <link rel="manifest" href="hub.webmanifest" />
-<meta name="theme-color" content="#0b0a0d" />
+<meta name="theme-color" content="#000000" />
 <meta name="apple-mobile-web-app-capable" content="yes" />
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
 <meta name="apple-mobile-web-app-title" content="HUB" />
@@ -188,14 +188,14 @@
   .money-row { display: flex; justify-content: space-between; font-size: .88rem; padding: 5px 0; }
   .money-row span:last-child { font-variant-numeric: tabular-nums; }
 </style>
-<link rel="stylesheet" href="css/hub-night.css?v=20261223b" />
+<link rel="stylesheet" href="css/hub-night.css?v=20261223d" />
 </head>
 <body>
 
 <section id="gate">
   <div class="inner">
-    <img class="hero" src="assets/hub-hero.jpg" alt="" />
-    <h1 class="balloon" data-balloon="MICKNACK">Micknack Stacks</h1>
+    <img class="hero" src="assets/hero-night-logo.webp" alt="Micknack Stacks" />
+    <div class="balloon hub-name" data-balloon="HUB">HUB</div>
     <form id="gate-form">
       <input type="password" id="pass" placeholder="Password" autocomplete="current-password"
              autocapitalize="off" autocorrect="off" spellcheck="false" />
@@ -206,6 +206,8 @@
 </section>
 
 <div id="app">
+  <img class="hero" src="assets/hero-night-logo.webp" alt="Micknack Stacks" />
+  <div class="balloon hub-name" data-balloon="HUB">HUB</div>
   <header>
     <div class="top">
       <img src="assets/emblem-bear-moon.png" alt="" />

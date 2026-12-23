@@ -3,18 +3,17 @@
    the pink, peach and violet the AB stones throw. */
 :root {
   color-scheme: dark;
-  --ink: #fbf1ee; --paper: #0b0a0d; --card: #17151b; --gold: #ff9fc4;
+  --ink: #fbf1ee; --paper: #000000; --card: #17151b; --gold: #ff9fc4;
   --line: #342f3c; --muted: #c3b6c0; --bad: #ffb08a;
   --foil: linear-gradient(105deg, #ffd0b0, #ff9fb4 28%, #f3a2dc 50%, #c3a2ff 74%, #ffdcec);
 }
 body { font-family: "Jost", "Avenir Next", system-ui, sans-serif; }
 
 .hero {
-  display: block; width: min(100%, 720px); aspect-ratio: 2.6; object-fit: cover;
-  object-position: 50% 30%; margin: 0 auto;
-  -webkit-mask-image: radial-gradient(closest-side, #000 72%, transparent);
-  mask-image: radial-gradient(closest-side, #000 72%, transparent);
+  display: block; width: min(100%, 760px); height: auto; aspect-ratio: 2.1;
+  object-fit: cover; margin: 0 auto;
 }
+.hub-name { line-height: 0; padding-bottom: 6px; }
 .balloon canvas, canvas.balloon-art { display: block; max-width: 100%; height: auto; margin: 0 auto; }
 #page-title { margin: 6px 0 14px; line-height: 0; }
 #page-title canvas { margin: 0; }
@@ -51,3 +50,6 @@ main a { color: var(--gold); }
 main a.door, main a.tile { color: inherit; }
 main a.btn-mail { color: #1c0f1a; }
 main .card a + a { margin-left: 16px; }
+
+/* The banner and the HUB lettering say this now; the small repeat is hidden. */
+.top h1, .top img, .bar .brand { visibility: hidden; }
