@@ -33,7 +33,7 @@
       '<div class="bear-ideas"></div>' +
       '<form class="bear-form"><textarea rows="2" maxlength="1200" aria-label="Talk to Walter" placeholder="What are you working on today?"></textarea><button type="submit">Send</button></form>' +
       '<p class="bear-small"><button type="button" class="bear-forget">Start a fresh chat</button></p>' +
-      '<h3>What buyers are saying</h3><div class="bear-said"></div>';
+      '<h3>What people are saying</h3><div class="bear-said"></div>';
     var q = function (s) { return host.querySelector(s); };
     var box = q("textarea"), log = q(".bear-chat"), send = q(".bear-form button");
     var state = null, busy = false;
@@ -51,6 +51,17 @@
       log.scrollTop = log.scrollHeight;
       var said = q(".bear-said");
       said.textContent = "";
+      var social = d.shop.social || { connected: false, comments: [] };
+      social.comments.forEach(function (c) {
+        var card = el("blockquote");
+        var by = el("a", "bear-who", c.who + " \u00b7 " + c.where + " \u2197");
+        if (/^https:/.test(c.link)) by.href = c.link;
+        by.target = "_blank";
+        by.rel = "noopener";
+        card.appendChild(by);
+        card.appendChild(el("p", "", c.text));
+        said.appendChild(card);
+      });
       d.shop.reviews.latest.slice(0, 3).forEach(function (r) {
         var card = el("blockquote");
         card.appendChild(el("span", "stars", "\u2605\u2605\u2605\u2605\u2605".slice(0, r.rating || 5)));
@@ -58,7 +69,18 @@
         said.appendChild(card);
       });
       said.appendChild(el("p", "bear-small", d.shop.reviews.count + " Etsy reviews, " + d.shop.reviews.average + " average \u00b7 " +
-        d.shop.hearts + " hearts \u00b7 " + d.shop.visits + " site visits. Instagram and TikTok comments are not connected."));
+        d.shop.hearts + " hearts \u00b7 " + d.shop.visits + " site visits. " +
+        (social.trouble || (!social.connected ? "Facebook and Instagram comments are not connected yet." : social.comments.length ? "" : "No new social comments."))));
+      var links = el("p", "bear-links");
+      [["Instagram", "https://www.instagram.com/micknackstacks/"], ["TikTok", "https://www.tiktok.com/@micknack.stacks"],
+       ["Facebook", "https://www.facebook.com/" + (social.pageId || "")], ["Pinterest", "https://www.pinterest.com/micknackstacks/"]].forEach(function (l) {
+        var a = el("a", "", l[0]);
+        a.href = l[1];
+        a.target = "_blank";
+        a.rel = "noopener";
+        links.appendChild(a);
+      });
+      said.appendChild(links);
     }
 
     function call(extra, text) {

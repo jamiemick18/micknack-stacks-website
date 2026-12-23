@@ -112,3 +112,6 @@ details.more .tiles { margin-top: 10px; }
 .phone:has(#v-today.on) #page-title, .desk[data-view=home] .hello, .desk[data-view=home] #home-sub:not(.changed) { display: none; }
 .desk[data-view=home] .hero { width: min(100%, 360px); }
 .bear .bear-form button { border-radius: 16px; }
+.bear .bear-who { color: #ff9fc4; font-size: 13px; text-decoration: none; }
+.bear .bear-links { display: flex; flex-wrap: wrap; gap: 8px; }
+.bear .bear-links a { border: 1px solid rgba(255,255,255,.18); border-radius: 999px; padding: 6px 14px; color: #f4eee9; font-size: 13px; text-decoration: none; }
