@@ -159,16 +159,26 @@
   function oval(cx, cy, rx, ry) { return function (x) { x.ellipse(cx, cy, rx, ry, 0, 0, 7); }; }
   function box(a, b, w, h, r) { return function (x) { x.roundRect(a, b, w, h, r); }; }
 
-  var HATS = {
-    santa: function (x, rnd) {
+  function santaHat(x, rnd, cloth, plaid) {
       var cap = function (c) { c.moveTo(33, 27); c.bezierCurveTo(38, 2, 55, -9, 76, -5); c.bezierCurveTo(94, -1, 103, 10, 103, 27); c.lineTo(93, 24); c.bezierCurveTo(90, 12, 86, 10, 82, 10); c.bezierCurveTo(86, 16, 87, 22, 87, 27); c.closePath(); };
-      solid(x, cap, ramp(x, 35, -5, 98, 28, ["#8e0a18", "#e0202f", "#a80f1e", "#5f0610"]));
+      solid(x, cap, ramp(x, 35, -5, 98, 28, cloth));
       grain(x, rnd, cap, [30, -10, 76, 40], 2600, ["rgba(255,120,120,.35)", "rgba(40,0,0,.35)"], 1.1, 0.25);
-      x.strokeStyle = "rgba(50,0,5,.45)"; x.lineWidth = 1.6;
+      if (plaid) {
+        x.save(); x.beginPath(); cap(x); x.clip();
+        for (var p = 30; p < 108; p += 11) { x.fillStyle = "rgba(10,6,8,.55)"; x.fillRect(p, -12, 5, 42); }
+        for (var r = -8; r < 30; r += 10) { x.fillStyle = "rgba(10,6,8,.55)"; x.fillRect(30, r, 76, 4.5); }
+        x.restore();
+      }
+      x.strokeStyle = "rgba(0,0,0,.4)"; x.lineWidth = 1.6;
       [[52, 22, 62, 2, 80, -2], [66, 24, 74, 10, 88, 6]].forEach(function (f) { x.beginPath(); x.moveTo(f[0], f[1]); x.quadraticCurveTo(f[2], f[3], f[4], f[5]); x.stroke(); });
       for (var i = 0; i < 13; i++) fluff(x, rnd, 33 + i * 4.6, 27 + Math.sin(i) * 0.6, 4.6, 4.8, 150, 2.4);
       fluff(x, rnd, 101, 30, 7, 7, 420, 3.4);
-    },
+    }
+  var HATS = {
+    santa: function (x, rnd) { santaHat(x, rnd, ["#8e0a18", "#e0202f", "#a80f1e", "#5f0610"]); },
+    santagreen: function (x, rnd) { santaHat(x, rnd, ["#0d4a2a", "#23a05a", "#11673a", "#07301b"]); },
+    santapink: function (x, rnd) { santaHat(x, rnd, ["#a82a66", "#ff6fae", "#cf3f85", "#7a1548"]); },
+    santaplaid: function (x, rnd) { santaHat(x, rnd, ["#8e0a18", "#d81f2c", "#a80f1e", "#5f0610"], true); },
     party: function (x, rnd) {
       var cone = function (c) { c.moveTo(45, 26); c.lineTo(61.5, -11); c.lineTo(77, 26); c.quadraticCurveTo(61, 32, 45, 26); };
       solid(x, cone, ramp(x, 45, 0, 77, 0, ["#4b2a86", "#d9b6ff", "#8a55d0", "#3d1f70"]));
@@ -253,15 +263,23 @@
     spring: [["#4fc4a8", "#c9fff0", "#2f9c84"], ["#fff0b8", "#ff9fc4", "#8ec5ff"]],
     summer: [["#d60f6f", "#ff5cab", "#c40a62"], ["#35f0e0", "#4a6bff", "#d63ad8", "#ffb02e"]]
   };
-  function shades(name) {
+  function shades(name, cut) {
     var p = SHADES[name], style = p[2];
-    return layer("shades-" + name, function (x, rnd) {
+    if (style === "heart" || style === "goggles") cut = "own";
+    return layer("shades-" + name + "-" + cut, function (x, rnd) {
       var frame = ramp(x, 20, 46, 100, 62, p[0]);
       if (style === "goggles") return snow(x, rnd, frame, p[1]);
       function lens(c) {
         if (style === "heart") {
           [43, 77].forEach(function (m) {
             c.moveTo(m, 72); c.bezierCurveTo(m - 20, 61, m - 14, 47, m, 55); c.bezierCurveTo(m + 14, 47, m + 20, 61, m, 72);
+          });
+        } else if (cut === "round") {
+          [43, 77].forEach(function (m) { c.moveTo(m + 12, 60); c.arc(m, 60, 12, 0, 7); });
+        } else if (cut === "aviator") {
+          [[43, -1], [77, 1]].forEach(function (e) {
+            var m = e[0], o = e[1];
+            c.moveTo(m - 13, 52); c.quadraticCurveTo(m, 49, m + 13, 52); c.bezierCurveTo(m + 14 + o * 2, 66, m + o * 6, 76, m - o * 2, 73); c.bezierCurveTo(m - o * 12, 70, m - 14 + o * 2, 62, m - 13, 52);
           });
         } else {
           c.moveTo(29, 53); c.quadraticCurveTo(60, 45, 91, 53); c.quadraticCurveTo(92, 66, 82, 70); c.quadraticCurveTo(72, 73, 66, 66);
@@ -279,14 +297,16 @@
       function rim() {
         x.beginPath();
         if (style === "heart") { lens(x); x.moveTo(52, 57); x.quadraticCurveTo(60, 52, 68, 57); }
+        else if (cut === "round") { lens(x); x.moveTo(55, 57); x.quadraticCurveTo(60, 53, 65, 57); }
+        else if (cut === "aviator") { lens(x); x.moveTo(56, 52); x.quadraticCurveTo(60, 50, 64, 52); x.moveTo(55, 57); x.quadraticCurveTo(60, 54, 65, 57); }
         else { x.moveTo(28, 53); x.quadraticCurveTo(60, 43, 92, 53); }
         x.stroke();
       }
       x.save();
       x.shadowColor = "rgba(0,0,0,.6)"; x.shadowBlur = 6; x.shadowOffsetY = 3;
-      x.strokeStyle = frame; x.lineWidth = style === "heart" ? 3 : 5; rim();
+      x.strokeStyle = frame; x.lineWidth = style === "heart" || cut !== "wrap" ? 3 : 5; rim();
       x.restore();
-      if (style === "candy") { x.save(); x.strokeStyle = "#fff"; x.lineWidth = 5; x.setLineDash([3, 4]); x.lineCap = "butt"; rim(); x.restore(); }
+      if (style === "candy") { x.save(); x.strokeStyle = "#fff"; x.lineWidth = cut === "wrap" ? 5 : 3; x.setLineDash([3, 4]); x.lineCap = "butt"; rim(); x.restore(); }
       if (style === "tortoise") grain(x, rnd, function (c) { c.rect(16, 42, 88, 14); }, [28, 45, 64, 10], 0, [], 0, 0);
       if (style === "tortoise") for (var i = 0; i < 55; i++) {
         var t = rnd(), px = 28 + 64 * t, py = 53 - 20 * t * (1 - t);
@@ -294,7 +314,7 @@
         x.beginPath(); x.ellipse(px, py + (rnd() - 0.5) * 3, 0.8 + rnd() * 1.4, 0.7 + rnd(), rnd() * 3, 0, 7); x.fill();
       }
       x.strokeStyle = "rgba(255,255,255,.55)"; x.lineWidth = 0.8;
-      x.beginPath(); x.moveTo(34, 50); x.quadraticCurveTo(46, 46.5, 57, 46.3); x.stroke();
+      if (cut === "wrap") { x.beginPath(); x.moveTo(34, 50); x.quadraticCurveTo(46, 46.5, 57, 46.3); x.stroke(); }
       [31.5, 88.5].forEach(function (m) { x.fillStyle = ball(x, m, 53.5, 2.4, ["#fffbe0", "#e8b83a", "#7a5410"]); x.beginPath(); x.arc(m, 53.5, 2, 0, 7); x.fill(); });
     });
   }
@@ -491,7 +511,7 @@
     function pick(list) { return list[day % list.length]; }
     var cold = ["snow", "beanie"], warm = ["mtb", "moto", "cap", "straw"];
     if (md >= 1227 || md <= 102) return { shades: "newyear", hat: hat("party"), air: drift("\u2726", "#ffd27a") };
-    if (md >= 1201) return { shades: "christmas", hat: hat("santa"), air: drift("", "#eef5ff") };
+    if (md >= 1201) return { shades: "christmas", hat: hat(pick(["santa", "santagreen", "santaplaid", "santapink"])), air: drift("", "#eef5ff") };
     if (md >= 201 && md <= 214) return { shades: "valentine", hat: hat("flowers"), air: drift("\u2665", "#ff6fa5") };
     if (md >= 314 && md <= 317) return { shades: "stpatrick", hat: hat("flowers"), air: drift("\u2618", "#6fcf7c") };
     if (md >= 701 && md <= 704) return { shades: "july", hat: hat("straw"), air: drift("\u2605", "#ff6f6f") };
@@ -568,6 +588,7 @@
     [/corvette|\bvette\b|\bcars?\b/i, function () { return toy("corvette"); }],
     [/off-?road|jeep|4x4|overland/i, function () { return toy("jeep"); }],
     [/hik|camp|outdoor|adventur/i, function () { return toy("camp"); }],
+    [/coffee|emails?\b|morning/i, function () { return mug(); }],
     [/design|sketch|draw|idea|plan/i, function () {
       return layer("pad", function (x, rnd) {
         var page = box(83, 90, 30, 28, 2);
@@ -582,12 +603,23 @@
       });
     }]
   ];
+  function mug() {
+    return layer("mug", function (x, rnd) {
+      x.strokeStyle = ramp(x, 108, 100, 120, 114, ["#ffc3da", "#a93d68"]); x.lineWidth = 3.6; x.beginPath(); x.arc(108, 107, 7, -1.4, 1.4); x.stroke();
+      var body = function (c) { c.moveTo(87, 97); c.lineTo(110, 97); c.quadraticCurveTo(110, 119, 103, 118); c.lineTo(94, 118); c.quadraticCurveTo(87, 119, 87, 97); };
+      solid(x, body, ramp(x, 87, 0, 110, 0, ["#a93d68", "#ffb3d0", "#e0679a", "#8c2f55"]));
+      grain(x, rnd, body, [87, 97, 23, 22], 120, ["rgba(255,255,255,.5)"], 0.4, 0.6);
+      x.fillStyle = "#f7d9e5"; x.beginPath(); x.ellipse(98.5, 97, 11.5, 3.4, 0, 0, 7); x.fill();
+      x.fillStyle = ball(x, 98.5, 97, 10, ["#9a5a2c", "#4a2410"]); x.beginPath(); x.ellipse(98.5, 97.3, 10, 2.6, 0, 0, 7); x.fill();
+    }) + '<path class="bw-steam" d="M95 92q-5-6 0-12M102 92q-5-6 0-12" fill="none" stroke="#e8e8ee" stroke-width="2" stroke-linecap="round" filter="blur(1.2px)"/>';
+  }
   function prop(focus, now) {
     for (var i = 0; i < PROPS.length; i++) if (PROPS[i][0].test(focus || "")) return PROPS[i][1]();
     // December counts as snow season for what is beside him.
     var month = now.getMonth() + 1, day = Math.floor(now.getTime() / 864e5);
-    var list = month === 12 || month <= 3 ? ["board", "jeep", "corvette", "board", "camp"] : ["mtb", "moto", "jeep", "corvette", "camp"];
-    return toy(list[day % list.length]);
+    var list = month === 12 || month <= 3 ? ["board", "mug", "jeep", "corvette", "board", "mug", "camp"] : ["mtb", "mug", "moto", "jeep", "mug", "corvette", "camp"];
+    var item = list[day % list.length];
+    return item === "mug" ? mug() : toy(item);
   }
 
   // Walter's own sayings, one a day.
@@ -651,7 +683,8 @@
     function dress(focus) {
       var now = window.BearDate || new Date(), s = season(now);
       q(".bw-hat").innerHTML = s.hat;
-      q(".bw-shades").innerHTML = shades(s.shades);
+      // a different pair on different days
+      q(".bw-shades").innerHTML = shades(s.shades, ["wrap", "aviator", "round"][Math.floor(now.getTime() / 864e5) % 3]);
       q(".bw-air").innerHTML = s.air;
       q(".bw-prop").innerHTML = prop(focus, now);
     }
