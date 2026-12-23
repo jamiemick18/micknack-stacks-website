@@ -702,8 +702,14 @@
     };
     function row(m, list) {
       var card = el("div", "mail-row");
-      card.appendChild(el("p", "", m.action));
-      var small = el("p", "bear-small", (m.number ? m.number + " \u00b7 " : "") + m.from + " \u00b7 " + new Date(m.date).toLocaleDateString("en-US", { month: "short", day: "numeric" }) + " \u00b7 " + m.account);
+      // For a package, what was ordered leads and its progress follows.
+      if (m.what) card.appendChild(el("p", "mail-what", m.what));
+      card.appendChild(el("p", m.what ? "mail-status" : "", m.action));
+      if (list === "ships") {
+        if (!m.what) card.appendChild(el("p", "bear-small", "The email doesn\u2019t list the items."));
+        card.appendChild(el("p", "mail-carrier", (m.carrier || "Carrier not stated") + " \u00b7 " + (m.number || "no tracking number yet")));
+      }
+      var small = el("p", "bear-small", m.from + " \u00b7 " + new Date(m.date).toLocaleDateString("en-US", { month: "short", day: "numeric" }) + " \u00b7 " + m.account);
       card.appendChild(small);
       var bar = el("p", "mail-bar");
       function icon(node, name, label) {
@@ -724,8 +730,52 @@
       var done = el("button");
       done.type = "button";
       icon(done, list === "items" ? "check" : "cross", list === "items" ? "Done" : "Remove");
-      done.addEventListener("click", function () { call({ what: "done", id: m.id, account: m.account, list: list }); });
+      done.addEventListener("click", function () {
+        gone[list + m.id] = true;
+        card.remove();
+        call({ what: "done", id: m.id, account: m.account, list: list });
+      });
       card.appendChild(bar);
+
+      // Business or personal. Personal is grayed and left out of the money.
+      var pick = el("p", "mail-use");
+      [["business", "\ud83d\udcbc Business"], ["personal", "\ud83c\udfe0 Personal"]].forEach(function (u) {
+        var btn = el("button", "", u[1]);
+        btn.type = "button";
+        btn.setAttribute("aria-pressed", String((m.use || "business") === u[0]));
+        btn.addEventListener("click", function () {
+          if ((m.use || "business") === u[0] || busy) return;
+          marked[m.id] = u[0];
+          m.use = u[0];
+          paintMail(state.shop.mail);
+          call({ what: "mark", id: m.id, account: m.account, use: u[0] });
+        });
+        pick.appendChild(btn);
+      });
+      card.appendChild(pick);
+      // One receipt, partly personal: type what was for the business.
+      if (list === "receipts" && m.use !== "personal") {
+        var split = el("label", "mail-split", "Business part $");
+        var input = el("input");
+        input.type = "number";
+        input.min = "0";
+        input.step = "0.01";
+        input.inputMode = "decimal";
+        input.value = m.business !== undefined ? m.business : amount(m.action) || "";
+        input.addEventListener("change", function () {
+          if (input.value === "" || busy) return;
+          parts[m.id] = Number(input.value);
+          m.business = Number(input.value);
+          paintMail(state.shop.mail);
+          call({ what: "part", id: m.id, account: m.account, amount: m.business });
+        });
+        split.appendChild(input);
+        card.appendChild(split);
+      }
+      if (m.use === "personal") {
+        card.classList.add("personal");
+        card.appendChild(el("p", "bear-small", "Personal: not counted in your business finances."));
+      }
       return card;
     }
     // Everything is on show: one card each, nothing to open.
@@ -737,14 +787,44 @@
       return c;
     }
     function filled(icon, title, entries, list, empty) {
-      var c = card(icon, title, entries.length);
+      entries.forEach(function (m) {
+        if (marked[m.id]) m.use = marked[m.id];
+        if (parts[m.id] !== undefined) m.business = parts[m.id];
+      });
+      var c = card(icon, title, entries.filter(mine).length);
       var scroll = el("div", "mail-list");
+      entries = entries.filter(function (m) { return !gone[list + m.id]; });
+      c = card(icon, title, entries.filter(mine).length);
+      scroll = el("div", "mail-list");
       entries.forEach(function (m) { scroll.appendChild(row(m, list)); });
       if (!entries.length) scroll.appendChild(el("p", "bear-small", empty));
       c.appendChild(scroll);
       return c;
     }
-    var setupCard = null;
+    var setupCard = null, gone = {}, marked = {}, parts = {};
+
+    function business(m) { return m.business !== undefined ? m.business : amount(m.action); }
+
+    function amount(text) {
+      var found = String(text).match(/\$\s?(\d[\d,]*(\.\d{2})?)/);
+      return found ? Number(found[1].replace(/,/g, "")) : 0;
+    }
+    function mine(m) { return m.use !== "personal"; }
+    function download(receipts) {
+      function cell(v) {
+        var t = String(v);
+        if (/^[=+\-@]/.test(t)) t = "'" + t;
+        return '"' + t.replace(/"/g, '""') + '"';
+      }
+      var rows = [["Date", "Seller", "What", "Amount in email", "Business amount", "Email account", "Email"]].concat(receipts.filter(mine).map(function (m) {
+        return [new Date(m.date).toLocaleDateString("en-CA"), m.from, m.action, amount(m.action) || "", business(m) || "", m.account, m.link];
+      }));
+      var a = el("a");
+      a.href = URL.createObjectURL(new Blob(["\ufeff" + rows.map(function (r) { return r.map(cell).join(","); }).join("\r\n")], { type: "text/csv" }));
+      a.download = "micknack-business-receipts.csv";
+      a.click();
+      URL.revokeObjectURL(a.href);
+    }
     function paintMail(mail) {
       var box = q(".bear-mail");
       box.textContent = "";
@@ -752,7 +832,19 @@
       if (mail.accounts.length) {
         box.appendChild(filled("\u2709\ufe0f", "From your email", mail.items, "items", "Nothing needs you right now, bud."));
         box.appendChild(filled("\ud83d\udce6", "On the way", mail.ships, "ships", "No business packages spotted."));
-        box.appendChild(filled("\ud83e\uddfe", "Business receipts", mail.receipts, "receipts", "No receipts yet."));
+        var receipts = filled("\ud83e\uddfe", "Business receipts", mail.receipts, "receipts", "No receipts yet.");
+        var kept = mail.receipts.filter(function (m) { return mine(m) && !gone["receipts" + m.id]; });
+        if (kept.length) {
+          var total = kept.reduce(function (sum, m) { return sum + business(m); }, 0);
+          var line = el("div", "mail-total");
+          line.appendChild(el("span", "", "Business total: $" + total.toFixed(2) + " (from the emails and what you type)"));
+          var save = el("button", "", "\u2b07\ufe0f For finances");
+          save.type = "button";
+          save.addEventListener("click", function () { download(kept); });
+          line.appendChild(save);
+          receipts.insertBefore(line, receipts.querySelector(".mail-list"));
+        }
+        box.appendChild(receipts);
         box.appendChild(el("p", "bear-small mail-foot", "Checked hourly: " + mail.accounts.map(function (a) { return a.account; }).join(", ") + ". It can miss things."));
       }
       // Stays until both accounts are hooked up.
