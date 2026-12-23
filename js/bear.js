@@ -668,6 +668,7 @@
   window.Bear = function (host, ask) {
     host.className = "bear";
     host.innerHTML =
+      '<div class="bear-cheer" hidden></div><div class="bear-orders"></div>' +
       '<div class="bear-head">' + face() + '<div><b>Walter</b><span class="bear-date"></span><p class="bear-tip">Wakin\u2019 up, bud\u2026</p></div></div>' +
       '<p class="bear-saying"></p>' +
       '<p class="bear-focus" hidden></p>' +
@@ -692,6 +693,72 @@
     dress("");
     var today = window.BearDate || new Date();
     q(".bear-saying").textContent = "\u201c" + SAYINGS[Math.floor((today.getTime() - today.getTimezoneOffset() * 6e4) / 864e5) % SAYINGS.length] + "\u201d";
+
+    // A new sale gets a party, and every order a checklist until it has shipped.
+    var STEPS = [["make", "Make or pull the piece"], ["check", "Check it over"], ["pack", "Pack it with card and sticker"],
+      ["label", "Buy the shipping label"], ["tracking", "Send the tracking number"], ["shipped", "Drop it off and mark shipped"]];
+    var ticked = {};
+    function remembered() { try { return JSON.parse(localStorage.getItem("walterCheered")) || []; } catch (e) { return []; } }
+    function money(cents) { return "$" + (cents / 100).toFixed(2); }
+    function cheer(words) {
+      var c = q(".bear-cheer");
+      c.hidden = false;
+      c.textContent = "";
+      c.appendChild(el("b", "", words));
+      for (var i = 0; i < 36; i++) {
+        var bit = el("i");
+        bit.style.left = (i * 37 % 100) + "%";
+        bit.style.background = ["#ff9fc4", "#c7a6ff", "#ffd9a8", "#8fe0b0"][i % 4];
+        bit.style.animationDelay = (i % 9) * 0.12 + "s";
+        c.appendChild(bit);
+      }
+    }
+    function paintOrders(orders) {
+      var box = q(".bear-orders");
+      box.textContent = "";
+      if (!orders) return;
+      var seen = remembered(), fresh = orders.filter(function (o) { return seen.indexOf(o.id) < 0; });
+      if (fresh.length) {
+        var sum = fresh.reduce(function (t, o) { return t + o.cents; }, 0);
+        cheer("\ud83c\udf89 Cha-ching! " + (fresh.length > 1 ? fresh.length + " new sales" : "You made a sale") + ", " + money(sum) + "! Yew, way to send it, bud!");
+        try { localStorage.setItem("walterCheered", JSON.stringify(seen.concat(fresh.map(function (o) { return o.id; })).slice(-300))); } catch (e) {}
+      }
+      orders.forEach(function (o) {
+        var done = ticked[o.id] || (ticked[o.id] = o.done.slice());
+        var card = el("section", "mail-card order-card");
+        var h = el("h3", "", "\ud83d\udecd\ufe0f To ship: " + o.name);
+        var count = el("span", "mail-count");
+        h.appendChild(count);
+        card.appendChild(h);
+        card.appendChild(el("p", "mail-what", o.items.map(function (i) { return i.qty + " \u00d7 " + i.title; }).join(", ")));
+        card.appendChild(el("p", "bear-small", o.from + " \u00b7 " + o.at + " \u00b7 " + money(o.cents) + " \u00b7 " + o.where));
+        var note = el("p", "mail-status");
+        function show() {
+          count.textContent = done.length + "/" + STEPS.length;
+          note.textContent = done.length < STEPS.length ? "" : o.from === "Etsy" ? "All ticked. It stays here until Etsy shows it shipped." : "All done. Nice work, bud!";
+        }
+        STEPS.forEach(function (s) {
+          var line = el("label", "order-step");
+          var tick = el("input");
+          tick.type = "checkbox";
+          tick.checked = done.indexOf(s[0]) >= 0;
+          tick.addEventListener("change", function () {
+            var at = done.indexOf(s[0]);
+            if (tick.checked && at < 0) done.push(s[0]);
+            if (!tick.checked && at >= 0) done.splice(at, 1);
+            show();
+            if (done.length === STEPS.length) cheer("\ud83d\ude4c Order packed and gone. " + o.name + " is gonna love it!");
+            ask({ what: "steps", id: o.id, done: done }).catch(function () { note.textContent = "That tick didn\u2019t save. Tap it again."; });
+          });
+          line.appendChild(tick);
+          line.appendChild(el("span", "", s[1]));
+          card.appendChild(line);
+        });
+        card.appendChild(note);
+        show();
+        box.appendChild(card);
+      });
+    }
 
     // Email to-dos, packages and business receipts.
     var ICONS = {
@@ -888,6 +955,7 @@
 
     function paint(d) {
       state = d;
+      paintOrders(d.shop.orders);
       paintMail(d.shop.mail);
       dress(d.focus);
       q(".bear-date").textContent = d.today;
@@ -973,6 +1041,11 @@
     });
 
     call({ what: "load" });
+    // Look again now and then, so a sale shows up while the HUB is open.
+    var again = setInterval(function () {
+      if (!host.isConnected) return clearInterval(again);
+      if (!document.hidden && !busy && !box.value) call({ what: "load" });
+    }, 600000);
     return { refresh: function () { call({ what: "load" }); } };
   };
 })();

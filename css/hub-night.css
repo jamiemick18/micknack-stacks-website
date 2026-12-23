@@ -170,3 +170,13 @@ details.more .tiles { margin-top: 10px; }
 .bear .mail-total button { border: 1px solid rgba(255,255,255,.18); border-radius: 999px; }
 .bear .mail-split { display: flex; align-items: center; gap: 8px; margin: 8px 0 0; font-size: 13px; }
 .bear .mail-split input { width: 110px; border: 1px solid rgba(255,255,255,.18); border-radius: 10px; background: transparent; color: #f4eee9; font: inherit; font-size: 16px; padding: 6px 10px; }
+.bear .bear-orders { display: grid; gap: 14px; margin-bottom: 14px; }
+.bear .bear-orders:empty { display: none; }
+.bear .order-step { display: flex; align-items: center; gap: 10px; padding: 7px 0; cursor: pointer; }
+.bear .order-step input { width: 22px; height: 22px; accent-color: #ff9fc4; }
+.bear .order-step input:checked + span { text-decoration: line-through; opacity: .5; }
+.bear .bear-cheer { position: relative; overflow: hidden; border-radius: 18px; padding: 22px 16px; margin-bottom: 14px; text-align: center; background: linear-gradient(120deg, rgba(255,159,196,.25), rgba(199,166,255,.25)); font-size: 18px; }
+.bear .bear-cheer[hidden] { display: none; }
+.bear .bear-cheer i { position: absolute; top: -12px; width: 7px; height: 12px; border-radius: 2px; animation: bear-confetti 2.4s ease-in 3 both; }
+@keyframes bear-confetti { to { transform: translateY(160px) rotate(540deg); opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .bear .bear-cheer i { display: none; } }
