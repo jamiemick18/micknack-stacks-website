@@ -668,7 +668,7 @@
   window.Bear = function (host, ask) {
     host.className = "bear";
     host.innerHTML =
-      '<div class="bear-cheer" hidden></div><div class="bear-orders"></div>' +
+      '<div class="bear-cheer" hidden></div><nav class="bear-jump" aria-label="Jump to"></nav><div class="bear-orders"></div>' +
       '<div class="bear-head">' + face() + '<div><b>Walter</b><span class="bear-date"></span><p class="bear-tip">Wakin\u2019 up, bud\u2026</p></div></div>' +
       '<p class="bear-saying"></p>' +
       '<p class="bear-focus" hidden></p>' +
@@ -951,8 +951,12 @@
       box.textContent = "";
       if (!mail) return;
       if (mail.accounts.length) {
-        box.appendChild(filled("\u2709\ufe0f", "From your email", mail.items, "items", "Nothing needs you right now, bud."));
-        box.appendChild(filled("\ud83d\udce6", "On the way", mail.ships, "ships", "No business packages spotted."));
+        var mailCard = filled("\u2709\ufe0f", "From your email", mail.items, "items", "Nothing needs you right now, bud.");
+        mailCard.setAttribute("data-part", "items");
+        box.appendChild(mailCard);
+        var shipCard = filled("\ud83d\udce6", "On the way", mail.ships, "ships", "No business packages spotted.");
+        shipCard.setAttribute("data-part", "ships");
+        box.appendChild(shipCard);
         var receipts = filled("\ud83e\uddfe", "Business receipts", mail.receipts, "receipts", "No receipts yet.");
         var kept = mail.receipts.filter(function (m) { return mine(m) && !gone["receipts" + m.id]; });
         if (kept.length) {
@@ -965,6 +969,7 @@
           line.appendChild(save);
           receipts.insertBefore(line, receipts.querySelector(".mail-list"));
         }
+        receipts.setAttribute("data-part", "receipts");
         box.appendChild(receipts);
         box.appendChild(el("p", "bear-small mail-foot", "Checked hourly: " + mail.accounts.map(function (a) { return a.account; }).join(", ") + ". It can miss things."));
       }
@@ -1007,11 +1012,34 @@
       return more;
     }
 
+    // A row of shortcuts to each part of the page. Only parts with something in them.
+    var PARTS = [["\ud83d\udecd\ufe0f", "Orders", ".order-card"], ["\ud83d\udc3b", "Walter", ".bear-head"], ["\ud83c\udfac", "Film", ".bear-plan .mail-card"],
+      ["\u2709\ufe0f", "Email", "[data-part=items], .mail-setup"], ["\ud83d\udce6", "Shipping", "[data-part=ships]"], ["\ud83e\uddfe", "Receipts", "[data-part=receipts]"]];
+    function paintJump() {
+      var bar = q(".bear-jump"), header = document.querySelector("header");
+      var top = header && getComputedStyle(header).position === "sticky" ? header.offsetHeight : 0;
+      bar.style.top = top + "px";
+      bar.textContent = "";
+      PARTS.forEach(function (p) {
+        if (!q(p[2])) return;
+        var b = el("button");
+        b.type = "button";
+        b.appendChild(el("span", "", p[0]));
+        b.appendChild(el("small", "", p[1]));
+        b.addEventListener("click", function () {
+          var target = q(p[2]);
+          if (target) window.scrollBy({ top: target.getBoundingClientRect().top - top - bar.offsetHeight - 10, behavior: "smooth" });
+        });
+        bar.appendChild(b);
+      });
+    }
+
     function paint(d) {
       state = d;
       paintOrders(d.shop.orders);
       paintPlan(d.shop.videos);
       paintMail(d.shop.mail);
+      paintJump();
       dress(d.focus);
       q(".bear-date").textContent = d.today;
       q(".bear-tip").textContent = d.tip || "Whatcha makin\u2019 today, bud? I\u2019ll ride along, eh.";

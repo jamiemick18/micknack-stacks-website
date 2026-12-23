@@ -185,3 +185,7 @@ details.more .tiles { margin-top: 10px; }
 .bear .plan-item ol { margin: 6px 0; padding-left: 20px; font-size: 14px; }
 .bear .plan-caption { white-space: pre-line; font-size: 14px; color: #c9ccd4; user-select: all; }
 .bear .plan-item .mail-bar button, .bear .plan-more { border: 1px solid rgba(255,255,255,.18); border-radius: 999px; background: none; color: #f4eee9; font: inherit; font-size: 14px; padding: 8px 16px; margin: 4px 8px 0 0; cursor: pointer; }
+.bear .bear-jump { position: sticky; z-index: 8; display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 6px; margin: 0 0 14px; padding: 8px 0; background: #000; }
+.bear .bear-jump button { display: flex; flex-direction: column; align-items: center; gap: 2px; min-width: 0; padding: 8px 0 6px; border: 1px solid rgba(255,255,255,.14); border-radius: 14px; background: #131013; color: #f4eee9; font: inherit; cursor: pointer; }
+.bear .bear-jump span { font-size: 20px; line-height: 1; }
+.bear .bear-jump small { font-size: 10px; letter-spacing: 0; text-transform: none; }
