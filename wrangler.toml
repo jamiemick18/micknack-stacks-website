@@ -19,6 +19,10 @@ main = "worker/checkout-worker.js"
 compatibility_date = "2025-09-01"
 workers_dev = true
 
+# Looks for new Etsy sales, to send the phone a notice.
+[triggers]
+crons = ["*/15 * * * *"]
+
 [[kv_namespaces]]
 binding = "STOCK"
 id = "f70f2cf298f3407980145093e0a3a079"

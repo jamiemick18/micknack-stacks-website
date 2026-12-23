@@ -13,7 +13,8 @@ const WORKER = "https://micknack-checkout.jamie-mick18.workers.dev";
 const WORDS = {
   custom: { title: "New custom request", body: "Someone has described a piece they want." },
   review: { title: "New review waiting", body: "Read it before it goes up." },
-  order: { title: "You sold something", body: "An order came through your own site." },
+  order: { title: "\ud83c\udf89 Cha-ching! You made a sale!", body: "From your website. Way to send it! Tap for your checklist." },
+  etsy: { title: "\ud83c\udf89 Cha-ching! Etsy sale!", body: "Yew, way to send it! Tap for your checklist." },
   test: { title: "Notifications are on", body: "This is what they will look like." },
 };
 

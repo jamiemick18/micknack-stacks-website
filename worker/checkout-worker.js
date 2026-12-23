@@ -2205,7 +2205,23 @@ async function handleCheckout(request, env, cors, origin) {
   }
 }
 
+// Etsy does not call us when something sells, so look every quarter hour.
+async function checkEtsySales(env) {
+  const orders = await hubOrders(env);
+  if (!orders.etsy.ok) return;
+  const before = await env.STOCK.get("etsy:seen", "json");
+  const fresh = orders.etsy.open.filter((o) => !(before || []).includes(o.id));
+  // The very first look only remembers what is already there.
+  if (before && !fresh.length) return;
+  await env.STOCK.put("etsy:seen", JSON.stringify([...(before || []), ...fresh.map((o) => o.id)].slice(-300)));
+  if (before) await notifyPhone(env, "etsy");
+}
+
 export default {
+  async scheduled(event, env, ctx) {
+    ctx.waitUntil(checkEtsySales(env));
+  },
+
   async fetch(request, env) {
     const origin = request.headers.get("Origin") || "";
     const cors = corsHeaders(origin);
