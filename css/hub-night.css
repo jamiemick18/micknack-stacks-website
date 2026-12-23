@@ -88,7 +88,7 @@ details.more .tiles { margin-top: 10px; }
 /* ---- Walter ---- */
 .bear { max-width: 760px; margin: 6px auto 26px; }
 .bear-head { display: flex; gap: 14px; align-items: flex-start; }
-.bear-head svg { width: 96px; flex: none; }
+.bear-head svg { width: 132px; flex: none; }
 .bear-head > div { background: var(--card, #131013); border: 1px solid var(--line); border-radius: 18px; padding: 12px 16px; flex: 1; }
 .bear-head b { font-size: 1.15rem; margin-right: 8px; color: #ff9fc4; }
 .bear-date, .bear-small { color: var(--muted); font-size: .76rem; }
@@ -115,3 +115,25 @@ details.more .tiles { margin-top: 10px; }
 .bear .bear-who { color: #ff9fc4; font-size: 13px; text-decoration: none; }
 .bear .bear-links { display: flex; flex-wrap: wrap; gap: 8px; }
 .bear .bear-links a { border: 1px solid rgba(255,255,255,.18); border-radius: 999px; padding: 6px 14px; color: #f4eee9; font-size: 13px; text-decoration: none; }
+
+/* Walter moves: he breathes, blinks, and tips his head while thinking. */
+.bear svg { overflow: visible; }
+.bear .bw-bear { transform-origin: 60px 110px; animation: bw-breathe 4.5s ease-in-out infinite; }
+.bear.thinking .bw-bear { animation: bw-think 1.6s ease-in-out infinite; }
+.bear .bw-lid { transform-box: fill-box; transform-origin: top; transform: scaleY(0); animation: bw-blink 5.5s infinite; }
+.bear .bw-fall { animation: bw-fall 5.5s linear infinite; }
+.bear .bw-work { animation: bw-work .9s ease-in-out infinite; }
+.bear .bw-bob { animation: bw-bob 1.8s ease-in-out infinite; }
+.bear .bw-flame { transform-box: fill-box; transform-origin: bottom; animation: bw-flame .45s ease-in-out infinite alternate; }
+.bear .bw-flash { animation: bw-flash 3s infinite; }
+.bear .bw-rise, .bear .bw-steam { animation: bw-rise 2.4s ease-out infinite; }
+@keyframes bw-breathe { 50% { transform: scale(1.015, 1.028); } }
+@keyframes bw-think { 25% { transform: rotate(-4deg); } 75% { transform: rotate(4deg); } }
+@keyframes bw-blink { 0%, 93%, 100% { transform: scaleY(0); } 96% { transform: scaleY(1); } }
+@keyframes bw-fall { from { transform: translateY(-14px); opacity: 1; } to { transform: translateY(124px); opacity: 0; } }
+@keyframes bw-work { 50% { transform: translate(-4px, 4px); } }
+@keyframes bw-bob { 50% { transform: translateY(-4px); } }
+@keyframes bw-flame { to { transform: scale(.85, 1.15); } }
+@keyframes bw-flash { 0%, 86%, 100% { opacity: .2; } 90% { opacity: 1; } }
+@keyframes bw-rise { from { transform: translateY(4px); opacity: 1; } to { transform: translateY(-14px); opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .bear svg * { animation: none !important; } }
