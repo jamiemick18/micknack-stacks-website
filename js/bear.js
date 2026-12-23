@@ -867,6 +867,7 @@
         btn.addEventListener("click", function () {
           if ((m.use || "business") === u[0] || busy) return;
           marked[m.id] = u[0];
+          m.guessed = false;
           m.use = u[0];
           paintMail(state.shop.mail);
           call({ what: "mark", id: m.id, account: m.account, use: u[0] });
@@ -874,6 +875,7 @@
         pick.appendChild(btn);
       });
       card.appendChild(pick);
+      if (m.guessed) card.appendChild(el("p", "bear-small", "Walter\u2019s guess. Tap the other one if he got it wrong."));
       // One receipt, partly personal: type what was for the business.
       if (list === "receipts" && m.use !== "personal") {
         var split = el("label", "mail-split", "Business part $");
