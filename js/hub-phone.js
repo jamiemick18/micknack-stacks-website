@@ -18,6 +18,7 @@
 
   var pass = "";
   var titles = {};          // piece id -> name, from the shop's own data
+  var photos = {};          // piece id -> first photo
   var view = "today";
   var cache = {};
 
@@ -90,7 +91,10 @@
   // The shop's own catalog gives pieces their names. It is a plain file on
   // the same site, so no password is involved and nothing private is in it.
   function loadTitles() {
-    var add = function (id, title) { titles[String(id)] = String(title || "").split("|")[0].trim(); };
+    var add = function (id, title, photo) {
+      titles[String(id)] = String(title || "").split("|")[0].trim();
+      photos[String(id)] = photo || "";
+    };
     // The catalog is a big file and arrives after the first screen is drawn,
     // so whatever is on show gets drawn again with the names filled in.
     var done = function () { render(); };
@@ -98,14 +102,14 @@
     s1.src = "data/products.js";
     s1.onload = function () {
       var data = window.MICKNACK_PRODUCTS || {};
-      (data.listings || []).forEach(function (l) { add(l.listing_id, l.title); });
+      (data.listings || []).forEach(function (l) { add(l.listing_id, l.title, (l.images || [])[0]); });
       done();
     };
     document.head.appendChild(s1);
     var s2 = document.createElement("script");
     s2.src = "data/extra-products.js";
     s2.onload = function () {
-      (window.MICKNACK_EXTRA_PRODUCTS || []).forEach(function (e) { add(e.id, e.title); });
+      (window.MICKNACK_EXTRA_PRODUCTS || []).forEach(function (e) { add(e.id, e.title, (e.images || [])[0]); });
       done();
     };
     document.head.appendChild(s2);
@@ -535,6 +539,8 @@
     if (view === "today") return renderToday();
     if (view === "orders") return renderOrders();
     if (view === "stock") return renderStock();
+    if (view === "pins") return renderPins();
+    if (view === "videos") return renderVideos();
     if (view === "shelf") return renderShelf();
     if (view === "requests") return renderRequests();
     if (view === "reviews") return renderReviews();
@@ -885,6 +891,146 @@
         });
       }
     }).catch(function (err) { host.innerHTML = ""; say(err.message, true); });
+  }
+
+  // ---- pins and videos ----------------------------------------------------
+  //
+  // The same lists the desktop's Studio shows. A tap changes what is on screen
+  // from what was just saved, not by reading back, which can lag a moment.
+
+  function readStudio(list) {
+    return ask("studio", { what: "read", list: list }).then(function (d) {
+      return (cache[list] = d.docs);
+    });
+  }
+
+  function setStatus(button, list, id, status, redraw) {
+    button.disabled = true;
+    return ask("studio", { what: "write", list: list, id: id, value: { status: status }, merge: true })
+      .then(function () {
+        cache[list][id].status = status;
+        redraw();
+      })
+      .catch(function (err) { button.disabled = false; say(err.message, true); });
+  }
+
+  function copy(button, text) {
+    var was = button.textContent;
+    var done = function (word) {
+      button.textContent = word;
+      setTimeout(function () { button.textContent = was; }, 1400);
+    };
+    if (!navigator.clipboard) return done("Cannot copy here");
+    navigator.clipboard.writeText(text || "").then(
+      function () { done("Copied"); },
+      function () { done("Cannot copy here"); });
+  }
+
+  function day(date) {
+    return date ? new Date(date + "T12:00").toLocaleDateString("en-US", { weekday: "short", month: "short", day: "numeric" }) : "";
+  }
+
+  // Quotes matter in here: these values go inside an attribute.
+  function attr(value) {
+    return esc(value).replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+  }
+
+  function picture(url) {
+    return url ? "<img class='shot' loading='lazy' alt='' src='" + attr(url) + "'>" : "";
+  }
+
+  function button(label, name, id, ghost) {
+    return "<button class='act" + (ghost ? " ghost" : "") + "' data-" + name + "='" + attr(id) + "'>" + label + "</button>";
+  }
+
+  function byDate(list) {
+    return Object.keys(list).sort(function (a, b) {
+      return (list[a].date + a).localeCompare(list[b].date + b, undefined, { numeric: true });
+    });
+  }
+
+  function renderPins() {
+    var host = document.getElementById("v-pins");
+    if (cache.pins) paintPins();
+    else host.innerHTML = "<p class='note'>Loading…</p>";
+    readStudio("pins").then(paintPins).catch(function (err) { say(err.message, true); });
+  }
+
+  function paintPins() {
+    var host = document.getElementById("v-pins");
+    var pins = cache.pins;
+    var ids = byDate(pins).filter(function (id) { return pins[id].status === "new" || pins[id].status === "approved"; });
+    var h = ids.length ? "" : "<p class='note'>No pins waiting.</p>";
+
+    ids.forEach(function (id) {
+      var p = pins[id];
+      var ok = p.status === "approved";
+      h += "<div class='card" + (ok ? " live" : "") + "'>" + picture(p.image) +
+        "<div class='rowtop'><b>" + esc(p.title) + "</b></div>" +
+        "<p>" + esc(p.description) + "</p>" +
+        "<p class='meta'>" + esc(p.board) + " · " + esc(day(p.date)) + (ok ? " · approved" : "") + "</p>" +
+        "<div class='foot'>" +
+        (ok ? button("Mark posted", "posted", id) + button("Undo", "undo", id, true)
+            : button("Approve", "approve", id) + button("Skip", "skip", id, true)) +
+        "</div><div class='foot'>" +
+        button("Copy title", "title", id, true) + button("Copy text", "text", id, true) +
+        button("Copy link", "link", id, true) +
+        (/^https:/.test(p.image || "") ? "<a href='" + attr(p.image) + "' target='_blank' rel='noopener'>Open photo &#8599;</a>" : "") +
+        "</div></div>";
+    });
+    host.innerHTML = h;
+
+    var change = function (status) {
+      return function (b, id) { setStatus(b, "pins", id, status, paintPins); };
+    };
+    wire(host, "approve", change("approved"));
+    wire(host, "skip", change("skipped"));
+    wire(host, "undo", change("new"));
+    wire(host, "posted", change("posted"));
+    wire(host, "title", function (b, id) { copy(b, pins[id].title); });
+    wire(host, "text", function (b, id) { copy(b, pins[id].description); });
+    wire(host, "link", function (b, id) { copy(b, pins[id].link); });
+  }
+
+  function renderVideos() {
+    var host = document.getElementById("v-videos");
+    if (cache.videos && cache.notes) paintVideos();
+    else host.innerHTML = "<p class='note'>Loading…</p>";
+    Promise.all([readStudio("videos"), readStudio("notes")])
+      .then(paintVideos)
+      .catch(function (err) { say(err.message, true); });
+  }
+
+  function paintVideos() {
+    var host = document.getElementById("v-videos");
+    var videos = cache.videos;
+    var notes = cache.notes || {};
+    var ids = byDate(videos).filter(function (id) { return videos[id].status !== "done"; });
+    var h = notes.review && notes.review.text ? "<p class='note'>" + esc(notes.review.text) + "</p>" : "";
+    if (!ids.length) h += "<p class='note'>No videos waiting.</p>";
+
+    ids.forEach(function (id) {
+      var v = videos[id];
+      h += "<div class='card'>" + picture(photos[v.piece_id]) +
+        "<p class='meta'>Post " + esc(day(v.date)) + "</p>" +
+        "<div class='rowtop'><b>" + esc(v.piece) + "</b></div>" +
+        "<p>On screen: “" + esc(v.onscreen) + "”</p><ul class='items'>" +
+        (v.shots || []).map(function (s) { return "<li>" + esc(s) + "</li>"; }).join("") +
+        "</ul><p>" + esc(v.caption) + "</p><p class='meta'>" + esc(v.hashtags) + "</p>" +
+        "<div class='foot'>" + button("Copy caption", "caption", id) + button("Mark posted", "done", id, true) +
+        "</div></div>";
+    });
+
+    var hooks = (notes.hooks && notes.hooks.items) || [];
+    if (hooks.length) {
+      h += "<h2>Hook bank · tap to copy</h2>";
+      hooks.forEach(function (text, i) { h += "<button class='hook' data-hook='" + i + "'>" + esc(text) + "</button>"; });
+    }
+    host.innerHTML = h;
+
+    wire(host, "caption", function (b, id) { copy(b, videos[id].caption + "\n\n" + videos[id].hashtags); });
+    wire(host, "done", function (b, id) { setStatus(b, "videos", id, "done", paintVideos); });
+    wire(host, "hook", function (b, i) { copy(b, hooks[i]); });
   }
 
   // ---- odds and ends -----------------------------------------------------

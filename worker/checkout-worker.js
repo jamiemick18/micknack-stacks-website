@@ -1450,6 +1450,44 @@ async function hubSummary(env) {
   };
 }
 
+// Pins, videos and the hook bank, shared by the phone and the desktop HUB. One
+// key per item, so ticking several in a row never writes the same key twice.
+// Money and pitches are deliberately not here: they stay on the computer.
+const STUDIO_LISTS = ["pins", "videos", "notes"];
+
+async function handleStudio(env, body) {
+  const list = String(body.list || "");
+  if (!STUDIO_LISTS.includes(list)) return { error: "No such list." };
+  const prefix = `studio:${list}:`;
+
+  if (body.what === "read") {
+    const docs = {};
+    let cursor;
+    do {
+      const page = await env.STOCK.list({ prefix, cursor });
+      for (const key of page.keys) {
+        const value = await env.STOCK.get(key.name, "json");
+        if (value) docs[key.name.slice(prefix.length)] = value;
+      }
+      cursor = page.list_complete ? null : page.cursor;
+    } while (cursor);
+    return { ok: true, docs };
+  }
+
+  if (body.what === "write") {
+    const id = String(body.id || "");
+    const value = body.value;
+    if (!/^[\w-]{1,80}$/.test(id) || !value || typeof value !== "object") return { error: "Could not save that." };
+    const next = body.merge ? { ...(await env.STOCK.get(prefix + id, "json")), ...value } : value;
+    const text = JSON.stringify(next);
+    if (text.length > 10000) return { error: "That is too long to save." };
+    await env.STOCK.put(prefix + id, text);
+    return { ok: true };
+  }
+
+  return { error: "Nothing to do." };
+}
+
 async function handleHub(request, env, cors) {
   const guard = await hubGuard(request, env);
   if (!guard.ok) return json({ error: guard.error }, guard.status, cors);
@@ -1505,6 +1543,11 @@ async function handleHub(request, env, cors) {
     } catch (err) {
       return json({ error: err.message }, 500, cors);
     }
+  }
+
+  if (action === "studio") {
+    const done = await handleStudio(env, body);
+    return json(done, done.error ? 400 : 200, cors);
   }
 
   if (action === "summary") return json({ ok: true, summary: await hubSummary(env) }, 200, cors);
