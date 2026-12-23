@@ -78,14 +78,7 @@
           '<ellipse class="bw-lid" cx="' + x + '" cy="58.5" rx="4.1" ry="3.2" fill="#3a2414"/>' +
           '<path d="M' + (x - 5) + " 57Q" + x + " 53 " + (x + 5) + ' 57" stroke="#1d1008" stroke-width="1.3" fill="none" stroke-linecap="round"/></g>';
       }).join("") +
-      // wraparound mirror shades, loud on purpose
-      '<defs><linearGradient id="bw-lens" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#35f0e0"/><stop offset=".35" stop-color="#4a6bff"/>' +
-      '<stop offset=".65" stop-color="#d63ad8"/><stop offset="1" stop-color="#ffb02e"/></linearGradient></defs>' +
-      '<path d="M31 55L17 50M89 55L103 50" stroke="#ff2e93" stroke-width="3.500" stroke-linecap="round"/>' +
-      '<path d="M29 53Q60 45 91 53Q92 66 82 70Q72 73 66 66Q63 61 60 61Q57 61 54 66Q48 73 38 70Q28 66 29 53Z" fill="url(#bw-lens)" fill-opacity=".93" stroke="#141018" stroke-width="1.6"/>' +
-      '<path d="M28 53Q60 43 92 53" fill="none" stroke="#ff2e93" stroke-width="4.500" stroke-linecap="round"/>' +
-      '<path d="M37 56l9-1.500-8 12zM47 54.500l3-.400-8 12z" fill="#fff" opacity=".45"/>' +
-      '<circle cx="31.500" cy="53.500" r="2" fill="#f8e53a"/><circle cx="88.500" cy="53.500" r="2" fill="#f8e53a"/>' +
+      '<g class="bw-shades"></g>' +
       '<g class="bw-hat"></g></g><g class="bw-prop"></g><g class="bw-air"></g></svg>';
   }
 
@@ -226,6 +219,97 @@
   }
   function moving(cls, key, draw) { return '<g class="' + cls + '">' + layer(key, draw) + "</g>"; }
 
+  // Wraparound shades in the colours of the time of year. Frame, then lens.
+  var SHADES = {
+    christmas: [["#c1121f", "#ff4a55", "#8e0a18"], ["#0f5c34", "#3fbf73", "#f2c94c"], "candy"],
+    newyear: [["#8a6420", "#ffe7a3", "#a67c2a"], ["#2b1b5e", "#9b6bff", "#ffd27a"]],
+    valentine: [["#a3103a", "#ff5c8a", "#8c0d32"], ["#ff9fc4", "#ff3d77", "#7a1246"], "heart"],
+    stpatrick: [["#1d6b34", "#7fe08a", "#155427"], ["#f7e27a", "#4fbf5a", "#0f5c34"]],
+    july: [["#1f3fa8", "#f4f6ff", "#c1121f"], ["#1f3fa8", "#7b5ad6", "#ff4a55"]],
+    halloween: [["#0c0a10", "#3a3344", "#0c0a10"], ["#ffb02e", "#ff6a00", "#5b1a8a"]],
+    autumn: [["#3a1d0a", "#b06a2c", "#2a1406"], ["#ffd58a", "#c96a1a", "#5a2708"], "tortoise"],
+    winter: [["#10131a", "#4a5262", "#10131a"], ["#ffe27a", "#ff6a3d", "#b02a8f", "#2b3fbf"], "goggles"],
+    spring: [["#4fc4a8", "#c9fff0", "#2f9c84"], ["#fff0b8", "#ff9fc4", "#8ec5ff"]],
+    summer: [["#d60f6f", "#ff5cab", "#c40a62"], ["#35f0e0", "#4a6bff", "#d63ad8", "#ffb02e"]]
+  };
+  function shades(name) {
+    var p = SHADES[name], style = p[2];
+    return layer("shades-" + name, function (x, rnd) {
+      var frame = ramp(x, 20, 46, 100, 62, p[0]);
+      if (style === "goggles") return snow(x, rnd, frame, p[1]);
+      function lens(c) {
+        if (style === "heart") {
+          [43, 77].forEach(function (m) {
+            c.moveTo(m, 72); c.bezierCurveTo(m - 20, 61, m - 14, 47, m, 55); c.bezierCurveTo(m + 14, 47, m + 20, 61, m, 72);
+          });
+        } else {
+          c.moveTo(29, 53); c.quadraticCurveTo(60, 45, 91, 53); c.quadraticCurveTo(92, 66, 82, 70); c.quadraticCurveTo(72, 73, 66, 66);
+          c.quadraticCurveTo(63, 61, 60, 61); c.quadraticCurveTo(57, 61, 54, 66); c.quadraticCurveTo(48, 73, 38, 70); c.quadraticCurveTo(28, 66, 29, 53);
+        }
+      }
+      x.strokeStyle = frame; x.lineWidth = 3.4;
+      x.beginPath(); x.moveTo(31, 55); x.lineTo(17, 50); x.moveTo(89, 55); x.lineTo(103, 50); x.stroke();
+      solid(x, lens, ramp(x, 30, 50, 90, 72, p[1]));
+      x.save(); x.beginPath(); lens(x); x.clip();
+      x.fillStyle = ramp(x, 0, 48, 0, 72, ["rgba(0,0,0,.45)", "rgba(0,0,0,0)", "rgba(255,255,255,.18)"]); x.fillRect(20, 40, 80, 36);
+      x.fillStyle = "rgba(255,255,255,.38)";
+      [[38, 9], [49, 3]].forEach(function (g) { x.beginPath(); x.moveTo(g[0], 52); x.lineTo(g[0] + g[1], 52); x.lineTo(g[0] + g[1] - 13, 74); x.lineTo(g[0] - 13, 74); x.fill(); });
+      x.restore();
+      function rim() {
+        x.beginPath();
+        if (style === "heart") { lens(x); x.moveTo(52, 57); x.quadraticCurveTo(60, 52, 68, 57); }
+        else { x.moveTo(28, 53); x.quadraticCurveTo(60, 43, 92, 53); }
+        x.stroke();
+      }
+      x.save();
+      x.shadowColor = "rgba(0,0,0,.6)"; x.shadowBlur = 6; x.shadowOffsetY = 3;
+      x.strokeStyle = frame; x.lineWidth = style === "heart" ? 3 : 5; rim();
+      x.restore();
+      if (style === "candy") { x.save(); x.strokeStyle = "#fff"; x.lineWidth = 5; x.setLineDash([3, 4]); x.lineCap = "butt"; rim(); x.restore(); }
+      if (style === "tortoise") grain(x, rnd, function (c) { c.rect(16, 42, 88, 14); }, [28, 45, 64, 10], 0, [], 0, 0);
+      if (style === "tortoise") for (var i = 0; i < 55; i++) {
+        var t = rnd(), px = 28 + 64 * t, py = 53 - 20 * t * (1 - t);
+        x.fillStyle = rnd() < 0.5 ? "rgba(25,10,2,.75)" : "rgba(226,160,80,.7)";
+        x.beginPath(); x.ellipse(px, py + (rnd() - 0.5) * 3, 0.8 + rnd() * 1.4, 0.7 + rnd(), rnd() * 3, 0, 7); x.fill();
+      }
+      x.strokeStyle = "rgba(255,255,255,.55)"; x.lineWidth = 0.8;
+      x.beginPath(); x.moveTo(34, 50); x.quadraticCurveTo(46, 46.5, 57, 46.3); x.stroke();
+      [31.5, 88.5].forEach(function (m) { x.fillStyle = ball(x, m, 53.5, 2.4, ["#fffbe0", "#e8b83a", "#7a5410"]); x.beginPath(); x.arc(m, 53.5, 2, 0, 7); x.fill(); });
+    });
+  }
+
+  // Snow goggles: a wide woven strap, foam padding, one big mirrored lens.
+  function snow(x, rnd, frame, colours) {
+    [[9, 30, 52], [90, 111, 52]].forEach(function (side) {
+      var strap = box(side[0], side[2], side[1] - side[0], 13, 2);
+      solid(x, strap, ramp(x, 0, 52, 0, 65, ["#2f7fc4", "#1b4f86", "#10304f"]));
+      grain(x, rnd, strap, [side[0], 52, side[1] - side[0], 13], 260, ["rgba(255,255,255,.3)", "rgba(0,0,0,.4)"], 1.6, 0.35, 0);
+      x.strokeStyle = "rgba(255,255,255,.8)"; x.lineWidth = 1.2;
+      x.beginPath(); x.moveTo(side[0], 58.5); x.lineTo(side[1], 58.5); x.stroke();
+    });
+    function shell(c) {
+      c.moveTo(24, 52); c.quadraticCurveTo(26, 42, 40, 42); c.quadraticCurveTo(60, 39, 80, 42); c.quadraticCurveTo(94, 42, 96, 52);
+      c.quadraticCurveTo(98, 70, 84, 74); c.quadraticCurveTo(72, 77, 66, 69); c.quadraticCurveTo(60, 63, 54, 69);
+      c.quadraticCurveTo(48, 77, 36, 74); c.quadraticCurveTo(22, 70, 24, 52);
+    }
+    function lens(c) {
+      c.moveTo(28, 52.500); c.quadraticCurveTo(30, 46, 41, 46); c.quadraticCurveTo(60, 43.500, 79, 46); c.quadraticCurveTo(90, 46, 92, 52.500);
+      c.quadraticCurveTo(93, 67, 83, 70); c.quadraticCurveTo(73, 72, 67, 65); c.quadraticCurveTo(60, 58, 53, 65);
+      c.quadraticCurveTo(47, 72, 37, 70); c.quadraticCurveTo(27, 67, 28, 52.500);
+    }
+    solid(x, shell, frame);
+    grain(x, rnd, shell, [22, 39, 76, 38], 900, ["rgba(255,255,255,.12)", "rgba(0,0,0,.35)"], 0.6, 0.5);
+    solid(x, lens, ramp(x, 30, 46, 90, 72, colours));
+    x.save(); x.beginPath(); lens(x); x.clip();
+    // snowy peaks reflected in the mirror
+    x.fillStyle = "rgba(20,25,70,.45)"; x.beginPath(); x.moveTo(28, 68); x.lineTo(42, 56); x.lineTo(50, 63); x.lineTo(63, 52); x.lineTo(76, 64); x.lineTo(83, 58); x.lineTo(93, 68); x.lineTo(93, 74); x.lineTo(28, 74); x.fill();
+    x.fillStyle = "rgba(240,250,255,.75)"; [[42, 56], [63, 52], [83, 58]].forEach(function (p) { x.beginPath(); x.moveTo(p[0], p[1]); x.lineTo(p[0] + 4, p[1] + 3.5); x.lineTo(p[0] - 4, p[1] + 3.5); x.fill(); });
+    x.fillStyle = "rgba(255,255,255,.35)";
+    [[40, 10], [53, 3]].forEach(function (g) { x.beginPath(); x.moveTo(g[0], 43); x.lineTo(g[0] + g[1], 43); x.lineTo(g[0] + g[1] - 16, 74); x.lineTo(g[0] - 16, 74); x.fill(); });
+    x.restore();
+    x.strokeStyle = "rgba(255,255,255,.5)"; x.lineWidth = 0.8; x.beginPath(); lens(x); x.stroke();
+  }
+
   function season(now) {
     var md = (now.getMonth() + 1) * 100 + now.getDate();
     function drift(mark, colour, spots) {
@@ -235,17 +319,17 @@
           : "<circle " + at + ' cx="' + p + '" cy="0" r="' + (1 + (i % 3) * 0.5) + '" opacity=".85" filter="blur(.6px)"/>';
       }).join("");
     }
-    if (md >= 1227 || md <= 102) return { hat: hat("party"), air: drift("\u2726", "#ffd27a") };
-    if (md >= 1201) return { hat: hat("santa"), air: drift("", "#eef5ff") };
-    if (md >= 201 && md <= 214) return { hat: hat("flowers"), air: drift("\u2665", "#ff6fa5") };
-    if (md >= 314 && md <= 317) return { hat: hat("flowers"), air: drift("\u2618", "#6fcf7c") };
-    if (md >= 701 && md <= 704) return { hat: hat("straw"), air: drift("\u2605", "#ff6f6f") };
-    if (md >= 1001 && md <= 1031) return { hat: hat("witch"), air: drift("", "#ff8a2b", [4, 110]) };
-    if (md >= 1101 && md <= 1130) return { hat: hat("beanie"), air: drift("\u2767", "#e08a3c") };
-    if (md >= 103 && md <= 319) return { hat: hat("beanie"), air: drift("", "#eef5ff") };
-    if (md <= 620) return { hat: hat("flowers"), air: drift("\u273f", "#ffc3da", [4, 110]) };
-    if (md <= 922) return { hat: hat("straw"), air: "" };
-    return { hat: "", air: drift("\u2767", "#e08a3c") };
+    if (md >= 1227 || md <= 102) return { shades: "newyear", hat: hat("party"), air: drift("\u2726", "#ffd27a") };
+    if (md >= 1201) return { shades: "christmas", hat: hat("santa"), air: drift("", "#eef5ff") };
+    if (md >= 201 && md <= 214) return { shades: "valentine", hat: hat("flowers"), air: drift("\u2665", "#ff6fa5") };
+    if (md >= 314 && md <= 317) return { shades: "stpatrick", hat: hat("flowers"), air: drift("\u2618", "#6fcf7c") };
+    if (md >= 701 && md <= 704) return { shades: "july", hat: hat("straw"), air: drift("\u2605", "#ff6f6f") };
+    if (md >= 1001 && md <= 1031) return { shades: "halloween", hat: hat("witch"), air: drift("", "#ff8a2b", [4, 110]) };
+    if (md >= 1101 && md <= 1130) return { shades: "autumn", hat: hat("beanie"), air: drift("\u2767", "#e08a3c") };
+    if (md >= 103 && md <= 319) return { shades: "winter", hat: hat("beanie"), air: drift("", "#eef5ff") };
+    if (md <= 620) return { shades: "spring", hat: hat("flowers"), air: drift("\u273f", "#ffc3da", [4, 110]) };
+    if (md <= 922) return { shades: "summer", hat: hat("straw"), air: "" };
+    return { shades: "autumn", hat: "", air: drift("\u2767", "#e08a3c") };
   }
 
   // What he is busy with, from what Jamie says today is about.
@@ -362,6 +446,7 @@
     function dress(focus) {
       var s = season(window.BearDate || new Date());
       q(".bw-hat").innerHTML = s.hat;
+      q(".bw-shades").innerHTML = shades(s.shades);
       q(".bw-air").innerHTML = s.air;
       q(".bw-prop").innerHTML = prop(focus);
     }
