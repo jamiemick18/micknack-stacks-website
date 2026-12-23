@@ -84,3 +84,31 @@ main .card a + a { margin-left: 16px; }
 details.more { margin-top: 26px; }
 details.more summary { cursor: pointer; padding: 12px 0; color: var(--muted); font-size: .72rem; letter-spacing: .14em; text-transform: uppercase; border-top: 1px solid var(--line); }
 details.more .tiles { margin-top: 10px; }
+
+/* ---- Walter ---- */
+.bear { max-width: 760px; margin: 6px auto 26px; }
+.bear-head { display: flex; gap: 14px; align-items: flex-start; }
+.bear-head svg { width: 96px; flex: none; }
+.bear-head > div { background: var(--card, #131013); border: 1px solid var(--line); border-radius: 18px; padding: 12px 16px; flex: 1; }
+.bear-head b { font-size: 1.15rem; margin-right: 8px; color: #ff9fc4; }
+.bear-date, .bear-small { color: var(--muted); font-size: .76rem; }
+.bear-tip { margin: 6px 0 0; line-height: 1.55; }
+.bear-focus { margin: 12px 0 0; padding: 8px 14px; border: 1px dashed #ff9fc4; border-radius: 99px; font-size: .86rem; }
+.bear-chat { display: flex; flex-direction: column; gap: 8px; max-height: 46vh; overflow-y: auto; margin: 12px 0; }
+.bear-chat p { margin: 0; padding: 10px 14px; border-radius: 16px; max-width: 86%; white-space: pre-wrap; line-height: 1.5; }
+.bear-chat .her { background: #1d181c; align-self: flex-start; }
+.bear-chat .me { background: #3a2334; align-self: flex-end; }
+.bear-ideas { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; }
+.bear .bear-ideas button { background: none; border: 1px solid var(--line); color: var(--ink); border-radius: 99px; padding: 8px 12px; font-size: .78rem; font-weight: 400; width: auto; }
+.bear-form { display: flex; gap: 8px; align-items: stretch; margin: 0; }
+.bear-form textarea { flex: 1; min-width: 0; resize: vertical; border-radius: 16px; border: 1px solid var(--line); background: #0d0b0e; color: var(--ink); padding: 12px 14px; font: inherit; font-size: 16px; }
+.bear .bear-form button { width: auto; padding: 0 20px; }
+.bear .bear-small button { background: none; border: 0; padding: 0; color: var(--muted); text-decoration: underline; font-size: .76rem; font-weight: 400; width: auto; }
+.bear h3 { font-size: .72rem; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); margin: 22px 0 10px; }
+.bear blockquote { margin: 0 0 8px; padding: 10px 14px; background: var(--card, #131013); border: 1px solid var(--line); border-radius: 14px; }
+.bear blockquote p { margin: 4px 0 0; font-size: .9rem; }
+.bear .stars { color: #ffd0b0; letter-spacing: .1em; }
+.phone #app .hero { max-width: 250px; }
+.phone:has(#v-today.on) #page-title, .desk[data-view=home] .hello, .desk[data-view=home] #home-sub:not(.changed) { display: none; }
+.desk[data-view=home] .hero { width: min(100%, 360px); }
+.bear .bear-form button { border-radius: 16px; }

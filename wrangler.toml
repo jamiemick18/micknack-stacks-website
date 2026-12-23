@@ -22,3 +22,7 @@ workers_dev = true
 [[kv_namespaces]]
 binding = "STOCK"
 id = "f70f2cf298f3407980145093e0a3a079"
+
+# Walter, the HUB bear. Cloudflare's free daily AI allowance; no key.
+[ai]
+binding = "AI"

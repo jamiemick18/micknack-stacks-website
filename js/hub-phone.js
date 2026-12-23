@@ -549,7 +549,11 @@
   // ---- today -------------------------------------------------------------
 
   function renderToday() {
-    var host = document.getElementById("v-today");
+    // Walter is set up once and left alone, so a half-typed message survives.
+    if (!cache.bear) {
+      cache.bear = window.Bear(document.getElementById("bear"), function (extra) { return ask("bear", extra); });
+    }
+    var host = document.getElementById("today-rest");
     if (!cache.summary) host.innerHTML = "<p class='note'>Loading…</p>";
 
     ask("summary").then(function (body) {
@@ -559,11 +563,11 @@
 
       var h = "<h2>Needs you</h2><div class='tiles' id='needs'></div>";
 
+      // Money and the rest are a tap away, under the bear.
+      h += "<details class='more'><summary>Money, numbers, links and notifications</summary>";
       h += "<h2 id='money-head'>Money, last 30 days</h2><div id='money-body'>" +
         "<div class='card'><p class='meta'>Asking Etsy and Stripe…</p></div></div>";
 
-      // Worth a look now and then, not every morning, so it stays folded away.
-      h += "<details class='more'><summary>Numbers, links and notifications</summary>";
       h += "<div class='tiles'>" + tile(s.views.site, "visits here") + tile(s.total_hearts, "hearts") +
         tile(s.sold_out, "sold out", s.sold_out > 0) + "</div>";
 
@@ -594,11 +598,10 @@
       var open = was && was.open;
       host.innerHTML = h;
       host.querySelector("details").open = open;
+      loadMoney();
       paintNeeds();
       paintPush();
     }).catch(function (err) { say(err.message, true); });
-
-    loadMoney();
 
     // The orders badge needs its own answer; it is the thing most worth
     // knowing before you even choose a tab.
