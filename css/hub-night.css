@@ -138,3 +138,24 @@ details.more .tiles { margin-top: 10px; }
 @keyframes bw-rise { from { transform: translateY(4px); opacity: 1; } to { transform: translateY(-14px); opacity: 0; } }
 @media (prefers-reduced-motion: reduce) { .bear svg * { animation: none !important; } }
 .bear .bear-saying { margin: 12px 0 0; padding: 10px 16px; border-left: 3px solid #f3c56b; font-style: italic; color: #f4e3c4; }
+.bear .mail-row { border: 1px solid var(--line, rgba(255,255,255,.14)); border-radius: 14px; padding: 10px 14px; margin: 0 0 8px; background: var(--card, #131013); }
+.bear .mail-row p { margin: 0 0 4px; overflow-wrap: anywhere; }
+.bear .mail-bar { display: flex; flex-wrap: wrap; gap: 8px; }
+.bear .mail-bar a, .bear .mail-bar button { border: 1px solid rgba(255,255,255,.18); border-radius: 999px; padding: 6px 14px; color: #f4eee9; background: none; font: inherit; font-size: 13px; text-decoration: none; cursor: pointer; }
+.bear details summary { cursor: pointer; padding: 8px 0; color: #ff9fc4; }
+.bear .mail-setup li { margin: 0 0 6px; font-size: 14px; }
+.bear .mail-setup textarea { width: 100%; }
+.bear .bear-mail { display: grid; gap: 14px; margin: 18px 0; }
+.bear .mail-card { border: 1px solid var(--line, rgba(255,255,255,.14)); border-radius: 18px; padding: 14px; background: var(--card, #131013); }
+.bear .mail-card h3 { display: flex; align-items: center; gap: 8px; margin: 0 0 10px; }
+.bear .mail-count { margin-left: auto; border-radius: 999px; padding: 2px 10px; background: rgba(255,159,196,.18); color: #ff9fc4; font-size: 12px; }
+.bear .mail-list { max-height: 360px; overflow-y: auto; }
+.bear .mail-card .mail-row { border: 0; border-top: 1px solid rgba(255,255,255,.09); border-radius: 0; padding: 10px 0; margin: 0; background: none; }
+.bear .mail-card .mail-row:first-child { border-top: 0; padding-top: 0; }
+.bear .mail-foot { margin: 0; }
+/* Nothing on the home page needs opening. */
+#v-today details.more > summary, .desk[data-view=home] details.more > summary { display: none; }
+.bear .mail-bar a.mail-icon, .bear .mail-bar button.mail-icon { display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; padding: 0; }
+.bear .mail-bar .mail-icon svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.bear .mail-bar button.mail-icon:last-child { margin-left: auto; }
+.bear .mail-bar button.mail-icon[title="Done"] { color: #8fe0b0; }

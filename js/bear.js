@@ -675,6 +675,7 @@
       '<div class="bear-ideas"></div>' +
       '<form class="bear-form"><textarea rows="2" maxlength="1200" aria-label="Talk to Walter" placeholder="Whatcha workin\u2019 on today, eh?"></textarea><button type="submit">Send</button></form>' +
       '<p class="bear-small"><button type="button" class="bear-forget">Start a fresh chat</button></p>' +
+      '<div class="bear-mail"></div>' +
       '<h3>What people are saying</h3><div class="bear-said"></div>';
     var q = function (s) { return host.querySelector(s); };
     var box = q("textarea"), log = q(".bear-chat"), send = q(".bear-form button");
@@ -692,8 +693,110 @@
     var today = window.BearDate || new Date();
     q(".bear-saying").textContent = "\u201c" + SAYINGS[Math.floor((today.getTime() - today.getTimezoneOffset() * 6e4) / 864e5) % SAYINGS.length] + "\u201d";
 
+    // Email to-dos, packages and business receipts.
+    var ICONS = {
+      check: '<path d="M5 12.5l4.5 4.5L19 7.5"/>',
+      cross: '<path d="M7 7l10 10M17 7L7 17"/>',
+      mail: '<rect x="3.5" y="6" width="17" height="12" rx="2"/><path d="M4 7.5l8 6 8-6"/>',
+      truck: '<path d="M2.5 7h11v9h-11zM13.5 10h4l3 3v3h-7"/><circle cx="7" cy="17" r="1.8"/><circle cx="17" cy="17" r="1.8"/>'
+    };
+    function row(m, list) {
+      var card = el("div", "mail-row");
+      card.appendChild(el("p", "", m.action));
+      var small = el("p", "bear-small", (m.number ? m.number + " \u00b7 " : "") + m.from + " \u00b7 " + new Date(m.date).toLocaleDateString("en-US", { month: "short", day: "numeric" }) + " \u00b7 " + m.account);
+      card.appendChild(small);
+      var bar = el("p", "mail-bar");
+      function icon(node, name, label) {
+        node.className = "mail-icon";
+        node.title = label;
+        node.setAttribute("aria-label", label);
+        node.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true">' + ICONS[name] + "</svg>";
+        bar.appendChild(node);
+        return node;
+      }
+      [[m.track, "truck", "Track package " + (m.number || "")], [m.link, "mail", "Open email"]].forEach(function (l) {
+        if (!l[0] || !/^https:/.test(l[0])) return;
+        var link = icon(el("a"), l[1], l[2]);
+        link.href = l[0];
+        link.target = "_blank";
+        link.rel = "noopener";
+      });
+      var done = el("button");
+      done.type = "button";
+      icon(done, list === "items" ? "check" : "cross", list === "items" ? "Done" : "Remove");
+      done.addEventListener("click", function () { call({ what: "done", id: m.id, account: m.account, list: list }); });
+      card.appendChild(bar);
+      return card;
+    }
+    // Everything is on show: one card each, nothing to open.
+    function card(icon, title, count) {
+      var c = el("section", "mail-card");
+      var h = el("h3", "", icon + " " + title);
+      if (count) h.appendChild(el("span", "mail-count", String(count)));
+      c.appendChild(h);
+      return c;
+    }
+    function filled(icon, title, entries, list, empty) {
+      var c = card(icon, title, entries.length);
+      var scroll = el("div", "mail-list");
+      entries.forEach(function (m) { scroll.appendChild(row(m, list)); });
+      if (!entries.length) scroll.appendChild(el("p", "bear-small", empty));
+      c.appendChild(scroll);
+      return c;
+    }
+    var setupCard = null;
+    function paintMail(mail) {
+      var box = q(".bear-mail");
+      box.textContent = "";
+      if (!mail) return;
+      if (mail.accounts.length) {
+        box.appendChild(filled("\u2709\ufe0f", "From your email", mail.items, "items", "Nothing needs you right now, bud."));
+        box.appendChild(filled("\ud83d\udce6", "On the way", mail.ships, "ships", "No business packages spotted."));
+        box.appendChild(filled("\ud83e\uddfe", "Business receipts", mail.receipts, "receipts", "No receipts yet."));
+        box.appendChild(el("p", "bear-small mail-foot", "Checked hourly: " + mail.accounts.map(function (a) { return a.account; }).join(", ") + ". It can miss things."));
+      }
+      // Stays until both accounts are hooked up.
+      if (mail.accounts.length < 2) box.appendChild(setupCard || (setupCard = setup(mail.accounts.length)));
+    }
+    function setup(connected) {
+      var more = card("\ud83d\udd17", connected ? "Connect your other email" : "Connect your email");
+      more.classList.add("mail-setup");
+      var steps = el("ol");
+      ["On a computer, sign in to the Google account, then open script.google.com and start a New project.",
+       "In Project Settings (the gear), tick \u201cShow appsscript.json\u201d.",
+       "In the Editor, replace everything in appsscript.json with Copy 1, and everything in Code.gs with Copy 2. Save.",
+       "Pick \u201csetup\u201d next to Run, press Run, and approve it. Do the same in your other account."].forEach(function (t) { steps.appendChild(el("li", "", t)); });
+      more.appendChild(steps);
+      var bar = el("p", "mail-bar"), note = el("p", "bear-small", "Your copy has a private key in it. Don\u2019t share it.");
+      var got = null;
+      [["Copy 1: appsscript.json", "mailManifest"], ["Copy 2: Code.gs", "mailScript"]].forEach(function (c) {
+        var btn = el("button", "", c[0]);
+        btn.type = "button";
+        btn.addEventListener("click", function () {
+          note.textContent = "Getting it\u2026";
+          (got || (got = ask({ what: "mailkey" }))).then(function (d) {
+            var text = d[c[1]];
+            if (!text) throw new Error("Not ready yet. Try again in a minute.");
+            return navigator.clipboard.writeText(text).then(function () { note.textContent = "Copied " + c[0] + ". Now paste it in."; }, function () {
+              var area = el("textarea");
+              area.rows = 6;
+              area.value = text;
+              more.appendChild(area);
+              area.select();
+              note.textContent = "Copy what is in the box below.";
+            });
+          }).catch(function (err) { got = null; note.textContent = err.message; });
+        });
+        bar.appendChild(btn);
+      });
+      more.appendChild(bar);
+      more.appendChild(note);
+      return more;
+    }
+
     function paint(d) {
       state = d;
+      paintMail(d.shop.mail);
       dress(d.focus);
       q(".bear-date").textContent = d.today;
       q(".bear-tip").textContent = d.tip || "Whatcha makin\u2019 today, bud? I\u2019ll ride along, eh.";

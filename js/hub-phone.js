@@ -597,7 +597,7 @@
       var was = host.querySelector("details");
       var open = was && was.open;
       host.innerHTML = h;
-      host.querySelector("details").open = open;
+      host.querySelector("details").open = true; // nothing on the home page needs opening
       loadMoney();
       paintNeeds();
       paintPush();
