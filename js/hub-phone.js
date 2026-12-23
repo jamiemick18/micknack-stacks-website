@@ -557,16 +557,15 @@
       badge("dot-reviews", s.reviews_waiting);
       badge("dot-requests", s.customs_waiting || 0);
 
-      var h = "<div class='tiles'>";
-      h += tile(s.views.site, "visits here");
-      h += tile(s.total_hearts, "hearts");
-      h += tile(s.sold_out, "sold out", s.sold_out > 0);
-      h += tile(s.reviews_waiting, "reviews waiting", s.reviews_waiting > 0);
-      h += tile(s.customs_waiting || 0, "custom requests", (s.customs_waiting || 0) > 0);
-      h += "</div>";
+      var h = "<h2>Needs you</h2><div class='tiles' id='needs'></div>";
 
       h += "<h2 id='money-head'>Money, last 30 days</h2><div id='money-body'>" +
         "<div class='card'><p class='meta'>Asking Etsy and Stripe…</p></div></div>";
+
+      // Worth a look now and then, not every morning, so it stays folded away.
+      h += "<details class='more'><summary>Numbers, links and notifications</summary>";
+      h += "<div class='tiles'>" + tile(s.views.site, "visits here") + tile(s.total_hearts, "hearts") +
+        tile(s.sold_out, "sold out", s.sold_out > 0) + "</div>";
 
       if (s.hearts && s.hearts.length) {
         h += "<h2>Most hearted here</h2><div class='card'>";
@@ -589,9 +588,13 @@
         "MailerLite &#8599;</a></div>";
 
       h += "<h2>Notifications</h2><div class='card' id='push-card'>" +
-        "<p class='meta'>Checking…</p></div>";
+        "<p class='meta'>Checking…</p></div></details>";
 
+      var was = host.querySelector("details");
+      var open = was && was.open;
       host.innerHTML = h;
+      host.querySelector("details").open = open;
+      paintNeeds();
       paintPush();
     }).catch(function (err) { say(err.message, true); });
 
@@ -602,6 +605,7 @@
     ask("orders").then(function (body) {
       cache.orders = body.orders;
       badge("dot-orders", body.orders.all.length);
+      paintNeeds();
     }).catch(function () {});
   }
 
@@ -647,6 +651,24 @@
     }).catch(function (err) {
       var host = document.getElementById("money-body");
       if (host) host.innerHTML = "<div class='card'><p class='meta'>Could not reach them: " + esc(err.message) + "</p></div>";
+    });
+  }
+
+  // What is waiting on her, each one a way straight to it.
+  function paintNeeds() {
+    var host = document.getElementById("needs");
+    var s = cache.summary;
+    if (!host || !s) return;
+    var need = function (view, n, k) {
+      return "<button class='tile" + (n > 0 ? " warn" : "") + "' data-go='" + view + "'><span class='n'>" +
+        n + "</span><span class='k'>" + k + "</span></button>";
+    };
+    host.innerHTML =
+      need("orders", cache.orders ? cache.orders.all.length : "…", "to send") +
+      need("requests", s.customs_waiting || 0, "custom requests") +
+      need("reviews", s.reviews_waiting, "reviews waiting");
+    wire(host, "go", function (button, view) {
+      document.querySelector("nav [data-view=" + view + "]").click();
     });
   }
 

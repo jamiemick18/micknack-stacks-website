@@ -12,8 +12,8 @@
 <meta name="apple-mobile-web-app-capable" content="yes" />
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
 <meta name="apple-mobile-web-app-title" content="HUB" />
-<link rel="apple-touch-icon" href="assets/emblem-bear-moon.png" />
-<link rel="icon" href="assets/micknack-bear.ico" />
+<link rel="apple-touch-icon" href="assets/hub-icon.png" />
+<link rel="icon" href="assets/hub-icon.ico" />
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400&family=Jost:wght@300;400;500&display=swap" />
 
 <style>
@@ -188,9 +188,9 @@
   .money-row { display: flex; justify-content: space-between; font-size: .88rem; padding: 5px 0; }
   .money-row span:last-child { font-variant-numeric: tabular-nums; }
 </style>
-<link rel="stylesheet" href="css/hub-night.css?v=20261223d" />
+<link rel="stylesheet" href="css/hub-night.css?v=20261223e" />
 </head>
-<body>
+<body class="phone">
 
 <section id="gate">
   <div class="inner">
@@ -210,20 +210,20 @@
   <div class="balloon hub-name" data-balloon="HUB">HUB</div>
   <header>
     <div class="top">
-      <img src="assets/emblem-bear-moon.png" alt="" />
+      <img src="assets/hub-icon.png" alt="" />
       <h1>HUB</h1>
       <a class="see" href="https://micknackstacks.com" target="_blank" rel="noopener">Site &#8599;</a>
       <button class="out" id="lock">Lock</button>
     </div>
     <nav>
-      <button data-view="today" class="on">Today</button>
-      <button data-view="orders">To send <span class="dot" id="dot-orders" hidden>0</span></button>
-      <button data-view="stock">Stock</button>
-      <button data-view="pins">Pins</button>
-      <button data-view="videos">Videos</button>
-      <button data-view="shelf">Stones</button>
-      <button data-view="requests">Requests <span class="dot" id="dot-requests" hidden>0</span></button>
-      <button data-view="reviews">Reviews <span class="dot" id="dot-reviews" hidden>0</span></button>
+      <button data-group="Today" data-view="today" class="on">Today</button>
+      <button data-group="Orders" data-view="orders">To send <span class="dot" id="dot-orders" hidden>0</span></button>
+      <button data-group="Shop" data-view="stock">Stock</button>
+      <button data-group="Shop" data-view="shelf">Stones</button>
+      <button data-group="People" data-view="requests">Requests <span class="dot" id="dot-requests" hidden>0</span></button>
+      <button data-group="People" data-view="reviews">Reviews <span class="dot" id="dot-reviews" hidden>0</span></button>
+      <button data-group="Social" data-view="pins">Pins</button>
+      <button data-group="Social" data-view="videos">Videos</button>
     </nav>
   </header>
 
@@ -245,8 +245,8 @@
 </div>
 
 <script src="js/puff.js"></script>
-<script src="js/hub-look.js?v=20261223b"></script>
+<script src="js/hub-look.js?v=20261223e"></script>
 <script src="js/gems.js?v=20261223a"></script>
-<script src="js/hub-phone.js?v=20261223a"></script>
+<script src="js/hub-phone.js?v=20261223e"></script>
 </body>
 </html>

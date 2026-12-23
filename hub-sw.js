@@ -43,8 +43,8 @@ self.addEventListener("push", (event) => {
 
       await self.registration.showNotification(said.title, {
         body: said.body,
-        icon: "/assets/emblem-bear-moon.png",
-        badge: "/assets/emblem-bear-moon.png",
+        icon: "/assets/hub-icon.png",
+        badge: "/assets/hub-icon.png",
         tag: "micknack-hub",
         renotify: true,
       });

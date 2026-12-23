@@ -53,3 +53,34 @@ main .card a + a { margin-left: 16px; }
 
 /* The banner and the HUB lettering say this now; the small repeat is hidden. */
 .top h1, .top img, .bar .brand { visibility: hidden; }
+
+/* ---- Fewer, clearer places to go ---- */
+.groups { display: flex; gap: 4px; }
+.groups button { border: 0; background: none; color: var(--muted); border-radius: 99px; }
+.groups button.on { background: var(--foil); color: #1c0f1a; font-weight: 600; }
+.groups .dot { display: inline-block; min-width: 17px; margin-left: 4px; padding: 0 5px; border-radius: 99px; background: #000; color: #fff; font-size: .66rem; }
+
+.desk .groups { padding: 10px 22px 0; flex-wrap: wrap; }
+.desk nav { padding-top: 6px; }
+.desk nav a.on { background: #2a2029; color: var(--ink); }
+.desk main { max-width: 1100px; margin: 0 auto; }
+.desk .hero { width: min(100%, 520px); }
+.desk:not([data-view=inventory]):not([data-view=home]) #save, .desk:not([data-view=inventory]):not([data-view=home]) #publish, .desk:not([data-view=inventory]):not([data-view=home]) #revert,
+.desk[data-view=home]:not(.dirty) #save, .desk[data-view=home]:not(.dirty) #publish, .desk[data-view=home]:not(.dirty) #revert { display: none; }
+.desk[data-view=home] #page-title { display: none; }
+
+.phone .groups {
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: 20; justify-content: space-around;
+  background: #0b0a0d; border-top: 1px solid var(--line);
+  padding: 8px 6px calc(8px + env(safe-area-inset-bottom));
+}
+.phone .groups button { flex: 1; padding: 10px 2px; font-size: .74rem; }
+.phone main { padding-bottom: 110px; }
+.phone #app .hero { max-width: 300px; }
+.phone nav button.on { background: #2a2029; color: var(--ink); }
+.phone button.tile { text-align: left; color: inherit; width: 100%; }
+.phone button.tile.warn { border-color: var(--gold); }
+
+details.more { margin-top: 26px; }
+details.more summary { cursor: pointer; padding: 12px 0; color: var(--muted); font-size: .72rem; letter-spacing: .14em; text-transform: uppercase; border-top: 1px solid var(--line); }
+details.more .tiles { margin-top: 10px; }
