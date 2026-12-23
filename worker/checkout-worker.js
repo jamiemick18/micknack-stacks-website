@@ -2191,6 +2191,15 @@ export default {
     const cors = corsHeaders(origin);
     const url = new URL(request.url);
     const path = url.pathname.replace(/\/+$/, "") || "/";
+    // Pins that are approved and due today or earlier, for the Pinterest feeds.
+    // Only what is about to be public on Pinterest anyway.
+    if (path === "/pins-due" && request.method === "GET") {
+      const today = new Intl.DateTimeFormat("en-CA", { timeZone: "America/Denver" }).format(new Date());
+      const pins = (await handleStudio(env, { list: "pins", what: "read" })).docs || {};
+      const due = Object.entries(pins).filter(([, p]) => p.status === "approved" && p.date <= today)
+        .map(([id, p]) => ({ id, board: p.board, date: p.date, title: p.title, description: p.description, image: p.image, link: p.link }));
+      return new Response(JSON.stringify({ ok: true, pins: due }), { headers: { "Content-Type": "application/json" } });
+    }
     if (path === "/mail-in" && request.method === "POST") {
       const sent = await request.json().catch(() => ({}));
       const out = await handleMailIn(env, sent);
