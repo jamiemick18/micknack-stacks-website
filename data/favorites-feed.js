@@ -4,14 +4,6 @@
 window.MICKNACK_FAVORITES = {
  "events": [
   {
-   "id": "4573472494",
-   "title": "Barely There Threadless Flatback Earring | Minimal Gold Cartilage Stud | ASTM F136 G23 Implant Grade Titanium | Dainty Two Stone Earring",
-   "image": "https://i.etsystatic.com/67609393/r/il/3e57de/8557813877/il_fullxfull.8557813877_cfpb.jpg",
-   "gained": 1,
-   "total": 15,
-   "at": "2026-11-24T17:15:04.877Z"
-  },
-  {
    "id": "4613628567",
    "title": "Tiny Hummingbird Threadless Flatback Earring | 18G - G23 ASTM F136 Titanium | Dainty CZ Cartilage Stud | 6mm 8mm",
    "image": "https://i.etsystatic.com/67609393/r/il/4df252/8875945257/il_fullxfull.8875945257_tj6f.jpg",
@@ -1010,7 +1002,23 @@ window.MICKNACK_FAVORITES = {
    "gained": 2,
    "total": 7,
    "at": "2026-12-24T07:11:27.783Z"
+  },
+  {
+   "id": "4640243591",
+   "title": "Vertical Helix Earring 18G Threadless Flatback, G23 ASTM F136 Titanium, 3mm and 4mm Clear AB CZ Dangle, 6mm or 8mm Post | Bubbles",
+   "image": "https://i.etsystatic.com/67609393/r/il/e2f2c5/9040227218/il_fullxfull.9040227218_h78d.jpg",
+   "gained": 1,
+   "total": 6,
+   "at": "2026-12-24T21:10:23.984Z"
+  },
+  {
+   "id": "4601250009",
+   "title": "Iridescent AB CZ Ear Chain, 32mm Gold Earring Connector, Geometric Charm Dangle Cartilage Chain, Ear Stack Jewelry | Geode Dust",
+   "image": "https://i.etsystatic.com/67609393/r/il/c50ae7/8909245982/il_fullxfull.8909245982_fjp9.jpg",
+   "gained": 1,
+   "total": 5,
+   "at": "2026-12-24T21:10:23.984Z"
   }
  ],
- "updated_at": "2026-12-24T15:32:23.572Z"
+ "updated_at": "2026-12-24T21:10:23.984Z"
 };
