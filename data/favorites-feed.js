@@ -4,22 +4,6 @@
 window.MICKNACK_FAVORITES = {
  "events": [
   {
-   "id": "4573616908",
-   "title": "Little Orbit Threadless Flatback Earring | Gold Celestial Cartilage Stud | ASTM F136 G23 Implant Grade Titanium  | Dainty CZ Helix Jewelry",
-   "image": "https://i.etsystatic.com/67609393/r/il/12b397/8558847219/il_fullxfull.8558847219_78so.jpg",
-   "gained": 1,
-   "total": 22,
-   "at": "2026-11-25T22:14:23.122Z"
-  },
-  {
-   "id": "4616052816",
-   "title": "The Maddix, Pink Ear Chain with Titanium Labret | Corundum & CZ Dangle Connector | 6mm or 8mm Star Flatback | Dainty Cartilage Jewelry",
-   "image": "https://i.etsystatic.com/67609393/r/il/890a5f/8895780003/il_fullxfull.8895780003_sgep.jpg",
-   "gained": 1,
-   "total": 2,
-   "at": "2026-11-25T22:14:23.122Z"
-  },
-  {
    "id": "4601255929",
    "title": "Baby Pink CZ Earring Connector Chain | 40mm Dainty Gold Ear Chain | Gemstone Dangle Chain | Ear Stack Accessory",
    "image": "https://i.etsystatic.com/67609393/r/il/387ab7/8870084295/il_fullxfull.8870084295_ekyd.jpg",
@@ -1004,5 +988,5 @@ window.MICKNACK_FAVORITES = {
    "at": "2026-12-25T10:01:06.568Z"
   }
  ],
- "updated_at": "2026-12-25T17:32:09.273Z"
+ "updated_at": "2026-12-25T22:37:36.758Z"
 };
