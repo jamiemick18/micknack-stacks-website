@@ -994,7 +994,31 @@ window.MICKNACK_FAVORITES = {
    "gained": 1,
    "total": 8,
    "at": "2026-12-25T02:16:45.638Z"
+  },
+  {
+   "id": "4638044833",
+   "title": "Pink Ear Chain with G23 Titanium Threadless Labret, 35mm Gold Filled Cartilage Connector, Iridescent AB Helix Chain | Watermelon Sugar",
+   "image": "https://i.etsystatic.com/67609393/r/il/7a32ae/9024095038/il_fullxfull.9024095038_e176.jpg",
+   "gained": 1,
+   "total": 1,
+   "at": "2026-12-25T10:01:06.568Z"
+  },
+  {
+   "id": "4628507262",
+   "title": "Gold Horse Threadless Flatback Earring 18G, G23 ASTM F136 Titanium Tiny Horse Stud, Equestrian Cartilage Jewelry | Free Rein",
+   "image": "https://i.etsystatic.com/67609393/r/il/b9e0f9/8998698265/il_fullxfull.8998698265_pq5l.jpg",
+   "gained": 1,
+   "total": 6,
+   "at": "2026-12-25T10:01:06.568Z"
+  },
+  {
+   "id": "4623368643",
+   "title": "Vertical Helix Earring, G23 Titanium Threadless Labret, 4mm AB CZ Dangle, 6mm or 8mm Post, Cartilage Jewelry | Snowy Smooch",
+   "image": "https://i.etsystatic.com/67609393/r/il/16a271/8908587310/il_fullxfull.8908587310_k0cu.jpg",
+   "gained": 1,
+   "total": 9,
+   "at": "2026-12-25T10:01:06.568Z"
   }
  ],
- "updated_at": "2026-12-25T02:16:45.638Z"
+ "updated_at": "2026-12-25T10:01:06.568Z"
 };
