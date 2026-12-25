@@ -2,8 +2,44 @@
 window.MICKNACK_PRODUCTS = {
   "shop_name": "MicknackStacks",
   "shop_url": "https://www.etsy.com/shop/MicknackStacks",
-  "synced_at": "2026-12-24T21:10:23.984Z",
+  "synced_at": "2026-12-25T02:16:45.638Z",
   "listings": [
+    {
+      "listing_id": "4576033359",
+      "title": "Purple Ear Chain, 30mm Gold Connector Chain, 4mm Amethyst CZ Dangle Cartilage Chain, Dainty Draped Ear Stack Jewelry | Lilac Drop",
+      "price": "19.99",
+      "currency_code": "USD",
+      "url": "https://www.etsy.com/listing/4576033359/lilac-drop-ear-chain-30mm-gold-connector",
+      "description": "A little drape, a little sparkle, and a soft pop of lilac.\n\nLilac Drop features a delicate 2 mm wide / 18K Gold PVD Plated gold lip chain with a 30 mm center chain length There are 4 mm amethyst purple colored CZ stones arranged for a cascading look. Three stones dangle from the upper section, while a single stone drops from the lower end for an asymmetrical finish that gives the piece extra movement.\n\nIt’s feminine, lightweight-looking, and just different enough to make your ear stack feel styled without looking too busy.\n\nWhy you’ll love it:\n2 mm dainty gold chain\n30 mm center chain length\nFour 4 mm amethyst-colored CZ stones\nThree CZ dangles at the top\nOne CZ dangle at the bottom\nSoft draped movement\nEasy to style across multiple piercings\nAdds color without overwhelming your stack\nStyle it your way\n\nLilac Drop is designed to drape between compatible earrings, hoops, or flatback posts, giving you a soft layered look with movement and sparkle.\n\nThe lilac stones add just enough color to stand out while still pairing easily with gold, clear CZ, and other minimal pieces.\n\nMaterials\n2 mm gold chain\n30 mm center chain\nFour 4 mm amethyst-colored CZ stones\nGold-tone connecting loops\nMulti-point draped design\n\nPerfect for:\nHelix-to-lobe styling • Curated ear stacks • Dainty chain looks • Purple jewelry lovers\n\nSoft lilac sparkle with a little movement in every angle. 💜",
+      "images": [
+        "https://i.etsystatic.com/67609393/r/il/3f3f24/8577000729/il_fullxfull.8577000729_f2zn.jpg",
+        "https://i.etsystatic.com/67609393/r/il/691bb5/8529138852/il_fullxfull.8529138852_d91y.jpg",
+        "https://i.etsystatic.com/67609393/r/il/1ffb9c/8529138842/il_fullxfull.8529138842_d4k6.jpg",
+        "https://i.etsystatic.com/67609393/r/il/abf4d8/8529138840/il_fullxfull.8529138840_7k0o.jpg"
+      ],
+      "video": "",
+      "tags": [
+        "purple ear chain",
+        "gold ear chain",
+        "purple cz earring",
+        "ear chain",
+        "earring connector",
+        "cartilage chain",
+        "helix chain",
+        "conch earring",
+        "ear stack",
+        "dainty ear chain",
+        "connector chain",
+        "earring chain",
+        "dangle ear chain"
+      ],
+      "quantity": 3,
+      "created": "2026-09-15T20:48:41.000Z",
+      "views": 121,
+      "num_favorers": 11,
+      "etsy_active": true,
+      "added_at": "2026-09-30T19:35:47.289Z"
+    },
     {
       "listing_id": "4575212975",
       "title": "G23 Titanium Clicker Hoop, 18G 6mm Silver Cartilage Ring, Tiny Hinged Hoop for Helix, Tragus, Daith or Septum Piercing",
@@ -747,7 +783,7 @@ window.MICKNACK_PRODUCTS = {
       "quantity": 4,
       "created": "2026-11-22T21:15:38.000Z",
       "views": 96,
-      "num_favorers": 7,
+      "num_favorers": 8,
       "etsy_active": true,
       "added_at": "2026-11-22T21:30:13.545Z"
     },
@@ -1202,42 +1238,6 @@ window.MICKNACK_PRODUCTS = {
       "num_favorers": 13,
       "etsy_active": true,
       "added_at": "2026-11-02T20:06:49.958Z"
-    },
-    {
-      "listing_id": "4576033359",
-      "title": "Purple Ear Chain, 30mm Gold Connector Chain, 4mm Amethyst CZ Dangle Cartilage Chain, Dainty Draped Ear Stack Jewelry | Lilac Drop",
-      "price": "19.99",
-      "currency_code": "USD",
-      "url": "https://www.etsy.com/listing/4576033359/lilac-drop-ear-chain-30mm-gold-connector",
-      "description": "A little drape, a little sparkle, and a soft pop of lilac.\n\nLilac Drop features a delicate 2 mm wide / 18K Gold PVD Plated gold lip chain with a 30 mm center chain length There are 4 mm amethyst purple colored CZ stones arranged for a cascading look. Three stones dangle from the upper section, while a single stone drops from the lower end for an asymmetrical finish that gives the piece extra movement.\n\nIt’s feminine, lightweight-looking, and just different enough to make your ear stack feel styled without looking too busy.\n\nWhy you’ll love it:\n2 mm dainty gold chain\n30 mm center chain length\nFour 4 mm amethyst-colored CZ stones\nThree CZ dangles at the top\nOne CZ dangle at the bottom\nSoft draped movement\nEasy to style across multiple piercings\nAdds color without overwhelming your stack\nStyle it your way\n\nLilac Drop is designed to drape between compatible earrings, hoops, or flatback posts, giving you a soft layered look with movement and sparkle.\n\nThe lilac stones add just enough color to stand out while still pairing easily with gold, clear CZ, and other minimal pieces.\n\nMaterials\n2 mm gold chain\n30 mm center chain\nFour 4 mm amethyst-colored CZ stones\nGold-tone connecting loops\nMulti-point draped design\n\nPerfect for:\nHelix-to-lobe styling • Curated ear stacks • Dainty chain looks • Purple jewelry lovers\n\nSoft lilac sparkle with a little movement in every angle. 💜",
-      "images": [
-        "https://i.etsystatic.com/67609393/r/il/3f3f24/8577000729/il_fullxfull.8577000729_f2zn.jpg",
-        "https://i.etsystatic.com/67609393/r/il/691bb5/8529138852/il_fullxfull.8529138852_d91y.jpg",
-        "https://i.etsystatic.com/67609393/r/il/1ffb9c/8529138842/il_fullxfull.8529138842_d4k6.jpg",
-        "https://i.etsystatic.com/67609393/r/il/abf4d8/8529138840/il_fullxfull.8529138840_7k0o.jpg"
-      ],
-      "video": "",
-      "tags": [
-        "purple ear chain",
-        "gold ear chain",
-        "purple cz earring",
-        "ear chain",
-        "earring connector",
-        "cartilage chain",
-        "helix chain",
-        "conch earring",
-        "ear stack",
-        "dainty ear chain",
-        "connector chain",
-        "earring chain",
-        "dangle ear chain"
-      ],
-      "quantity": 4,
-      "created": "2026-09-15T20:48:41.000Z",
-      "views": 121,
-      "num_favorers": 11,
-      "etsy_active": true,
-      "added_at": "2026-09-30T19:35:47.289Z"
     },
     {
       "listing_id": "4571494427",
