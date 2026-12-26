@@ -986,7 +986,15 @@ window.MICKNACK_FAVORITES = {
    "gained": 1,
    "total": 9,
    "at": "2026-12-25T10:01:06.568Z"
+  },
+  {
+   "id": "4576742876",
+   "title": "Purple Ear Chain, 30mm Gold Connector Chain, 4mm Amethyst CZ Dangle Cartilage Chain, Draped Ear Stack Jewelry | Alpenglow",
+   "image": "https://i.etsystatic.com/67609393/r/il/af4b6c/8534298038/il_fullxfull.8534298038_jq78.jpg",
+   "gained": 1,
+   "total": 27,
+   "at": "2026-12-26T02:49:35.336Z"
   }
  ],
- "updated_at": "2026-12-25T22:37:36.758Z"
+ "updated_at": "2026-12-26T02:49:35.336Z"
 };
