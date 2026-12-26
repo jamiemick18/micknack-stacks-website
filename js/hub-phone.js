@@ -710,7 +710,10 @@
         h += "<div class='card" + (days >= 3 ? " late" : "") + "'>";
         h += "<div class='rowtop'><b>" + esc(o.name || "No name given") + "</b><span class='when'>" +
           esc(o.from) + " &middot; " + (days <= 0 ? "today" : days + "d") + "</span></div>";
-        if (o.where) h += "<div class='where'>" + esc(o.where) + "</div>";
+        if (o.address && o.address.length) h += "<div class='where'>" + [o.name].concat(o.address).map(esc).join("<br>") + "</div>";
+        else if (o.where) h += "<div class='where'>" + esc(o.where) + "</div>";
+        if (o.email) h += "<div class='where'><a href='mailto:" + esc(o.email) + "'>" + esc(o.email) + "</a></div>";
+        (o.choices || []).forEach(function (c) { h += "<div class='where'>Buyer chose: " + esc(c) + "</div>"; });
         h += "<ul class='items'>";
         for (var k = 0; k < o.items.length; k++) {
           h += "<li>" + (o.items[k].qty > 1 ? "<b>&times;" + o.items[k].qty + "</b> " : "") +

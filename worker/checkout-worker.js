@@ -1249,6 +1249,8 @@ async function hubOrders(env) {
             at: new Date((receipt.created_timestamp || 0) * 1000).toISOString().slice(0, 10),
             name: receipt.name || "",
             where: [receipt.city, receipt.state, receipt.country_iso].filter(Boolean).join(", "),
+            email: receipt.buyer_email || "",
+            address: [receipt.first_line, receipt.second_line, [[receipt.city, receipt.state].filter(Boolean).join(", "), receipt.zip].filter(Boolean).join(" ")].filter(Boolean),
             cents:
               receipt.grandtotal && receipt.grandtotal.divisor
                 ? Math.round((receipt.grandtotal.amount / receipt.grandtotal.divisor) * 100)
@@ -1298,6 +1300,10 @@ async function hubOrders(env) {
               at: new Date(session.created * 1000).toISOString().slice(0, 10),
               name: details.name || (session.customer_details && session.customer_details.name) || "",
               where: [address.city, address.state, address.country].filter(Boolean).join(", "),
+              email: (session.customer_details && session.customer_details.email) || "",
+              address: [address.line1, address.line2, [[address.city, address.state].filter(Boolean).join(", "), address.postal_code].filter(Boolean).join(" ")].filter(Boolean),
+              // What the buyer chose on a made-to-order piece.
+              choices: Object.entries(session.metadata || {}).filter(([k]) => k.startsWith("opt_")).map(([, v]) => v),
               cents: session.amount_total || 0,
               items: ((session.line_items && session.line_items.data) || []).map((line) => ({
                 title: (line.description || "").split("|")[0].trim(),
@@ -1959,11 +1965,11 @@ async function handleBear(env, body) {
   } else if (body.what === "forget") {
     memory.chat = [];
     memory.focus = "";
-  } else if ((!memory.tip || memory.voice !== 2) && body.what === "load") {
+  } else if ((!memory.tip || memory.voice !== 3) && body.what === "load") {
     memory.tip = "";
     try {
-      memory.tip = await bearThink(env, [system, { role: "user", content: "Give me today's one tip to grow the shop: something I can do in under 30 minutes. Two or three sentences, no greeting." }]);
-      memory.voice = 2;
+      memory.tip = await bearThink(env, [system, { role: "user", content: "Give me today's one tip to grow the shop: something I can do in under 30 minutes. Two or three sentences, no greeting and no joke." }]);
+      memory.voice = 3;
     } catch (err) {
       trouble = "Walter is resting and has no tip just yet.";
     }

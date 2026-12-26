@@ -89,6 +89,24 @@
     });
   }
 
+  // Her Pearly Palomino ear chain: a fine gold chain between two studs, with
+  // six clear AB stones dangling from it.
+  function earChain() {
+    var a = [17, 30], c = [9, 60], b = [33, 45];
+    function at(t) { return [0, 1].map(function (i) { return ((1 - t) * (1 - t) * a[i] + 2 * (1 - t) * t * c[i] + t * t * b[i]).toFixed(1); }); }
+    var line = "M" + a + "Q" + c + " " + b;
+    var colours = ["#ffd6f2", "#cfe6ff", "#e6d2ff", "#f6c8ff", "#d4fff0", "#ffe9c4"];
+    return '<g class="bw-chain"><path d="' + line + '" fill="none" stroke="#8a6420" stroke-width="1.9"/>' +
+      '<path d="' + line + '" fill="none" stroke="#ffd97a" stroke-width="1.2" stroke-dasharray="1.6 .5"/>' +
+      colours.map(function (colour, i) {
+        var p = at((i + 1) / 7), x = +p[0], y = +p[1];
+        return '<path d="M' + x + " " + y + 'v2.4" stroke="#ffd97a" stroke-width=".8"/>' +
+          '<circle cx="' + x + '" cy="' + (y + 4.6).toFixed(1) + '" r="2.5" fill="' + colour + '" stroke="#e8b94f" stroke-width=".55"/>' +
+          '<circle cx="' + (x - .8).toFixed(1) + '" cy="' + (y + 3.8).toFixed(1) + '" r=".8" fill="#fff"/>';
+      }).join("") +
+      [a, b].map(function (p) { return '<circle cx="' + p[0] + '" cy="' + p[1] + '" r="1.8" fill="#ffd97a" stroke="#8a6420" stroke-width=".6"/>'; }).join("") + "</g>";
+  }
+
   function face() {
     coat = coat || paintCoat();
     return '<svg viewBox="-6 -14 132 134" role="img" aria-label="Walter the grizzly bear"><g class="bw-bear">' +
@@ -102,8 +120,8 @@
           '<ellipse cx="' + (x < 60 ? 37 : 83) + '" cy="69" rx="6" ry="3.6" fill="#ff7b9c" opacity=".38"/></g>';
       }).join("") +
       '<g class="bw-shades"></g>' +
-      '<g class="bw-hat"></g>' +
-      '<g transform="translate(27 40) rotate(-22)" stroke="#9c2457" stroke-width=".8" stroke-linejoin="round"><path d="M0 0C-6 -10 -15 -8 -13 0C-15 8 -6 10 0 0Z" fill="#ff8fbd"/><path d="M0 0C6 -10 15 -8 13 0C15 8 6 10 0 0Z" fill="#ff8fbd"/><circle r="3.4" fill="#ffc1da"/></g>' +
+      '<g class="bw-hat"></g>' + earChain() +
+      '<g transform="translate(46 108) rotate(-6)" stroke="#9c2457" stroke-width=".8" stroke-linejoin="round"><path d="M0 0C-6 -10 -15 -8 -13 0C-15 8 -6 10 0 0Z" fill="#ff8fbd"/><path d="M0 0C6 -10 15 -8 13 0C15 8 6 10 0 0Z" fill="#ff8fbd"/><circle r="3.4" fill="#ffc1da"/></g>' +
       '</g><g class="bw-prop"></g><g class="bw-air"></g></svg>';
   }
 
@@ -752,6 +770,26 @@
         card.appendChild(h);
         card.appendChild(el("p", "mail-what", o.items.map(function (i) { return i.qty + " \u00d7 " + i.title; }).join(", ")));
         card.appendChild(el("p", "bear-small", o.from + " \u00b7 " + o.at + " \u00b7 " + money(o.cents) + " \u00b7 " + o.where));
+        // Who it goes to, ready to copy onto a label.
+        var to = el("div", "ship-to");
+        to.appendChild(el("b", "", "\ud83d\udce6 Ship to"));
+        var label = [o.name].concat(o.address || []);
+        label.forEach(function (line) { to.appendChild(el("span", "", line)); });
+        if (o.email) {
+          var mailto = el("a", "", "\u2709\ufe0f " + o.email);
+          mailto.href = "mailto:" + o.email;
+          to.appendChild(mailto);
+        }
+        if ((o.address || []).length && navigator.clipboard) {
+          var copy = el("button", "", "Copy address");
+          copy.type = "button";
+          copy.addEventListener("click", function () {
+            navigator.clipboard.writeText(label.join("\n")).then(function () { copy.textContent = "Copied"; }, function () { copy.textContent = "Press and hold the address to copy"; });
+          });
+          to.appendChild(copy);
+        }
+        card.insertBefore(to, card.children[2]);
+        (o.choices || []).forEach(function (c) { card.insertBefore(el("p", "bear-small", "Buyer chose: " + c), to); });
         var note = el("p", "mail-status");
         function show() {
           count.textContent = done.length + "/" + STEPS.length;
