@@ -1964,6 +1964,7 @@ async function handleBear(env, body) {
   const day = now.toLocaleDateString("en-CA", { timeZone: "America/Denver" });
   const today = now.toLocaleDateString("en-US", { timeZone: "America/Denver", weekday: "long", month: "long", day: "numeric" });
   const memory = { day, focus: "", tip: "", chat: [], journal: [], ...(await env.STOCK.get(BEAR_KEY, "json")) };
+  const was = JSON.stringify(memory);
   if (memory.day !== day) {
     if (memory.focus) memory.journal = [...memory.journal, { day: memory.day, focus: memory.focus }].slice(-7);
     memory.day = day;
@@ -2022,7 +2023,7 @@ async function handleBear(env, body) {
     }
   }
 
-  await env.STOCK.put(BEAR_KEY, JSON.stringify(memory));
+  if (JSON.stringify(memory) !== was) await env.STOCK.put(BEAR_KEY, JSON.stringify(memory));
   const out = { ok: true, today, focus: memory.focus, tip: memory.tip || trouble, chat: memory.chat, shop };
   if (body.what === "mailkey") {
     out.mailScript = MAIL_SCRIPT.replace("__KEY__", await mailKey(env));
@@ -2345,6 +2346,50 @@ async function handleCheckout(request, env, cors, origin) {
   }
 }
 
+// The free plan allows only 1,000 list calls a day, and one shop page needs
+// four. So the key names under each prefix are kept in a single entry, read
+// like any other. Values are still read fresh; only the names are remembered.
+const LISTED = ["qty:", "vqty:", "heart:", "review:", "custom:", "hidden:", "sent:", "history:", "mail:box:", "pushsub:", "studio:pins:", "studio:videos:", "studio:notes:"];
+// Rebuilt now and then, to pick up anything changed from outside the worker.
+const NAMES_TTL = 6 * 60 * 60;
+
+function thrifty(env) {
+  if (!env.STOCK) return env;
+  const kv = env.STOCK;
+  const keep = (prefix, names) => kv.put(`names:${prefix}`, JSON.stringify(names), { expirationTtl: NAMES_TTL }).catch(() => {});
+  async function note(key, there) {
+    for (const prefix of LISTED) {
+      if (!key.startsWith(prefix)) continue;
+      const names = await kv.get(`names:${prefix}`, "json");
+      // Nothing kept yet, or nothing has changed: leave it be.
+      if (!names || names.includes(key) === there) continue;
+      await keep(prefix, there ? [...names, key].sort() : names.filter((n) => n !== key));
+    }
+  }
+  const STOCK = {
+    get: (...args) => kv.get(...args),
+    async put(key, ...rest) { await kv.put(key, ...rest); await note(key, true); },
+    async delete(key) { await kv.delete(key); await note(key, false); },
+    async list(options = {}) {
+      const { prefix, cursor, limit } = options;
+      if (!LISTED.includes(prefix) || cursor || limit) return kv.list(options);
+      let names = await kv.get(`names:${prefix}`, "json");
+      if (!names) {
+        names = [];
+        let next;
+        do {
+          const page = await kv.list({ prefix, cursor: next });
+          names.push(...page.keys.map((k) => k.name));
+          next = page.list_complete === false ? page.cursor : undefined;
+        } while (next);
+        await keep(prefix, names);
+      }
+      return { keys: names.map((name) => ({ name })), list_complete: true };
+    },
+  };
+  return { ...env, STOCK };
+}
+
 // Etsy does not call us when something sells, so look every quarter hour.
 async function checkEtsySales(env) {
   const orders = await hubOrders(env);
@@ -2359,10 +2404,11 @@ async function checkEtsySales(env) {
 
 export default {
   async scheduled(event, env, ctx) {
-    ctx.waitUntil(checkEtsySales(env));
+    ctx.waitUntil(checkEtsySales(thrifty(env)));
   },
 
-  async fetch(request, env) {
+  async fetch(request, bare) {
+    const env = thrifty(bare);
     const origin = request.headers.get("Origin") || "";
     const cors = corsHeaders(origin);
     const url = new URL(request.url);
