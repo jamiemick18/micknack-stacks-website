@@ -737,8 +737,8 @@
     q(".bear-saying").textContent = "\u201c" + SAYINGS[Math.floor((today.getTime() - today.getTimezoneOffset() * 6e4) / 864e5) % SAYINGS.length] + "\u201d";
 
     // A new sale gets a party, and every order a checklist until it has shipped.
-    var STEPS = [["make", "Make or pull the piece"], ["check", "Check it over"], ["slip", "Print the packing slip"], ["pack", "Pack it with card and sticker"],
-      ["label", "Buy the shipping label"], ["tracking", "Send the tracking number"], ["shipped", "Drop it off and mark shipped"]];
+    var STEPS = [["label", "Buy the label on Pirate Ship"], ["tracking", "Add the tracking number"], ["slip", "Print the packing slip"],
+      ["pack", "Make the piece and pack it"], ["shipped", "Drop it off at the post office"]];
     var ticked = {};
     function remembered() { try { return JSON.parse(localStorage.getItem("walterCheered")) || []; } catch (e) { return []; } }
     function money(cents) { return "$" + (cents / 100).toFixed(2); }
@@ -765,9 +765,8 @@
       return a;
     }
     // Buy the label at Pirate Ship, then keep its number here.
-    function trackingBox(o) {
+    function trackingBox(o, saved) {
       var box = el("div", "track-box");
-      box.appendChild(link("\ud83c\udff4\u200d\u2620\ufe0f Buy label on Pirate Ship", "https://ship.pirateship.com/ship"));
       var row = el("div", "track-row");
       var input = el("input");
       input.type = "text";
@@ -799,6 +798,7 @@
           input.value = n;
           links(n);
           said.textContent = n ? "Saved." : "Cleared.";
+          saved(n);
         }).catch(function () { said.textContent = "That didn\u2019t save. Tap Save again."; }).then(function () { save.disabled = false; });
       });
       links(input.value);
@@ -945,7 +945,7 @@
         try { localStorage.setItem("walterCheered", JSON.stringify(seen.concat(fresh.map(function (o) { return o.id; })).slice(-300))); } catch (e) {}
       }
       orders.forEach(function (o) {
-        var done = ticked[o.id] || (ticked[o.id] = o.done.slice());
+        var done = ticked[o.id] || (ticked[o.id] = o.done.filter(function (d) { return STEPS.some(function (s) { return s[0] === d; }); }));
         var card = el("section", "mail-card order-card");
         var h = el("h3", "", "\ud83d\udecd\ufe0f To ship: " + o.name);
         var count = el("span", "mail-count");
@@ -973,32 +973,51 @@
         }
         card.insertBefore(to, card.children[2]);
         (o.choices || []).forEach(function (c) { card.insertBefore(el("p", "bear-small", "Buyer chose: " + c), to); });
-        card.insertBefore(trackingBox(o), to.nextSibling);
-        var slip = el("button", "slip-open", "\ud83d\udda8\ufe0f Packing slip");
-        slip.type = "button";
-        slip.addEventListener("click", function () { packingSlip(o); });
-        card.insertBefore(slip, to.nextSibling);
         var note = el("p", "mail-status");
+        var ticks = {};
         function show() {
           count.textContent = done.length + "/" + STEPS.length;
           note.textContent = done.length < STEPS.length ? "" : o.from === "Etsy" ? "All ticked. It stays here until Etsy shows it shipped." : "All done. Beautifully packed, sweetie!";
         }
-        STEPS.forEach(function (s) {
+        function mark(id, on) {
+          var at = done.indexOf(id);
+          if (on && at < 0) done.push(id);
+          if (!on && at >= 0) done.splice(at, 1);
+          ticks[id].checked = on;
+          show();
+          if (STEPS.every(function (s) { return done.indexOf(s[0]) >= 0; })) cheer("\ud83d\ude4c Order packed and gone. " + o.name + " is gonna love it!");
+          ask({ what: "steps", id: o.id, done: done }).catch(function () { note.textContent = "That tick didn\u2019t save. Tap it again."; });
+        }
+        // Each step sits with the thing it needs, in the order it is done.
+        var tools = {
+          label: function () {
+            var go = link("\ud83c\udff4\u200d\u2620\ufe0f Open Pirate Ship", "https://ship.pirateship.com/ship");
+            go.className = "step-go";
+            return go;
+          },
+          tracking: function () {
+            return trackingBox(o, function (n) { if (n && done.indexOf("tracking") < 0) mark("tracking", true); });
+          },
+          slip: function () {
+            var slip = el("button", "slip-open", "\ud83d\udda8\ufe0f Packing slip");
+            slip.type = "button";
+            slip.addEventListener("click", function () { packingSlip(o); });
+            return slip;
+          }
+        };
+        STEPS.forEach(function (s, i) {
+          var block = el("div", "step-block");
           var line = el("label", "order-step");
           var tick = el("input");
           tick.type = "checkbox";
           tick.checked = done.indexOf(s[0]) >= 0;
-          tick.addEventListener("change", function () {
-            var at = done.indexOf(s[0]);
-            if (tick.checked && at < 0) done.push(s[0]);
-            if (!tick.checked && at >= 0) done.splice(at, 1);
-            show();
-            if (done.length === STEPS.length) cheer("\ud83d\ude4c Order packed and gone. " + o.name + " is gonna love it!");
-            ask({ what: "steps", id: o.id, done: done }).catch(function () { note.textContent = "That tick didn\u2019t save. Tap it again."; });
-          });
+          ticks[s[0]] = tick;
+          tick.addEventListener("change", function () { mark(s[0], tick.checked); });
           line.appendChild(tick);
-          line.appendChild(el("span", "", s[1]));
-          card.appendChild(line);
+          line.appendChild(el("span", "", (i + 1) + ". " + s[1]));
+          block.appendChild(line);
+          if (tools[s[0]]) block.appendChild(tools[s[0]]());
+          card.appendChild(block);
         });
         card.appendChild(note);
         show();

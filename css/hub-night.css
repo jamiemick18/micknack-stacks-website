@@ -272,3 +272,8 @@ details.more .tiles { margin-top: 10px; }
   :root:has(.slip-layer) { color-scheme: light !important; }
   @page { background: #fff; }
 }
+
+.bear .step-block { padding: 10px 0; border-top: 1px solid var(--line); }
+.bear .step-block .order-step { font-weight: 600; }
+.bear .step-block .track-box { margin: 6px 0 0; }
+.bear .step-block .step-go, .bear .step-block .slip-open { display: inline-block; width: auto; margin: 8px 0 0; padding: 10px 18px; border: 1px solid var(--line); border-radius: 99px; color: #ffc1da; text-decoration: none; }

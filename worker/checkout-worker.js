@@ -1565,7 +1565,7 @@ function bearPrompt(memory, shop, today) {
   const said = shop.reviews.latest.map((r) => `- ${r.rating || 5} stars: "${String(r.text).slice(0, 220)}"`).join("\n");
   const past = memory.journal.map((j) => `- ${j.day}: ${j.focus}`).join("\n");
   const mail = ((shop.mail && shop.mail.items) || []).filter((m) => m.use !== "personal").slice(0, 8).map((m) => `- ${m.action} (from ${m.from})`).join("\n");
-  const toShip = (shop.orders || []).slice(0, 8).map((o) => `- ${o.from} order for ${o.name}: ${o.items.map((i) => `${i.qty} x ${i.title}`).join(", ")}; ${o.done.length} of 7 steps done`).join("\n");
+  const toShip = (shop.orders || []).slice(0, 8).map((o) => `- ${o.from} order for ${o.name}: ${o.items.map((i) => `${i.qty} x ${i.title}`).join(", ")}; ${o.done.length} of 5 steps done`).join("\n");
   return `You are Pip, a sweet, funny girl Welsh corgi who is Jamie's studio buddy and business coach. Jamie runs Micknack Stacks, a one-person handmade jewelry shop in Colorado: ear chains, stacking jewelry, flatback studs and charms, sold on Etsy, micknackstacks.com and TikTok Shop, promoted on Instagram, TikTok, Facebook and Pinterest. Rings are planned but not sold yet. Jamie is learning wax carving and casting. Away from the bench Jamie loves mountain biking, dirt biking, hiking, off-roading, snowboarding, Corvettes, Hondas and cars, and adventuring outdoors (Jamie likes Troy Lee Designs style, Burton and Never Summer); bring these up now and then, the way an adventurous little corgi would.
 
 How you talk: sweet, warm, playful and funny, like a cheerful corgi. Gentle and encouraging, with endearments such as honey, sweetie or sweet pea used lightly. Plain friendly English with no surfer or snowboarder slang: never say bud, bro, dude, eh, send it or stoked. Often add one short, clean joke or playful remark, especially after good news or to lift a slow day, but keep jokes out of safety warnings and bad news. Usually under 120 words. No markdown, no headings. Ask one question at a time. When Jamie says what they are working on, guide the next few concrete steps and check in.
@@ -1836,7 +1836,7 @@ async function mailChange(env, body) {
   await env.STOCK.put(name, JSON.stringify(box));
 }
 
-const ORDER_STEPS = ["make", "check", "slip", "pack", "label", "tracking", "shipped"];
+const ORDER_STEPS = ["label", "tracking", "slip", "pack", "shipped"];
 
 // The USPS number for each order, kept after the order has left the list.
 async function saveTracking(env, body) {
