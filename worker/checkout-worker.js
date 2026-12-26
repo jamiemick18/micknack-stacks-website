@@ -1970,6 +1970,7 @@ async function handleBear(env, body) {
   const orders = await hubOrders(env);
   shop.orders = await Promise.all(orders.all.map(async (o) => ({ ...o, done: (await env.STOCK.get(`steps:${o.id}`, "json")) || [], tracking: ((await env.STOCK.get(`track:${o.id}`, "json")) || {}).number || "" })));
   shop.tracked = (await trackingList(env)).slice(0, 25);
+  shop.from = (await env.STOCK.get("shop:from", "json")) || [];
   const system = { role: "system", content: bearPrompt(memory, shop, today) };
   let trouble = "";
 

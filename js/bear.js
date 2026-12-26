@@ -831,7 +831,8 @@
       });
     }
 
-    // A packing slip laid out like the ones marketplaces print, in the shop's name.
+    // A packing slip in the same layout as the Etsy one, with the shop's own site.
+    var sender = [];
     function packingSlip(o) {
       var old = document.querySelector(".slip-layer");
       if (old) old.remove();
@@ -843,48 +844,87 @@
       bar.appendChild(print);
       bar.appendChild(close);
       function add(parent, tag, cls, words) { return parent.appendChild(el(tag, cls, words)); }
-      var top = add(page, "div", "slip-top");
-      var shop = add(top, "div");
-      add(shop, "h1", "", "Micknack Stacks");
-      add(shop, "p", "", "micknackstacks.com \u00b7 Colorado");
-      var number = add(top, "div", "slip-right");
-      add(number, "b", "", "Order #" + String(o.id).slice(-8).toUpperCase());
-      add(number, "p", "", new Date(o.at + "T12:00:00").toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" }));
-      var two = add(page, "div", "slip-two");
-      var to = add(two, "div");
-      add(to, "h2", "", "Ship to");
-      [o.name].concat(o.address || []).forEach(function (line) { add(to, "p", "", line); });
-      var from = add(two, "div");
-      add(from, "h2", "", "Shop");
-      add(from, "p", "", "Micknack Stacks");
-      add(from, "h2", "", "Ordered from");
-      add(from, "p", "", o.from === "Etsy" ? "Etsy" : "micknackstacks.com");
-      var count = o.items.reduce(function (t, i) { return t + i.qty; }, 0);
-      add(page, "h2", "slip-count", count + (count === 1 ? " item" : " items"));
+      function picture(parent, cls, src) {
+        var img = add(parent, "img", cls);
+        img.alt = "";
+        img.src = src;
+        return img;
+      }
+      function day(d) { return d.toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" }); }
+      var ordered = new Date(o.at + "T12:00:00"), shipBy = new Date(ordered);
+      // Three working days to send it out.
+      for (var left = 3; left > 0; ) {
+        shipBy.setDate(shipBy.getDate() + 1);
+        if (shipBy.getDay() % 6) left--;
+      }
+
+      picture(page, "slip-banner", "assets/slip-banner.jpg");
+      var brand = add(page, "div", "slip-brand");
+      picture(brand, "", "assets/slip-logo.jpg");
+      var named = add(brand, "div");
+      add(named, "h1", "", "MicknackStacks");
+      add(named, "p", "", "micknackstacks.com");
+
+      var cols = add(page, "div", "slip-cols");
+      var side = add(cols, "div", "slip-side"), main = add(cols, "div", "slip-main");
+      function part(title, lines) {
+        var block = add(side, "div", "slip-part");
+        add(block, "b", "", title);
+        lines.forEach(function (line) { if (line) add(block, "p", "", line); });
+        return block;
+      }
+      part("Ship to", [o.name].concat(o.address || [], ["United States"]));
+      part("Scheduled to ship by", [day(shipBy)]).className += " slip-ruled";
+      if (sender.length) part("From", sender);
+      part("Order", ["#" + (o.from === "Etsy" ? o.id : String(o.id).slice(-10).toUpperCase())]);
+      part("Order date", [day(ordered)]);
+      part("Buyer", [o.name]);
+      part("Payment method", [o.from === "Etsy" ? "Paid via Etsy Payments" : "Paid by card on micknackstacks.com"]);
+      var t = o.totals || {};
+      part("Shipping method", [(t.shipping ? "Standard shipping" : "Free shipping") + " (USPS)"]);
+      var tracking = numbers[o.id] !== undefined ? numbers[o.id] : o.tracking;
+      if (tracking) part("Tracking", [tracking, "via USPS"]);
+
+      var count = o.items.reduce(function (sum, i) { return sum + i.qty; }, 0);
+      add(main, "b", "slip-count", count + (count === 1 ? " item" : " items"));
+      var list = add(main, "div", "slip-items");
       o.items.forEach(function (i) {
-        var row = add(page, "div", "slip-item");
-        var pic = add(row, "img");
-        pic.alt = "";
+        var row = add(list, "div", "slip-item");
+        var pic = picture(row, "", "");
         pic.hidden = true;
         photo(i.title).then(function (src) { if (src) { pic.src = src; pic.hidden = false; } });
-        var what = add(row, "div", "slip-what");
-        add(what, "b", "", i.full || i.title);
-        add(what, "p", "", "Quantity: " + i.qty);
-        if (i.cents) add(row, "span", "slip-price", money(i.cents));
+        add(row, "div", "slip-what", i.full || i.title);
+        add(row, "span", "slip-price", i.cents ? i.qty + " x " + money(Math.round(i.cents / i.qty)) : "Qty " + i.qty);
       });
-      (o.choices || []).forEach(function (c) { add(page, "p", "", "Buyer chose: " + c); });
-      var sums = add(page, "div", "slip-sums"), t = o.totals || {};
-      function sum(words, value, cls) {
+      (o.choices || []).forEach(function (c) { add(main, "p", "slip-choice", "Buyer chose: " + c); });
+      var sums = add(main, "div", "slip-sums");
+      function total(words, value, cls) {
         var line = add(sums, "p", cls || "");
         add(line, "span", "", words);
         add(line, "span", "", value);
       }
-      if (t.items) sum("Item total", money(t.items));
-      if (t.discount) sum("Discount", "-" + money(t.discount));
-      if (t.items) sum("Shipping", money(t.shipping || 0));
-      if (t.tax) sum("Tax", money(t.tax));
-      sum("Order total", money(o.cents), "slip-total");
-      add(page, "p", "slip-thanks", "Thank you so much for supporting my small shop. I hope you love your new sparkle!");
+      if (t.items) {
+        total("Item total", money(t.items));
+        if (t.discount) {
+          total("Shop discount", "- " + money(t.discount));
+          total("Subtotal", money(t.items - t.discount));
+        }
+        total("Tax", money(t.tax || 0));
+        total("Shipping total", money(t.shipping || 0));
+      }
+      total("Order total", money(o.cents), "slip-total");
+
+      var foot = add(page, "div", "slip-foot");
+      add(foot, "div", "slip-mark", "MicknackStacks");
+      var love = add(foot, "div");
+      add(love, "b", "", "Love what you bought?");
+      add(love, "p", "", "Add a photo and review at micknackstacks.com/review.html");
+      var more = add(foot, "div");
+      add(more, "b", "", "Handmade in Colorado");
+      add(more, "p", "", "See what is new at micknackstacks.com");
+
+      // Shrunk to fit a small screen. Paper always gets the full size.
+      page.style.zoom = Math.min(1, (window.innerWidth - 28) / 800);
       layer.appendChild(bar);
       layer.appendChild(page);
       document.body.appendChild(layer);
@@ -1239,6 +1279,7 @@
 
     function paint(d) {
       state = d;
+      sender = d.shop.from || [];
       paintOrders(d.shop.orders);
       paintTracked(d.shop.tracked, d.shop.orders);
       paintPlan(d.shop.videos);
