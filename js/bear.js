@@ -713,7 +713,6 @@
       '<div class="bear-ideas"></div>' +
       '<form class="bear-form"><textarea rows="2" maxlength="1200" aria-label="Talk to Mable" placeholder="What are you working on today, sweetie?"></textarea><button type="submit">Send</button></form>' +
       '<p class="bear-small"><button type="button" class="bear-forget">Start a fresh chat</button></p>' +
-      '<div class="bear-plan"></div>' +
       '<div class="bear-mail"></div>' +
       '<h3>What people are saying</h3><div class="bear-said"></div>';
     var q = function (s) { return host.querySelector(s); };
@@ -1002,59 +1001,6 @@
       });
     }
 
-    // The week's videos, ready to film. All of it on show.
-    var posted = {};
-    function paintPlan(videos) {
-      var box = q(".bear-plan");
-      box.textContent = "";
-      if (!videos) return;
-      videos = videos.filter(function (v) { return !posted[v.id]; });
-      var card = el("section", "mail-card");
-      var h = el("h3", "", "\ud83c\udfac Film this next");
-      if (videos.length) h.appendChild(el("span", "mail-count", String(videos.length)));
-      card.appendChild(h);
-      videos.forEach(function (v) {
-        var item = el("div", "mail-row plan-item");
-        var when = new Date(v.date + "T12:00:00").toLocaleDateString("en-US", { weekday: "long", month: "short", day: "numeric" });
-        item.appendChild(el("p", "mail-status", when + (v.format ? " \u00b7 " + v.format : "")));
-        item.appendChild(el("p", "mail-what", v.piece));
-        item.appendChild(el("p", "plan-hook", "\u201c" + v.onscreen + "\u201d"));
-        var shots = el("ol");
-        (v.shots || []).forEach(function (s) { shots.appendChild(el("li", "", s)); });
-        item.appendChild(shots);
-        var words = v.caption + "\n" + String(v.hashtags || "").split(/\s+/).slice(0, 5).join(" ");
-        item.appendChild(el("p", "plan-caption", words));
-        var bar = el("p", "mail-bar");
-        var copy = el("button", "", "\ud83d\udccb Caption");
-        copy.type = "button";
-        copy.addEventListener("click", function () {
-          navigator.clipboard.writeText(words).then(function () { copy.textContent = "Copied"; }, function () { copy.textContent = "Hold the text to copy"; });
-        });
-        var done = el("button", "", "\u2705 Posted");
-        done.type = "button";
-        done.addEventListener("click", function () {
-          if (busy) return;
-          posted[v.id] = true;
-          item.remove();
-          cheer("\ud83c\udfac Posted! Look at you go, superstar.");
-          call({ what: "posted", id: v.id });
-        });
-        bar.appendChild(copy);
-        bar.appendChild(done);
-        item.appendChild(bar);
-        card.appendChild(item);
-      });
-      if (!videos.length) card.appendChild(el("p", "bear-small", "Nothing planned. Let\u2019s line up a week."));
-      var more = el("button", "plan-more", "\u2795 Plan more videos");
-      more.type = "button";
-      more.addEventListener("click", function () {
-        more.textContent = "Plannin\u2019\u2026";
-        call({ what: "plan" });
-      });
-      card.appendChild(more);
-      box.appendChild(card);
-    }
-
     // Email to-dos, packages and business receipts.
     var ICONS = {
       check: '<path d="M5 12.5l4.5 4.5L19 7.5"/>',
@@ -1256,7 +1202,7 @@
     }
 
     // A row of shortcuts to each part of the page. Only parts with something in them.
-    var PARTS = [["\ud83d\udecd\ufe0f", "Orders", ".order-card"], ["\ud83d\udc3b", "Mable", ".bear-head"], ["\ud83c\udfac", "Film", ".bear-plan .mail-card"],
+    var PARTS = [["\ud83d\udecd\ufe0f", "Orders", ".order-card"], ["\ud83d\udc3b", "Mable", ".bear-head"],
       ["\u2709\ufe0f", "Email", "[data-part=items], .mail-setup"], ["\ud83d\udce6", "Shipping", "[data-part=ships]"], ["\ud83e\uddfe", "Receipts", "[data-part=receipts]"]];
     function paintJump() {
       var bar = q(".bear-jump"), header = document.querySelector("header");
@@ -1282,7 +1228,6 @@
       sender = d.shop.from || [];
       paintOrders(d.shop.orders);
       paintTracked(d.shop.tracked, d.shop.orders);
-      paintPlan(d.shop.videos);
       paintMail(d.shop.mail);
       paintJump();
       dress(d.focus);

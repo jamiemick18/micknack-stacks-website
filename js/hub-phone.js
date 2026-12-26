@@ -1035,6 +1035,7 @@
     var notes = cache.notes || {};
     var ids = byDate(videos).filter(function (id) { return videos[id].status !== "done"; });
     var h = notes.review && notes.review.text ? "<p class='note'>" + esc(notes.review.text) + "</p>" : "";
+    h += "<p>" + button("\u2795 Plan more videos", "plan", "week", true) + "</p>";
     if (!ids.length) h += "<p class='note'>No videos waiting.</p>";
 
     ids.forEach(function (id) {
@@ -1056,6 +1057,14 @@
     }
     host.innerHTML = h;
 
+    wire(host, "plan", function (b) {
+      b.disabled = true;
+      b.textContent = "Planning\u2026";
+      ask("bear", { what: "plan" }).then(function (d) {
+        ((d.shop && d.shop.videos) || []).forEach(function (v) { if (!videos[v.id]) videos[v.id] = v; });
+        paintVideos();
+      }).catch(function (err) { b.disabled = false; b.textContent = "Try again"; say(err.message, true); });
+    });
     wire(host, "caption", function (b, id) { copy(b, videos[id].caption + "\n\n" + videos[id].hashtags); });
     wire(host, "done", function (b, id) { setStatus(b, "videos", id, "done", paintVideos); });
     wire(host, "hook", function (b, i) { copy(b, hooks[i]); });

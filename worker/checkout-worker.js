@@ -1990,11 +1990,11 @@ async function handleBear(env, body) {
   } else if (body.what === "forget") {
     memory.chat = [];
     memory.focus = "";
-  } else if ((!memory.tip || memory.voice !== 4) && body.what === "load") {
+  } else if ((!memory.tip || memory.voice !== 5) && body.what === "load") {
     memory.tip = "";
     try {
-      memory.tip = await bearThink(env, [system, { role: "user", content: "Give me today's one tip to grow the shop: something I can do in under 30 minutes. Two or three sentences, no greeting and no joke." }]);
-      memory.voice = 4;
+      memory.tip = await bearThink(env, [system, { role: "user", content: "Give me today's one tip to grow the shop: something I can do in under 30 minutes. Two or three sentences, no greeting and no joke. Do not suggest filming, videos, reels or TikTok; those have their own tab." }]);
+      memory.voice = 5;
     } catch (err) {
       trouble = "Mable is resting and has no tip just yet.";
     }
