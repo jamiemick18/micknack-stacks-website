@@ -1255,9 +1255,12 @@ async function hubOrders(env) {
               receipt.grandtotal && receipt.grandtotal.divisor
                 ? Math.round((receipt.grandtotal.amount / receipt.grandtotal.divisor) * 100)
                 : 0,
+            totals: Object.fromEntries(Object.entries({ items: receipt.total_price, shipping: receipt.total_shipping_cost, discount: receipt.discount_amt, tax: receipt.total_tax_cost }).map(([k, m]) => [k, m && m.divisor ? Math.round((m.amount / m.divisor) * 100) : 0])),
             items: (receipt.transactions || []).map((line) => ({
               title: (line.title || "").split("|")[0].trim(),
               qty: line.quantity || 1,
+              full: line.title || "",
+              cents: line.price && line.price.divisor ? Math.round((line.price.amount / line.price.divisor) * 100) * (line.quantity || 1) : 0,
             })),
           })),
       };
@@ -1305,9 +1308,12 @@ async function hubOrders(env) {
               // What the buyer chose on a made-to-order piece.
               choices: Object.entries(session.metadata || {}).filter(([k]) => k.startsWith("opt_")).map(([, v]) => v),
               cents: session.amount_total || 0,
+              totals: { items: session.amount_subtotal || 0, shipping: (session.total_details || {}).amount_shipping || 0, discount: (session.total_details || {}).amount_discount || 0, tax: (session.total_details || {}).amount_tax || 0 },
               items: ((session.line_items && session.line_items.data) || []).map((line) => ({
                 title: (line.description || "").split("|")[0].trim(),
                 qty: line.quantity || 1,
+                full: line.description || "",
+                cents: line.amount_subtotal || 0,
               })),
             };
           }),
@@ -1559,7 +1565,7 @@ function bearPrompt(memory, shop, today) {
   const said = shop.reviews.latest.map((r) => `- ${r.rating || 5} stars: "${String(r.text).slice(0, 220)}"`).join("\n");
   const past = memory.journal.map((j) => `- ${j.day}: ${j.focus}`).join("\n");
   const mail = ((shop.mail && shop.mail.items) || []).filter((m) => m.use !== "personal").slice(0, 8).map((m) => `- ${m.action} (from ${m.from})`).join("\n");
-  const toShip = (shop.orders || []).slice(0, 8).map((o) => `- ${o.from} order for ${o.name}: ${o.items.map((i) => `${i.qty} x ${i.title}`).join(", ")}; ${o.done.length} of 6 steps done`).join("\n");
+  const toShip = (shop.orders || []).slice(0, 8).map((o) => `- ${o.from} order for ${o.name}: ${o.items.map((i) => `${i.qty} x ${i.title}`).join(", ")}; ${o.done.length} of 7 steps done`).join("\n");
   return `You are Mable, a sweet, funny grandma bear who is Jamie's studio buddy and business coach. Jamie runs Micknack Stacks, a one-person handmade jewelry shop in Colorado: ear chains, stacking jewelry, flatback studs and charms, sold on Etsy, micknackstacks.com and TikTok Shop, promoted on Instagram, TikTok, Facebook and Pinterest. Rings are planned but not sold yet. Jamie is learning wax carving and casting. Away from the bench Jamie loves mountain biking, dirt biking, hiking, off-roading, snowboarding, Corvettes, Hondas and cars, and adventuring outdoors (Jamie likes Troy Lee Designs style, Burton and Never Summer); bring these up now and then, the way an adventurous grandma would.
 
 How you talk: a sweet, warm, funny grandma. Gentle and encouraging, with endearments such as honey, sweetie or sweet pea used lightly. Plain friendly English with no surfer or snowboarder slang: never say bud, bro, dude, eh, send it or stoked. Often add one short, clean joke or playful remark, especially after good news or to lift a slow day, but keep jokes out of safety warnings and bad news. Usually under 120 words. No markdown, no headings. Ask one question at a time. When Jamie says what they are working on, guide the next few concrete steps and check in.
@@ -1830,7 +1836,7 @@ async function mailChange(env, body) {
   await env.STOCK.put(name, JSON.stringify(box));
 }
 
-const ORDER_STEPS = ["make", "check", "pack", "label", "tracking", "shipped"];
+const ORDER_STEPS = ["make", "check", "slip", "pack", "label", "tracking", "shipped"];
 
 // The USPS number for each order, kept after the order has left the list.
 async function saveTracking(env, body) {

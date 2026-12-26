@@ -733,7 +733,7 @@
     q(".bear-saying").textContent = "\u201c" + SAYINGS[Math.floor((today.getTime() - today.getTimezoneOffset() * 6e4) / 864e5) % SAYINGS.length] + "\u201d";
 
     // A new sale gets a party, and every order a checklist until it has shipped.
-    var STEPS = [["make", "Make or pull the piece"], ["check", "Check it over"], ["pack", "Pack it with card and sticker"],
+    var STEPS = [["make", "Make or pull the piece"], ["check", "Check it over"], ["slip", "Print the packing slip"], ["pack", "Pack it with card and sticker"],
       ["label", "Buy the shipping label"], ["tracking", "Send the tracking number"], ["shipped", "Drop it off and mark shipped"]];
     var ticked = {};
     function remembered() { try { return JSON.parse(localStorage.getItem("walterCheered")) || []; } catch (e) { return []; } }
@@ -820,6 +820,76 @@
       box.appendChild(card);
     }
 
+    // Listing photos, looked up by title in the site's own product list.
+    var listings = null;
+    function photo(title) {
+      listings = listings || fetch("data/products.js").then(function (r) { return r.ok ? r.text() : ""; }).catch(function () { return ""; });
+      return listings.then(function (text) {
+        var at = text.indexOf('"title": ' + JSON.stringify(title).slice(0, -1));
+        var hit = at < 0 ? null : text.slice(at, at + 6000).match(/https:\/\/i\.etsystatic\.com\/[^"]+/);
+        return hit ? hit[0] : "";
+      });
+    }
+
+    // A packing slip laid out like the ones marketplaces print, in the shop's name.
+    function packingSlip(o) {
+      var old = document.querySelector(".slip-layer");
+      if (old) old.remove();
+      var layer = el("div", "slip-layer"), bar = el("div", "slip-bar"), page = el("div", "slip-page");
+      var print = el("button", "", "Print"), close = el("button", "", "Close");
+      print.type = close.type = "button";
+      print.addEventListener("click", function () { window.print(); });
+      close.addEventListener("click", function () { layer.remove(); });
+      bar.appendChild(print);
+      bar.appendChild(close);
+      function add(parent, tag, cls, words) { return parent.appendChild(el(tag, cls, words)); }
+      var top = add(page, "div", "slip-top");
+      var shop = add(top, "div");
+      add(shop, "h1", "", "Micknack Stacks");
+      add(shop, "p", "", "micknackstacks.com \u00b7 Colorado");
+      var number = add(top, "div", "slip-right");
+      add(number, "b", "", "Order #" + String(o.id).slice(-8).toUpperCase());
+      add(number, "p", "", new Date(o.at + "T12:00:00").toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" }));
+      var two = add(page, "div", "slip-two");
+      var to = add(two, "div");
+      add(to, "h2", "", "Ship to");
+      [o.name].concat(o.address || []).forEach(function (line) { add(to, "p", "", line); });
+      var from = add(two, "div");
+      add(from, "h2", "", "Shop");
+      add(from, "p", "", "Micknack Stacks");
+      add(from, "h2", "", "Ordered from");
+      add(from, "p", "", o.from === "Etsy" ? "Etsy" : "micknackstacks.com");
+      var count = o.items.reduce(function (t, i) { return t + i.qty; }, 0);
+      add(page, "h2", "slip-count", count + (count === 1 ? " item" : " items"));
+      o.items.forEach(function (i) {
+        var row = add(page, "div", "slip-item");
+        var pic = add(row, "img");
+        pic.alt = "";
+        pic.hidden = true;
+        photo(i.title).then(function (src) { if (src) { pic.src = src; pic.hidden = false; } });
+        var what = add(row, "div", "slip-what");
+        add(what, "b", "", i.full || i.title);
+        add(what, "p", "", "Quantity: " + i.qty);
+        if (i.cents) add(row, "span", "slip-price", money(i.cents));
+      });
+      (o.choices || []).forEach(function (c) { add(page, "p", "", "Buyer chose: " + c); });
+      var sums = add(page, "div", "slip-sums"), t = o.totals || {};
+      function sum(words, value, cls) {
+        var line = add(sums, "p", cls || "");
+        add(line, "span", "", words);
+        add(line, "span", "", value);
+      }
+      if (t.items) sum("Item total", money(t.items));
+      if (t.discount) sum("Discount", "-" + money(t.discount));
+      if (t.items) sum("Shipping", money(t.shipping || 0));
+      if (t.tax) sum("Tax", money(t.tax));
+      sum("Order total", money(o.cents), "slip-total");
+      add(page, "p", "slip-thanks", "Thank you so much for supporting my small shop. I hope you love your new sparkle!");
+      layer.appendChild(bar);
+      layer.appendChild(page);
+      document.body.appendChild(layer);
+    }
+
     function paintOrders(orders) {
       var box = q(".bear-orders");
       box.textContent = "";
@@ -860,6 +930,10 @@
         card.insertBefore(to, card.children[2]);
         (o.choices || []).forEach(function (c) { card.insertBefore(el("p", "bear-small", "Buyer chose: " + c), to); });
         card.insertBefore(trackingBox(o), to.nextSibling);
+        var slip = el("button", "slip-open", "\ud83d\udda8\ufe0f Packing slip");
+        slip.type = "button";
+        slip.addEventListener("click", function () { packingSlip(o); });
+        card.insertBefore(slip, to.nextSibling);
         var note = el("p", "mail-status");
         function show() {
           count.textContent = done.length + "/" + STEPS.length;
