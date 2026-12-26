@@ -1,4 +1,4 @@
-// Walter, the grandpa bear on the HUB home page. Both HUBs use this file;
+// Walter, the sweet grandma bear on the HUB home page. Both HUBs use this file;
 // each passes in its own way of asking the worker.
 (function () {
   // A grizzly, painted once on a canvas: soft shapes first, then thousands of
@@ -97,10 +97,14 @@
         return '<g><ellipse cx="' + x + '" cy="58.5" rx="3.7" ry="2.8" fill="#0d0603"/><circle cx="' + x + '" cy="58.6" r="2.2" fill="#3d1d0b"/>' +
           '<circle cx="' + x + '" cy="58.6" r="1.2" fill="#050201"/><circle cx="' + (x + 1.1) + '" cy="57.4" r=".7" fill="#fff" opacity=".9"/>' +
           '<ellipse class="bw-lid" cx="' + x + '" cy="58.5" rx="4.1" ry="3.2" fill="#3a2414"/>' +
-          '<path d="M' + (x - 5) + " 57Q" + x + " 53 " + (x + 5) + ' 57" stroke="#1d1008" stroke-width="1.3" fill="none" stroke-linecap="round"/></g>';
+          '<path d="M' + (x - 5) + " 57Q" + x + " 53 " + (x + 5) + ' 57" stroke="#1d1008" stroke-width="1.3" fill="none" stroke-linecap="round"/>' +
+          '<path d="' + (x < 60 ? "M39.5 56.5L36 53.5M38.8 58.3L34.8 57M41.5 55.4L39.6 51.8" : "M80.5 56.5L84 53.5M81.2 58.3L85.2 57M78.5 55.4L80.4 51.8") + '" stroke="#120804" stroke-width="1.1" fill="none" stroke-linecap="round"/>' +
+          '<ellipse cx="' + (x < 60 ? 37 : 83) + '" cy="69" rx="6" ry="3.6" fill="#ff7b9c" opacity=".38"/></g>';
       }).join("") +
       '<g class="bw-shades"></g>' +
-      '<g class="bw-hat"></g></g><g class="bw-prop"></g><g class="bw-air"></g></svg>';
+      '<g class="bw-hat"></g>' +
+      '<g transform="translate(27 40) rotate(-22)" stroke="#9c2457" stroke-width=".8" stroke-linejoin="round"><path d="M0 0C-6 -10 -15 -8 -13 0C-15 8 -6 10 0 0Z" fill="#ff8fbd"/><path d="M0 0C6 -10 15 -8 13 0C15 8 6 10 0 0Z" fill="#ff8fbd"/><circle r="3.4" fill="#ffc1da"/></g>' +
+      '</g><g class="bw-prop"></g><g class="bw-air"></g></svg>';
   }
 
   // Hats and tools are painted on canvas like his coat: shading first, then the
@@ -622,38 +626,53 @@
     return item === "mug" ? mug() : toy(item);
   }
 
-  // Walter's own sayings, one a day.
+  // Walter's own sayings and jokes.
   var SAYINGS = [
-      "Oh, you betcha you can. Start with one ring, bud.",
-      "Send it, eh? A posted photo beats a perfect one in your camera roll.",
-      "Fresh powder and fresh ideas: get on ’em early.",
-      "Finish one piece today. That’s a clean run, my dude.",
-      "Look where you wanna ride, not at the tree. Same goes for goals, eh.",
-      "Every regular was a stranger you treated real nice.",
-      "Your hands learn by doing. Tenth ring’s gonna be sick.",
-      "Show the work, bud. Folks love buying from someone they watched make it.",
-      "Slow is smooth and smooth is fast. Goes double with a torch, for sure.",
-      "Quiet sales day? No biggie. Wax up and make somethin’ good.",
-      "Price it like your time matters, ’cause it sure does.",
-      "First chair goes to whoever got up. Let’s go, eh.",
-      "Ask a buyer what they loved, then make more of that. Easy peasy.",
-      "Ya don’t hike the whole mountain in one step. Next switchback, bud.",
-      "Wiped out on a wax carve? Brush off the snow and go again.",
-      "Thank every order like it’s your first. That’s just good manners up here.",
-      "Consistency is four-wheel drive for a small shop, oh yah.",
-      "Don’t eyeball the other guy’s run. Ride your own line.",
-      "Rest day counts. Get outside and bring an idea home.",
-      "No factory’s got your story, bud. Tell it.",
-      "Little marketing every day keeps the campfire goin’.",
-      "Stalled out? Kick it over again. Third try rips.",
-      "Grab the photo while the light’s good. Inbox can chill.",
-      "Make it good, pack it nice, toss in a note. You betcha.",
-      "Small and steady still gets ya across the county.",
-      "Nobody buys what they can’t find. Get it out there, eh.",
-      "Jot that idea down before it wanders off like a camp sock.",
-      "Proud of ya for showin’ up. That’s the gnarly part.",
-      "Tune one thing, take it for a rip, then tune the next.",
-      "Count the wins, bud. You stacked more than you think."
+    "You’re doing better than you think, sweet pea.",
+    "One little ring at a time. That’s how a whole stack happens.",
+    "A posted photo beats a perfect one hiding in your camera roll.",
+    "Your hands are learning, honey. Be patient with them.",
+    "Every loyal customer started out as a stranger you were kind to.",
+    "Show folks the making. They love knowing who made their sparkle.",
+    "Slow and gentle, especially around the torch.",
+    "A quiet sales day is a lovely day to make something pretty.",
+    "Price it like your time matters, because it surely does.",
+    "Ask a buyer what they loved, then make more of that.",
+    "A wax carve that breaks is just practice wearing a costume.",
+    "Thank every order like it’s your first one.",
+    "Nobody can copy your story, sweetheart. Tell it.",
+    "A little marketing every day keeps the porch light on.",
+    "Catch the photo while the light’s good. The inbox can wait.",
+    "Pack it pretty and tuck in a note.",
+    "Small and steady still gets you up the mountain.",
+    "Jot that idea down before it wanders off.",
+    "I’m proud of you for showing up today.",
+    "Rest counts too. Go get some fresh air and bring me back an idea.",
+    "Count your wins, honey. There are more than you think.",
+    "Drink some water. Sparkle needs hydration."
+  ];
+
+  var JOKES = [
+    "Why did the ring go to school? It wanted to be a little more polished.",
+    "I tried to write a joke about ear chains, but it just kept dangling.",
+    "What do you call a bear with no teeth? A gummy bear. I have all mine, thank you.",
+    "Why don’t jewelers ever panic? They stay composed under pressure. So do diamonds.",
+    "What did one stud say to the other? We make a great pair.",
+    "Why was the snowboard so calm? It knew how to chill.",
+    "I told my torch a secret. It got all fired up.",
+    "What’s a bear’s favorite accessory? Fur-ever jewelry.",
+    "Why did the charm get invited everywhere? Well, it was charming.",
+    "How do mountains stay warm? Snow caps.",
+    "Why did the mountain bike lie down? It was two tired.",
+    "What did the wax carving say to the kiln? You make me melt.",
+    "I’d tell you a chain joke, but you’d just link it to the last one.",
+    "Why are bears so good at small business? They know how to bear the load.",
+    "What do you call a sleeping bull? A bulldozer. I call it Tuesday nap.",
+    "Why did the earring file a complaint? Its partner went missing in the dryer.",
+    "What’s a jeweler’s favorite weather? A little drizzle of sterling.",
+    "Why don’t campfires ever get lonely? They always find a match.",
+    "My diet is going great. I only eat honey on days ending in Y.",
+    "Why did the Corvette blush? It saw the dipstick."
   ];
 
   var IDEAS = ["I\u2019m carving wax ring designs", "What should I do first today?", "Help me write a post", "How do I get more sales?"];
@@ -669,12 +688,12 @@
     host.className = "bear";
     host.innerHTML =
       '<div class="bear-cheer" hidden></div><nav class="bear-jump" aria-label="Jump to"></nav><div class="bear-orders"></div>' +
-      '<div class="bear-head">' + face() + '<div><b>Walter</b><span class="bear-date"></span><p class="bear-tip">Wakin\u2019 up, bud\u2026</p></div></div>' +
+      '<div class="bear-head">' + face() + '<div><b>Walter</b><span class="bear-date"></span><p class="bear-tip">Just waking up, honey\u2026</p></div></div>' +
       '<p class="bear-saying"></p>' +
       '<p class="bear-focus" hidden></p>' +
       '<div class="bear-chat" aria-live="polite"></div>' +
       '<div class="bear-ideas"></div>' +
-      '<form class="bear-form"><textarea rows="2" maxlength="1200" aria-label="Talk to Walter" placeholder="Whatcha workin\u2019 on today, eh?"></textarea><button type="submit">Send</button></form>' +
+      '<form class="bear-form"><textarea rows="2" maxlength="1200" aria-label="Talk to Walter" placeholder="What are you working on today, sweetie?"></textarea><button type="submit">Send</button></form>' +
       '<p class="bear-small"><button type="button" class="bear-forget">Start a fresh chat</button></p>' +
       '<div class="bear-plan"></div>' +
       '<div class="bear-mail"></div>' +
@@ -721,7 +740,7 @@
       var seen = remembered(), fresh = orders.filter(function (o) { return seen.indexOf(o.id) < 0; });
       if (fresh.length) {
         var sum = fresh.reduce(function (t, o) { return t + o.cents; }, 0);
-        cheer("\ud83c\udf89 Cha-ching! " + (fresh.length > 1 ? fresh.length + " new sales" : "You made a sale") + ", " + money(sum) + "! Yew, way to send it, bud!");
+        cheer("\ud83c\udf89 Cha-ching! " + (fresh.length > 1 ? fresh.length + " new sales" : "You made a sale") + ", " + money(sum) + "! Oh, honey, I\u2019m so proud of you!");
         try { localStorage.setItem("walterCheered", JSON.stringify(seen.concat(fresh.map(function (o) { return o.id; })).slice(-300))); } catch (e) {}
       }
       orders.forEach(function (o) {
@@ -736,7 +755,7 @@
         var note = el("p", "mail-status");
         function show() {
           count.textContent = done.length + "/" + STEPS.length;
-          note.textContent = done.length < STEPS.length ? "" : o.from === "Etsy" ? "All ticked. It stays here until Etsy shows it shipped." : "All done. Nice work, bud!";
+          note.textContent = done.length < STEPS.length ? "" : o.from === "Etsy" ? "All ticked. It stays here until Etsy shows it shipped." : "All done. Beautifully packed, sweetie!";
         }
         STEPS.forEach(function (s) {
           var line = el("label", "order-step");
@@ -795,7 +814,7 @@
           if (busy) return;
           posted[v.id] = true;
           item.remove();
-          cheer("\ud83c\udfac Posted! That\u2019s how ya send it, bud.");
+          cheer("\ud83c\udfac Posted! Look at you go, superstar.");
           call({ what: "posted", id: v.id });
         });
         bar.appendChild(copy);
@@ -875,7 +894,7 @@
         pick.appendChild(btn);
       });
       card.appendChild(pick);
-      if (m.guessed) card.appendChild(el("p", "bear-small", "Walter\u2019s guess. Tap the other one if he got it wrong."));
+      if (m.guessed) card.appendChild(el("p", "bear-small", "Walter\u2019s guess. Tap the other one if she got it wrong."));
       // One receipt, partly personal: type what was for the business.
       if (list === "receipts" && m.use !== "personal") {
         var split = el("label", "mail-split", "Business part $");
@@ -953,7 +972,7 @@
       box.textContent = "";
       if (!mail) return;
       if (mail.accounts.length) {
-        var mailCard = filled("\u2709\ufe0f", "From your email", mail.items, "items", "Nothing needs you right now, bud.");
+        var mailCard = filled("\u2709\ufe0f", "From your email", mail.items, "items", "Nothing needs you right now. Go have a snack.");
         mailCard.setAttribute("data-part", "items");
         box.appendChild(mailCard);
         var shipCard = filled("\ud83d\udce6", "On the way", mail.ships, "ships", "No business packages spotted.");
@@ -1044,11 +1063,11 @@
       paintJump();
       dress(d.focus);
       q(".bear-date").textContent = d.today;
-      q(".bear-tip").textContent = d.tip || "Whatcha makin\u2019 today, bud? I\u2019ll ride along, eh.";
+      q(".bear-tip").textContent = d.tip || "What are we making today, honey? I\u2019ll keep you company.";
       var f = q(".bear-focus");
       f.hidden = !d.focus;
       f.textContent = "Today: " + d.focus;
-      box.placeholder = d.focus ? "How\u2019s it goin\u2019, bud?" : "Whatcha workin\u2019 on today, eh?";
+      box.placeholder = d.focus ? "How\u2019s it going, sweetie?" : "What are you working on today, sweetie?";
       log.textContent = "";
       d.chat.forEach(function (m) { log.appendChild(el("p", m.role === "user" ? "me" : "her", m.content)); });
       log.scrollTop = log.scrollHeight;
@@ -1094,17 +1113,20 @@
       var waiting = null;
       if (text) {
         log.appendChild(el("p", "me", text));
-        waiting = log.appendChild(el("p", "her", "Hang tight, bud, I\u2019m thinkin\u2019\u2026"));
+        waiting = log.appendChild(el("p", "her", "One moment, honey, I\u2019m thinking\u2026"));
         log.scrollTop = log.scrollHeight;
       }
       ask(extra).then(function (d) {
         paint(d);
-        // Spoken to, he speaks back.
+        // Spoken to, she speaks back.
         var last = d.chat[d.chat.length - 1];
         if (text && aloud && last && last.role !== "user" && window.speechSynthesis) {
           var voice = new SpeechSynthesisUtterance(last.content);
           voice.lang = "en-US";
-          voice.pitch = 0.7;
+          voice.pitch = 1.15;
+          // A woman\u2019s voice, where the device has one.
+          var her = speechSynthesis.getVoices().filter(function (v) { return /^en/i.test(v.lang) && /female|zira|jenny|aria|samantha|karen|moira|victoria|susan|google us english/i.test(v.name); })[0];
+          if (her) voice.voice = her;
           speechSynthesis.cancel();
           speechSynthesis.speak(voice);
         }
@@ -1140,7 +1162,7 @@
           box.value = heard;
         };
         hearing.onerror = function (e) {
-          box.placeholder = e.error === "not-allowed" ? "Allow the microphone for this site, bud." : "Didn\u2019t catch that. Tap the mic and try again.";
+          box.placeholder = e.error === "not-allowed" ? "Allow the microphone for this site, honey." : "Didn\u2019t catch that. Tap the mic and try again.";
           was = box.placeholder;
         };
         hearing.onend = function () {
@@ -1165,6 +1187,20 @@
       call({ what: "say", text: text, focus: Boolean(state && !state.focus && /\b(i\u2019m|i'm|im|i am|today|working|carving|making)\b/i.test(text)) }, text);
     }
 
+    // Jokes come from her own list, so they are there at once and always clean.
+    var told = Math.floor(Math.random() * JOKES.length);
+    var joke = el("button", "", "\ud83d\ude02 Tell me a joke");
+    joke.type = "button";
+    var punch = el("p", "bear-saying");
+    punch.hidden = true;
+    punch.style.margin = "0 0 12px";
+    joke.addEventListener("click", function () {
+      punch.textContent = JOKES[told++ % JOKES.length];
+      punch.hidden = false;
+      joke.textContent = "\ud83d\ude02 Another one";
+    });
+    q(".bear-ideas").appendChild(joke);
+    q(".bear-ideas").after(punch);
     IDEAS.forEach(function (idea) {
       var b = el("button", "", idea);
       b.type = "button";
