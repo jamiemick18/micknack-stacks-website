@@ -721,6 +721,7 @@
       '<form class="bear-form"><textarea rows="2" maxlength="1200" aria-label="Talk to Pip" placeholder="What are you working on today, sweetie?"></textarea><button type="submit">Send</button></form>' +
       '<p class="bear-small"><button type="button" class="bear-forget">Start a fresh chat</button></p></aside>' +
       '<button type="button" class="side-open">\ud83d\udc36 Chat with Pip</button>' +
+      '<div class="bear-money"></div>' +
       '<h3>What people are saying</h3><div class="bear-said"></div>';
     // Orders have a tab of their own: what is open on top, the history under it.
     var shelf = document.getElementById("orders-host");

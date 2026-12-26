@@ -563,11 +563,14 @@
 
       var h = "<h2>Needs you</h2><div class='tiles' id='needs'></div>";
 
-      // Money and the rest are a tap away, under the bear.
-      h += "<details class='more'><summary>Money, numbers, links and notifications</summary>";
-      h += "<h2 id='money-head'>Money, last 30 days</h2><div id='money-body'>" +
-        "<div class='card'><p class='meta'>Asking Etsy and Stripe…</p></div></div>";
+      // Money goes above "What people are saying", in the slot Pip leaves for it.
+      var slot = document.querySelector("#bear .bear-money");
+      if (slot && !slot.firstChild) {
+        slot.innerHTML = "<h2 id='money-head'>Money, last 30 days</h2><div id='money-body'>" +
+          "<div class='card'><p class='meta'>Asking Etsy and Stripe…</p></div></div>";
+      }
 
+      h += "<details class='more'><summary>Numbers, links and notifications</summary>";
       h += "<div class='tiles'>" + tile(s.views.site, "visits here") + tile(s.total_hearts, "hearts") +
         tile(s.sold_out, "sold out", s.sold_out > 0) + "</div>";
 
