@@ -217,8 +217,8 @@
     </div>
     <nav>
       <button data-group="Today" data-view="today" class="on">Today</button>
+      <button data-group="Orders" data-view="orders">Orders <span class="dot" id="dot-orders" hidden>0</span></button>
       <button data-group="Email" data-view="email">Email <span class="dot" id="dot-email" hidden>0</span></button>
-      <button data-group="Orders" data-view="orders">To send <span class="dot" id="dot-orders" hidden>0</span></button>
       <button data-group="Shop" data-view="stock">Stock</button>
       <button data-group="Shop" data-view="shelf">Stones</button>
       <button data-group="People" data-view="requests">Requests <span class="dot" id="dot-requests" hidden>0</span></button>
@@ -233,7 +233,7 @@
     <p class="note" id="note"></p>
     <section class="view on" id="v-today"><div id="bear"></div><div id="today-rest"></div></section>
     <section class="view" id="v-email"><div class="bear" id="email-host"></div></section>
-    <section class="view" id="v-orders"></section>
+    <section class="view" id="v-orders"><div class="bear" id="orders-host"></div></section>
     <section class="view" id="v-stock">
       <input type="search" id="find" placeholder="Find a piece…" />
       <div id="stock-list"></div>
@@ -249,7 +249,7 @@
 <script src="js/puff.js"></script>
 <script src="js/hub-look.js?v=20261223e"></script>
 <script src="js/gems.js?v=20261223a"></script>
-<script src="js/bear.js?v=42"></script>
-<script src="js/hub-phone.js?v=bear17"></script>
+<script src="js/bear.js?v=43"></script>
+<script src="js/hub-phone.js?v=bear18"></script>
 </body>
 </html>

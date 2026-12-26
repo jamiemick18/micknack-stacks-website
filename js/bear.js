@@ -711,7 +711,7 @@
   window.Bear = function (host, ask) {
     host.className = "bear";
     host.innerHTML =
-      '<div class="bear-todo" aria-live="polite"></div><div class="bear-cheer" hidden></div><nav class="bear-jump" aria-label="Jump to"></nav><div class="bear-orders"></div><div class="bear-tracked"></div>' +
+      '<div class="bear-todo" aria-live="polite"></div><div class="bear-cheer" hidden></div><nav class="bear-jump" aria-label="Jump to"></nav>' +
       '<div class="bear-head">' + face() + '<div><b>Pip</b><span class="bear-date"></span><p class="bear-tip">Just waking up, honey\u2026</p></div></div>' +
       '<p class="bear-saying"></p>' +
       '<p class="bear-focus" hidden></p>' +
@@ -720,7 +720,16 @@
       '<form class="bear-form"><textarea rows="2" maxlength="1200" aria-label="Talk to Pip" placeholder="What are you working on today, sweetie?"></textarea><button type="submit">Send</button></form>' +
       '<p class="bear-small"><button type="button" class="bear-forget">Start a fresh chat</button></p>' +
       '<h3>What people are saying</h3><div class="bear-said"></div>';
-    var q = function (s) { return host.querySelector(s); };
+    // Orders have a tab of their own: what is open on top, the history under it.
+    var shelf = document.getElementById("orders-host");
+    if (!shelf) { shelf = el("div"); host.appendChild(shelf); }
+    shelf.innerHTML = '<div class="bear-orders"></div><div class="bear-tracked"></div>';
+    var q = function (s) { return host.querySelector(s) || shelf.querySelector(s); };
+    function openOrders() {
+      var tab = document.querySelector('[data-view="orders"]');
+      if (tab) tab.click();
+      window.scrollTo(0, 0);
+    }
     var box = q("textarea"), log = q(".bear-chat"), send = q(".bear-form button");
     var state = null, busy = false;
 
@@ -750,7 +759,7 @@
       var words = ["no", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine"];
       var head = el("button", "todo-head", left ? "\ud83c\udf89 You have " + (words[left] || left) + (left === 1 ? " order" : " orders") + " to fill! Celebrate!" : "\u2728 No orders to fill right now.");
       head.type = "button";
-      head.addEventListener("click", function () { var card = q(".order-card"); if (card) card.scrollIntoView({ behavior: "smooth", block: "start" }); });
+      head.addEventListener("click", openOrders);
       box.appendChild(head);
       var mail = ((state.shop.mail || {}).items || []).filter(function (m) { return m.use !== "personal"; }).length;
       if (!mail) return;
@@ -874,6 +883,7 @@
         cheer("\ud83c\udf89 Cha-ching! " + (fresh.length > 1 ? fresh.length + " new sales" : "You made a sale") + ", " + money(sum) + "! Oh, honey, I\u2019m so proud of you!");
         try { localStorage.setItem("walterCheered", JSON.stringify(seen.concat(fresh.map(function (o) { return o.id; })).slice(-300))); } catch (e) {}
       }
+      if (!orders.length) box.appendChild(el("p", "bear-small", "Nothing waiting to ship right now."));
       orders.forEach(function (o) {
         var done = ticked[o.id] || (ticked[o.id] = o.done.filter(function (d) { return STEPS.some(function (s) { return s[0] === d; }); }));
         var card = el("section", "mail-card order-card");
@@ -1172,12 +1182,13 @@
       bar.style.top = top + "px";
       bar.textContent = "";
       PARTS.forEach(function (p) {
-        if (!q(p[2])) return;
+        if (p[1] !== "Orders" && !q(p[2])) return;
         var b = el("button");
         b.type = "button";
         b.appendChild(el("span", "", p[0]));
         b.appendChild(el("small", "", p[1]));
         b.addEventListener("click", function () {
+          if (p[1] === "Orders") return openOrders();
           var target = q(p[2]);
           if (target) window.scrollBy({ top: target.getBoundingClientRect().top - top - bar.offsetHeight - 10, behavior: "smooth" });
         });

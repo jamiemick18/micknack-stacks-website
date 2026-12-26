@@ -687,53 +687,11 @@
   // ---- orders ------------------------------------------------------------
 
   function renderOrders() {
-    var host = document.getElementById("v-orders");
-    host.innerHTML = "<p class='note'>Loading…</p>";
-
+    // The cards and the history on this tab are drawn by bear.js.
     ask("orders").then(function (body) {
-      var orders = (cache.orders = body.orders);
-      badge("dot-orders", orders.all.length);
-
-      if (!orders.all.length) {
-        var done = "<div class='card'><b>Nothing waiting.</b><p class='meta'>Every order has gone out.</p></div>";
-        if (!orders.etsy.ok) done += "<p class='note'>Etsy could not be asked — " + esc(orders.etsy.why) + "</p>";
-        if (!orders.site.ok) done += "<p class='note'>Stripe could not be asked — " + esc(orders.site.why) + "</p>";
-        host.innerHTML = done;
-        return;
-      }
-
-      var today = new Date();
-      var h = "";
-      for (var i = 0; i < orders.all.length; i++) {
-        var o = orders.all[i];
-        var days = Math.round((today - new Date(o.at + "T12:00:00Z")) / 86400000);
-        h += "<div class='card" + (days >= 3 ? " late" : "") + "'>";
-        h += "<div class='rowtop'><b>" + esc(o.name || "No name given") + "</b><span class='when'>" +
-          esc(o.from) + " &middot; " + (days <= 0 ? "today" : days + "d") + "</span></div>";
-        if (o.address && o.address.length) h += "<div class='where'>" + [o.name].concat(o.address).map(esc).join("<br>") + "</div>";
-        else if (o.where) h += "<div class='where'>" + esc(o.where) + "</div>";
-        if (o.email) h += "<div class='where'><a href='mailto:" + esc(o.email) + "'>" + esc(o.email) + "</a></div>";
-        (o.choices || []).forEach(function (c) { h += "<div class='where'>Buyer chose: " + esc(c) + "</div>"; });
-        h += "<ul class='items'>";
-        for (var k = 0; k < o.items.length; k++) {
-          h += "<li>" + (o.items[k].qty > 1 ? "<b>&times;" + o.items[k].qty + "</b> " : "") +
-            esc(o.items[k].title) + "</li>";
-        }
-        h += "</ul><div class='foot'><span>" + money(o.cents) + "</span>";
-        if (o.from === "Etsy") {
-          h += "<a href='https://www.etsy.com/your/orders/sold' target='_blank' rel='noopener'>Open in Etsy &#8599;</a>";
-        } else {
-          h += "<button class='act ghost' data-sent='" + esc(o.id) + "'>Mark as sent</button>";
-        }
-        h += "</div></div>";
-      }
-      host.innerHTML = h;
-
-      wire(host, "sent", function (button, id) {
-        button.disabled = true;
-        ask("sent", { id: id, sent: true }).then(renderOrders);
-      });
-    }).catch(function (err) { host.innerHTML = ""; say(err.message, true); });
+      cache.orders = body.orders;
+      badge("dot-orders", body.orders.all.length);
+    }).catch(function (err) { say(err.message, true); });
   }
 
   // ---- stock -------------------------------------------------------------
