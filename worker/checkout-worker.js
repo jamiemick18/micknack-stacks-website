@@ -1848,10 +1848,28 @@ async function saveTracking(env, body) {
   await env.STOCK.put(`track:${id}`, JSON.stringify({ id, number, name: cleanText(body.name, 80), at: new Date().toLocaleDateString("en-CA", { timeZone: "America/Denver" }) }));
 }
 
-async function trackingList(env) {
-  const { keys } = await env.STOCK.list({ prefix: "track:" });
-  const all = await Promise.all(keys.map((k) => env.STOCK.get(k.name, "json")));
-  return all.filter(Boolean).sort((a, b) => b.at.localeCompare(a.at));
+
+// The lasting record of what has gone to the post office.
+async function saveHistory(env, id) {
+  const kept = await env.STOCK.get(`history:${id}`, "json");
+  if (kept) return kept;
+  const order = (await hubOrders(env)).all.find((o) => o.id === id);
+  if (!order) return null;
+  const record = {
+    id, from: order.from, ordered: order.at,
+    shipped: new Date().toLocaleDateString("en-CA", { timeZone: "America/Denver" }),
+    name: order.name, items: order.items.map((i) => `${i.qty} x ${i.title}`).join("; "), cents: order.cents,
+  };
+  await env.STOCK.put(`history:${id}`, JSON.stringify(record));
+  return record;
+}
+
+async function historyList(env, fresh) {
+  const { keys } = await env.STOCK.list({ prefix: "history:" });
+  const all = (await Promise.all(keys.map((k) => env.STOCK.get(k.name, "json")))).filter(Boolean);
+  if (fresh && !all.some((r) => r.id === fresh.id)) all.push(fresh);
+  for (const r of all) r.tracking = ((await env.STOCK.get(`track:${r.id}`, "json")) || {}).number || "";
+  return all.sort((a, b) => b.shipped.localeCompare(a.shipped) || b.ordered.localeCompare(a.ordered));
 }
 
 async function saveSteps(env, body) {
@@ -1859,10 +1877,12 @@ async function saveSteps(env, body) {
   if (!id) return;
   const done = ORDER_STEPS.filter((s) => Array.isArray(body.done) && body.done.includes(s));
   await env.STOCK.put(`steps:${id}`, JSON.stringify(done), { expirationTtl: 60 * 60 * 24 * 120 });
+  const record = done.includes("shipped") ? await saveHistory(env, id) : null;
   // A site order leaves the list once it is shipped. Etsy's own record decides for Etsy.
   if (id.startsWith("cs_")) {
     if (done.includes("shipped")) await env.STOCK.put(`sent:${id}`, new Date().toISOString().slice(0, 10));
   }
+  return record;
 }
 
 // ---- Weekly video planner ----
@@ -1957,7 +1977,7 @@ async function handleBear(env, body) {
   if (["done", "mark", "part", "mailforget"].includes(body.what)) await mailChange(env, body);
   shop.mail = await mailSummary(env);
   // Orders waiting to go out, with the steps already ticked on each.
-  if (body.what === "steps") await saveSteps(env, body);
+  const shippedNow = body.what === "steps" ? await saveSteps(env, body) : null;
   if (body.what === "tracking") await saveTracking(env, body);
   if (body.what === "plan") {
     try { await planVideos(env); } catch (err) { return { error: err.message }; }
@@ -1969,7 +1989,7 @@ async function handleBear(env, body) {
   shop.videos = (await videoList(env)).filter((v) => v.status !== "done" && v.date >= weekAgo).slice(0, 4);
   const orders = await hubOrders(env);
   shop.orders = await Promise.all(orders.all.map(async (o) => ({ ...o, done: (await env.STOCK.get(`steps:${o.id}`, "json")) || [], tracking: ((await env.STOCK.get(`track:${o.id}`, "json")) || {}).number || "" })));
-  shop.tracked = (await trackingList(env)).slice(0, 25);
+  shop.history = await historyList(env, shippedNow);
   shop.from = (await env.STOCK.get("shop:from", "json")) || [];
   const system = { role: "system", content: bearPrompt(memory, shop, today) };
   let trouble = "";

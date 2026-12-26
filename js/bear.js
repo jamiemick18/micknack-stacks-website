@@ -807,131 +807,40 @@
       return box;
     }
 
-    // Every number saved, so it can be found after the order has gone.
-    function paintTracked(list, open) {
+    // Everything dropped off, newest at the top, with a copy to keep.
+    function paintHistory(list) {
       var box = q(".bear-tracked");
       box.textContent = "";
-      var waiting = (open || []).map(function (o) { return o.id; });
-      var gone = (list || []).filter(function (t) { return waiting.indexOf(t.id) < 0; });
-      if (!gone.length) return;
+      if (!list || !list.length) return;
       var card = el("section", "mail-card");
-      card.appendChild(el("h3", "", "\ud83d\udcee Shipped, with tracking"));
-      gone.forEach(function (t) {
-        var line = el("p", "bear-small", t.at + " \u00b7 " + t.name + " \u00b7 ");
-        line.appendChild(link(t.number, uspsLink(t.number)));
-        card.appendChild(line);
+      var h = el("h3", "", "\ud83d\udcd2 Order history");
+      h.appendChild(el("span", "mail-count", String(list.length)));
+      card.appendChild(h);
+      list.forEach(function (r, i) {
+        var row = el("div", "history-row");
+        row.appendChild(el("b", "", (list.length - i) + ". " + r.name + " \u00b7 " + money(r.cents)));
+        row.appendChild(el("p", "bear-small", "Ordered " + r.ordered + " \u00b7 Dropped off " + r.shipped + " \u00b7 " + r.from));
+        row.appendChild(el("p", "bear-small", r.items));
+        if (r.tracking) row.appendChild(link(r.tracking, uspsLink(r.tracking)));
+        card.appendChild(row);
       });
+      var save = el("button", "slip-open", "\u2b07\ufe0f Download history");
+      save.type = "button";
+      save.addEventListener("click", function () {
+        // Oldest first, numbered. A leading = + - or @ is kept from running as a formula.
+        function cell(v) { v = String(v == null ? "" : v); if (/^[=+\-@]/.test(v)) v = "'" + v; return '"' + v.replace(/"/g, '""') + '"'; }
+        var rows = [["#", "Ordered", "Dropped off", "Buyer", "Items", "Total", "Sold on", "Tracking"]].concat(list.slice().reverse().map(function (r, i) {
+          return [i + 1, r.ordered, r.shipped, r.name, r.items, money(r.cents), r.from, r.tracking ? "\t" + r.tracking : ""];
+        }));
+        var a = el("a");
+        a.href = URL.createObjectURL(new Blob(["\ufeff" + rows.map(function (row) { return row.map(cell).join(","); }).join("\r\n")], { type: "text/csv" }));
+        a.download = "micknack-order-history.csv";
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+      });
+      card.appendChild(save);
       box.appendChild(card);
-    }
-
-    // Listing photos, looked up by title in the site's own product list.
-    var listings = null;
-    function photo(title) {
-      listings = listings || fetch("https://micknackstacks.com/data/products.js").then(function (r) { return r.ok ? r.text() : ""; }).catch(function () { return ""; });
-      return listings.then(function (text) {
-        var at = text.indexOf('"title": ' + JSON.stringify(title).slice(0, -1));
-        var hit = at < 0 ? null : text.slice(at, at + 6000).match(/https:\/\/i\.etsystatic\.com\/[^"]+/);
-        return hit ? hit[0] : "";
-      });
-    }
-
-    // A packing slip in the same layout as the Etsy one, with the shop's own site.
-    var sender = [];
-    function packingSlip(o) {
-      var old = document.querySelector(".slip-layer");
-      if (old) old.remove();
-      var layer = el("div", "slip-layer"), bar = el("div", "slip-bar"), page = el("div", "slip-page");
-      var print = el("button", "", "Print"), close = el("button", "", "Close");
-      print.type = close.type = "button";
-      print.addEventListener("click", function () { window.print(); });
-      close.addEventListener("click", function () { layer.remove(); });
-      bar.appendChild(print);
-      bar.appendChild(close);
-      function add(parent, tag, cls, words) { return parent.appendChild(el(tag, cls, words)); }
-      function picture(parent, cls, src) {
-        var img = add(parent, "img", cls);
-        img.alt = "";
-        img.src = src;
-        return img;
-      }
-      function day(d) { return d.toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" }); }
-      var ordered = new Date(o.at + "T12:00:00"), shipBy = new Date(ordered);
-      // Three working days to send it out.
-      for (var left = 3; left > 0; ) {
-        shipBy.setDate(shipBy.getDate() + 1);
-        if (shipBy.getDay() % 6) left--;
-      }
-
-      picture(page, "slip-banner", "https://micknackstacks.com/assets/slip-banner.jpg");
-      var brand = add(page, "div", "slip-brand");
-      picture(brand, "", "https://micknackstacks.com/assets/slip-logo.jpg");
-      var named = add(brand, "div");
-      add(named, "h1", "", "MicknackStacks");
-      add(named, "p", "", "micknackstacks.com");
-
-      var cols = add(page, "div", "slip-cols");
-      var side = add(cols, "div", "slip-side"), main = add(cols, "div", "slip-main");
-      function part(title, lines) {
-        var block = add(side, "div", "slip-part");
-        add(block, "b", "", title);
-        lines.forEach(function (line) { if (line) add(block, "p", "", line); });
-        return block;
-      }
-      part("Ship to", [o.name].concat(o.address || [], ["United States"]));
-      part("Scheduled to ship by", [day(shipBy)]).className += " slip-ruled";
-      if (sender.length) part("From", sender);
-      part("Order", ["#" + (o.from === "Etsy" ? o.id : String(o.id).slice(-10).toUpperCase())]);
-      part("Order date", [day(ordered)]);
-      part("Buyer", [o.name]);
-      part("Payment method", [o.from === "Etsy" ? "Paid via Etsy Payments" : "Paid by card on micknackstacks.com"]);
-      var t = o.totals || {};
-      part("Shipping method", [(t.shipping ? "Standard shipping" : "Free shipping") + " (USPS)"]);
-      var tracking = numbers[o.id] !== undefined ? numbers[o.id] : o.tracking;
-      if (tracking) part("Tracking", [tracking, "via USPS"]);
-
-      var count = o.items.reduce(function (sum, i) { return sum + i.qty; }, 0);
-      add(main, "b", "slip-count", count + (count === 1 ? " item" : " items"));
-      var list = add(main, "div", "slip-items");
-      o.items.forEach(function (i) {
-        var row = add(list, "div", "slip-item");
-        var pic = picture(row, "", "");
-        pic.hidden = true;
-        photo(i.title).then(function (src) { if (src) { pic.src = src; pic.hidden = false; } });
-        add(row, "div", "slip-what", i.full || i.title);
-        add(row, "span", "slip-price", i.cents ? i.qty + " x " + money(Math.round(i.cents / i.qty)) : "Qty " + i.qty);
-      });
-      (o.choices || []).forEach(function (c) { add(main, "p", "slip-choice", "Buyer chose: " + c); });
-      var sums = add(main, "div", "slip-sums");
-      function total(words, value, cls) {
-        var line = add(sums, "p", cls || "");
-        add(line, "span", "", words);
-        add(line, "span", "", value);
-      }
-      if (t.items) {
-        total("Item total", money(t.items));
-        if (t.discount) {
-          total("Shop discount", "- " + money(t.discount));
-          total("Subtotal", money(t.items - t.discount));
-        }
-        total("Tax", money(t.tax || 0));
-        total("Shipping total", money(t.shipping || 0));
-      }
-      total("Order total", money(o.cents), "slip-total");
-
-      var foot = add(page, "div", "slip-foot");
-      add(foot, "div", "slip-mark", "MicknackStacks");
-      var love = add(foot, "div");
-      add(love, "b", "", "Love what you bought?");
-      add(love, "p", "", "Add a photo and review at micknackstacks.com/review.html");
-      var more = add(foot, "div");
-      add(more, "b", "", "Handmade in Colorado");
-      add(more, "p", "", "See what is new at micknackstacks.com");
-
-      // Shrunk to fit a small screen. Paper always gets the full size.
-      page.style.zoom = Math.min(1, (window.innerWidth - 28) / 800);
-      layer.appendChild(bar);
-      layer.appendChild(page);
-      document.body.appendChild(layer);
     }
 
     function paintOrders(orders) {
@@ -986,7 +895,7 @@
           ticks[id].checked = on;
           show();
           if (STEPS.every(function (s) { return done.indexOf(s[0]) >= 0; })) cheer("\ud83d\ude4c Order packed and gone. " + o.name + " is gonna love it!");
-          ask({ what: "steps", id: o.id, done: done }).catch(function () { note.textContent = "That tick didn\u2019t save. Tap it again."; });
+          ask({ what: "steps", id: o.id, done: done }).then(function (d) { if (d && d.shop) paintHistory(d.shop.history); }, function () { note.textContent = "That tick didn\u2019t save. Tap it again."; });
         }
         // Each step sits with the thing it needs, in the order it is done.
         var tools = {
@@ -1251,7 +1160,7 @@
       state = d;
       sender = d.shop.from || [];
       paintOrders(d.shop.orders);
-      paintTracked(d.shop.tracked, d.shop.orders);
+      paintHistory(d.shop.history);
       paintMail(d.shop.mail);
       paintJump();
       dress(d.focus);
