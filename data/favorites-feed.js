@@ -4,22 +4,6 @@
 window.MICKNACK_FAVORITES = {
  "events": [
   {
-   "id": "4601255929",
-   "title": "Baby Pink CZ Earring Connector Chain | 40mm Dainty Gold Ear Chain | Gemstone Dangle Chain | Ear Stack Accessory",
-   "image": "https://i.etsystatic.com/67609393/r/il/387ab7/8870084295/il_fullxfull.8870084295_ekyd.jpg",
-   "gained": 1,
-   "total": 6,
-   "at": "2026-11-26T04:47:09.665Z"
-  },
-  {
-   "id": "4591313547",
-   "title": "Everyday 18g G23 ASTM F136 Titanium Gold Clicker Hoop | 18K PVD Implant Grade Cartilage Ring | Helix Conch Lobe 5mm–12mm",
-   "image": "https://i.etsystatic.com/67609393/r/il/e158b3/8645167936/il_fullxfull.8645167936_hbuv.jpg",
-   "gained": 1,
-   "total": 9,
-   "at": "2026-11-26T04:47:09.665Z"
-  },
-  {
    "id": "4573616908",
    "title": "Little Orbit Threadless Flatback Earring | Gold Celestial Cartilage Stud | ASTM F136 G23 Implant Grade Titanium  | Dainty CZ Helix Jewelry",
    "image": "https://i.etsystatic.com/67609393/r/il/12b397/8558847219/il_fullxfull.8558847219_78so.jpg",
@@ -994,7 +978,15 @@ window.MICKNACK_FAVORITES = {
    "gained": 1,
    "total": 27,
    "at": "2026-12-26T02:49:35.336Z"
+  },
+  {
+   "id": "4623368643",
+   "title": "Vertical Helix Earring, G23 Titanium Threadless Labret, 4mm AB CZ Dangle, 6mm or 8mm Post, Cartilage Jewelry | Snowy Smooch",
+   "image": "https://i.etsystatic.com/67609393/r/il/16a271/8908587310/il_fullxfull.8908587310_k0cu.jpg",
+   "gained": 1,
+   "total": 10,
+   "at": "2026-12-26T09:34:39.366Z"
   }
  ],
- "updated_at": "2026-12-26T02:49:35.336Z"
+ "updated_at": "2026-12-26T09:34:39.366Z"
 };
