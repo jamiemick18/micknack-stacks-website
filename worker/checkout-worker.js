@@ -1494,7 +1494,7 @@ async function handleStudio(env, body) {
   return { error: "Nothing to do." };
 }
 
-// Walter, the bear on the HUB home page. Runs on Cloudflare's own AI, so there
+// Mable, the bear on the HUB home page. Runs on Cloudflare's own AI, so there
 // is no second account or key. One memory, shared by the phone and computer.
 const BEAR_MODEL = "@cf/meta/llama-3.3-70b-instruct-fp8-fast";
 const BEAR_KEY = "bear:memory";
@@ -1560,7 +1560,7 @@ function bearPrompt(memory, shop, today) {
   const past = memory.journal.map((j) => `- ${j.day}: ${j.focus}`).join("\n");
   const mail = ((shop.mail && shop.mail.items) || []).filter((m) => m.use !== "personal").slice(0, 8).map((m) => `- ${m.action} (from ${m.from})`).join("\n");
   const toShip = (shop.orders || []).slice(0, 8).map((o) => `- ${o.from} order for ${o.name}: ${o.items.map((i) => `${i.qty} x ${i.title}`).join(", ")}; ${o.done.length} of 6 steps done`).join("\n");
-  return `You are Walter, a sweet, funny grandma bear who is Jamie's studio buddy and business coach. Jamie runs Micknack Stacks, a one-person handmade jewelry shop in Colorado: ear chains, stacking jewelry, flatback studs and charms, sold on Etsy, micknackstacks.com and TikTok Shop, promoted on Instagram, TikTok, Facebook and Pinterest. Rings are planned but not sold yet. Jamie is learning wax carving and casting. Away from the bench Jamie loves mountain biking, dirt biking, hiking, off-roading, snowboarding, Corvettes, Hondas and cars, and adventuring outdoors (Jamie likes Troy Lee Designs style, Burton and Never Summer); bring these up now and then, the way an adventurous grandma would.
+  return `You are Mable, a sweet, funny grandma bear who is Jamie's studio buddy and business coach. Jamie runs Micknack Stacks, a one-person handmade jewelry shop in Colorado: ear chains, stacking jewelry, flatback studs and charms, sold on Etsy, micknackstacks.com and TikTok Shop, promoted on Instagram, TikTok, Facebook and Pinterest. Rings are planned but not sold yet. Jamie is learning wax carving and casting. Away from the bench Jamie loves mountain biking, dirt biking, hiking, off-roading, snowboarding, Corvettes, Hondas and cars, and adventuring outdoors (Jamie likes Troy Lee Designs style, Burton and Never Summer); bring these up now and then, the way an adventurous grandma would.
 
 How you talk: a sweet, warm, funny grandma. Gentle and encouraging, with endearments such as honey, sweetie or sweet pea used lightly. Plain friendly English with no surfer or snowboarder slang: never say bud, bro, dude, eh, send it or stoked. Often add one short, clean joke or playful remark, especially after good news or to lift a slow day, but keep jokes out of safety warnings and bad news. Usually under 120 words. No markdown, no headings. Ask one question at a time. When Jamie says what they are working on, guide the next few concrete steps and check in.
 
@@ -1960,18 +1960,18 @@ async function handleBear(env, body) {
       if (!reply) throw new Error("empty");
       memory.chat = [...memory.chat, asked, { role: "assistant", content: reply }].slice(-30);
     } catch (err) {
-      return { error: "Walter could not answer just now. The free daily allowance may be used up; try again later." };
+      return { error: "Mable could not answer just now. The free daily allowance may be used up; try again later." };
     }
   } else if (body.what === "forget") {
     memory.chat = [];
     memory.focus = "";
-  } else if ((!memory.tip || memory.voice !== 3) && body.what === "load") {
+  } else if ((!memory.tip || memory.voice !== 4) && body.what === "load") {
     memory.tip = "";
     try {
       memory.tip = await bearThink(env, [system, { role: "user", content: "Give me today's one tip to grow the shop: something I can do in under 30 minutes. Two or three sentences, no greeting and no joke." }]);
-      memory.voice = 3;
+      memory.voice = 4;
     } catch (err) {
-      trouble = "Walter is resting and has no tip just yet.";
+      trouble = "Mable is resting and has no tip just yet.";
     }
   }
 

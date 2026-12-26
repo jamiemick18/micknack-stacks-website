@@ -1,9 +1,9 @@
-// Walter, the sweet grandma bear on the HUB home page. Both HUBs use this file;
+// Mable, the sweet grandma bear on the HUB home page. Both HUBs use this file;
 // each passes in its own way of asking the worker.
 (function () {
   // A grizzly, painted once on a canvas: soft shapes first, then thousands of
   // hairs that take their colour from what is under them. The seed is fixed so
-  // Walter looks the same every time.
+  // Mable looks the same every time.
   var coat = null;
   function paintCoat() {
     var S = 480, seed = 11;
@@ -109,7 +109,7 @@
 
   function face() {
     coat = coat || paintCoat();
-    return '<svg viewBox="-6 -14 132 134" role="img" aria-label="Walter the grizzly bear"><g class="bw-bear">' +
+    return '<svg viewBox="-6 -14 132 134" role="img" aria-label="Mable the grizzly bear"><g class="bw-bear">' +
       '<image href="' + coat + '" width="120" height="120"/>' + flannel() +
       [43, 77].map(function (x) {
         return '<g><ellipse cx="' + x + '" cy="58.5" rx="3.7" ry="2.8" fill="#0d0603"/><circle cx="' + x + '" cy="58.6" r="2.2" fill="#3d1d0b"/>' +
@@ -644,7 +644,7 @@
     return item === "mug" ? mug() : toy(item);
   }
 
-  // Walter's own sayings and jokes.
+  // Mable's own sayings and jokes.
   var SAYINGS = [
     "You’re doing better than you think, sweet pea.",
     "One little ring at a time. That’s how a whole stack happens.",
@@ -706,12 +706,12 @@
     host.className = "bear";
     host.innerHTML =
       '<div class="bear-cheer" hidden></div><nav class="bear-jump" aria-label="Jump to"></nav><div class="bear-orders"></div>' +
-      '<div class="bear-head">' + face() + '<div><b>Walter</b><span class="bear-date"></span><p class="bear-tip">Just waking up, honey\u2026</p></div></div>' +
+      '<div class="bear-head">' + face() + '<div><b>Mable</b><span class="bear-date"></span><p class="bear-tip">Just waking up, honey\u2026</p></div></div>' +
       '<p class="bear-saying"></p>' +
       '<p class="bear-focus" hidden></p>' +
       '<div class="bear-chat" aria-live="polite"></div>' +
       '<div class="bear-ideas"></div>' +
-      '<form class="bear-form"><textarea rows="2" maxlength="1200" aria-label="Talk to Walter" placeholder="What are you working on today, sweetie?"></textarea><button type="submit">Send</button></form>' +
+      '<form class="bear-form"><textarea rows="2" maxlength="1200" aria-label="Talk to Mable" placeholder="What are you working on today, sweetie?"></textarea><button type="submit">Send</button></form>' +
       '<p class="bear-small"><button type="button" class="bear-forget">Start a fresh chat</button></p>' +
       '<div class="bear-plan"></div>' +
       '<div class="bear-mail"></div>' +
@@ -725,8 +725,8 @@
       q(".bw-hat").innerHTML = s.hat;
       // a different pair on different days
       q(".bw-shades").innerHTML = shades(s.shades, ["wrap", "aviator", "round"][Math.floor(now.getTime() / 864e5) % 3]);
-      q(".bw-air").innerHTML = s.air;
-      q(".bw-prop").innerHTML = prop(focus, now);
+      // Just her and her outfit: nothing beside her or floating around.
+      
     }
     dress("");
     var today = window.BearDate || new Date();
@@ -932,7 +932,7 @@
         pick.appendChild(btn);
       });
       card.appendChild(pick);
-      if (m.guessed) card.appendChild(el("p", "bear-small", "Walter\u2019s guess. Tap the other one if she got it wrong."));
+      if (m.guessed) card.appendChild(el("p", "bear-small", "Mable\u2019s guess. Tap the other one if she got it wrong."));
       // One receipt, partly personal: type what was for the business.
       if (list === "receipts" && m.use !== "personal") {
         var split = el("label", "mail-split", "Business part $");
@@ -1072,7 +1072,7 @@
     }
 
     // A row of shortcuts to each part of the page. Only parts with something in them.
-    var PARTS = [["\ud83d\udecd\ufe0f", "Orders", ".order-card"], ["\ud83d\udc3b", "Walter", ".bear-head"], ["\ud83c\udfac", "Film", ".bear-plan .mail-card"],
+    var PARTS = [["\ud83d\udecd\ufe0f", "Orders", ".order-card"], ["\ud83d\udc3b", "Mable", ".bear-head"], ["\ud83c\udfac", "Film", ".bear-plan .mail-card"],
       ["\u2709\ufe0f", "Email", "[data-part=items], .mail-setup"], ["\ud83d\udce6", "Shipping", "[data-part=ships]"], ["\ud83e\uddfe", "Receipts", "[data-part=receipts]"]];
     function paintJump() {
       var bar = q(".bear-jump"), header = document.querySelector("header");
@@ -1181,7 +1181,7 @@
     if (Hear) {
       var mic = el("button", "bear-mic", "\ud83c\udfa4");
       mic.type = "button";
-      mic.setAttribute("aria-label", "Talk to Walter");
+      mic.setAttribute("aria-label", "Talk to Mable");
       var hearing = null;
       mic.addEventListener("click", function () {
         if (hearing) return hearing.stop();
@@ -1250,7 +1250,7 @@
       if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); say(box.value); }
     });
     q(".bear-forget").addEventListener("click", function () {
-      if (confirm("Clear the chat with Walter?")) call({ what: "forget" });
+      if (confirm("Clear the chat with Mable?")) call({ what: "forget" });
     });
 
     call({ what: "load" });

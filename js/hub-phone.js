@@ -549,7 +549,7 @@
   // ---- today -------------------------------------------------------------
 
   function renderToday() {
-    // Walter is set up once and left alone, so a half-typed message survives.
+    // Mable is set up once and left alone, so a half-typed message survives.
     if (!cache.bear) {
       cache.bear = window.Bear(document.getElementById("bear"), function (extra) { return ask("bear", extra); });
     }
