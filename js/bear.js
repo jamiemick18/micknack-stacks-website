@@ -68,25 +68,48 @@
     return out.canvas.toDataURL();
   }
 
-  function flannel() {
-    return layer("flannel", function (x, rnd) {
-      var shirt = function (c) { c.moveTo(8, 120); c.quadraticCurveTo(18, 103, 40, 101); c.quadraticCurveTo(60, 116, 80, 101); c.quadraticCurveTo(102, 103, 112, 120); c.closePath(); };
-      solid(x, shirt, "#8f1420");
-      x.save(); x.beginPath(); shirt(x); x.clip();
-      for (var i = 6; i < 116; i += 11) { x.fillStyle = "rgba(12,8,10,.5)"; x.fillRect(i, 96, 5, 28); x.fillStyle = "rgba(255,226,200,.35)"; x.fillRect(i + 7.5, 96, 0.8, 28); }
-      for (var j = 101; j < 122; j += 9) { x.fillStyle = "rgba(12,8,10,.5)"; x.fillRect(0, j, 120, 4); x.fillStyle = "rgba(255,226,200,.3)"; x.fillRect(0, j + 6, 120, 0.8); }
-      x.restore();
-      grain(x, rnd, shirt, [8, 100, 104, 20], 1400, ["rgba(255,255,255,.13)", "rgba(0,0,0,.22)"], 1, 0.3, 0.8);
-      [[9, 40, 1], [111, 80, -1]].forEach(function (side) {
-        var vest = function (c) { c.moveTo(side[0], 120); c.quadraticCurveTo(side[0] + side[2] * 9, 104, side[1] - side[2] * 6, 103); c.lineTo(side[1] + side[2] * 6, 120); c.closePath(); };
-        solid(x, vest, ramp(x, 0, 102, 0, 120, ["#2f6f8f", "#163a4f"]));
-        x.strokeStyle = "rgba(0,0,0,.35)"; x.lineWidth = 0.9;
-        [110, 116].forEach(function (q) { x.beginPath(); x.moveTo(Math.min(side[0], side[1]), q); x.quadraticCurveTo(60 - side[2] * 34, q - 3, side[1] + side[2] * 8, q); x.stroke(); });
-      });
-      [[40, 101, 50, 113, 58, 110], [80, 101, 70, 113, 62, 110]].forEach(function (c) {
-        solid(x, function (k) { k.moveTo(c[0], c[1]); k.lineTo(c[2], c[3]); k.lineTo(c[4], c[5]); k.closePath(); }, ramp(x, c[0], 101, c[4], 113, ["#b81f2c", "#6d0c15"]));
-      });
-    });
+  // A pink plaid tee under a black moto jacket with silver studs.
+  function outfit() {
+    var tee = "M8 120Q18 103 40 101Q60 116 80 101Q102 103 112 120Z";
+    var checks = "";
+    for (var i = 30; i < 92; i += 8) checks += '<rect x="' + i + '" y="98" width="3.2" height="24" fill="#12060c" opacity=".7"/>';
+    for (var j = 106; j < 122; j += 6) checks += '<rect x="8" y="' + j + '" width="104" height="2.4" fill="#12060c" opacity=".7"/>';
+    var sides = [1, -1].map(function (d) {
+      var t = d > 0 ? "" : ' transform="translate(120 0) scale(-1 1)"';
+      var studs = [[16, 113], [21, 109], [27, 106], [34, 104], [46, 110], [49, 115]].map(function (p) {
+        return '<circle cx="' + p[0] + '" cy="' + p[1] + '" r="1.15" fill="#e9ecf2" stroke="#666b75" stroke-width=".4"/>';
+      }).join("");
+      return "<g" + t + '><path d="M6 122Q14 103 40 101L53 122Z" fill="#111014" stroke="#3d3a46" stroke-width=".8"/>' +
+        '<path d="M40 101L57 111L47 112L51 120L36 108Z" fill="#1d1b23" stroke="#4a4655" stroke-width=".7"/>' + studs + "</g>";
+    }).join("");
+    return '<defs><clipPath id="bw-tee"><path d="' + tee + '"/></clipPath></defs><path d="' + tee + '" fill="#d4367a"/><g clip-path="url(#bw-tee)">' + checks + "</g>" + sides;
+  }
+
+  // Side-swept pink and black bangs.
+  function bangs() {
+    var lock = function (d, colour) { return '<path d="' + d + '" fill="' + colour + '"/>'; };
+    return '<g stroke-linejoin="round">' +
+      lock("M76 27C58 24 36 31 27 55C36 46 42 44 49 43C43 48 40 53 39 58C50 45 62 41 78 37Z", "#17101a") +
+      lock("M72 28C56 27 41 34 33 50C42 42 50 40 58 38C51 43 48 47 47 51C57 41 66 38 76 35Z", "#ff4f9a") +
+      '<path d="M66 31C54 32 45 37 39 45M72 33C64 35 57 38 52 44" fill="none" stroke="#ffc1da" stroke-width=".8" stroke-linecap="round"/></g>';
+  }
+
+  // Septum ring, berry lips, a spiked choker with a moon charm, and hoops.
+  function jewels() {
+    var spikes = [44, 50, 70, 76].map(function (x) {
+      var y = x === 44 || x === 76 ? 101.6 : 103.6;
+      return '<path d="M' + (x - 2.2) + " " + y + "L" + x + " " + (y + 6) + "L" + (x + 2.2) + " " + y + 'Z" fill="#e9ecf2" stroke="#666b75" stroke-width=".4"/>';
+    }).join("");
+    return '<path d="M52.5 90.5Q56.5 87.8 60 89.8Q63.5 87.8 67.5 90.5Q60 97 52.5 90.5Z" fill="#8e1747"/><path d="M53.5 90.6Q60 92.4 66.5 90.6" fill="none" stroke="#4f0a26" stroke-width=".8"/>' +
+      '<path d="M57.2 81.5C55.6 87.5 64.4 87.5 62.8 81.5" fill="none" stroke="#eef1f6" stroke-width="1.3" stroke-linecap="round"/>' +
+      '<circle cx="57.2" cy="81.6" r="1" fill="#eef1f6"/><circle cx="62.8" cy="81.6" r="1" fill="#eef1f6"/>' +
+      '<path d="M37 98.5Q60 110 83 98.5" fill="none" stroke="#08070a" stroke-width="5.2" stroke-linecap="round"/>' + spikes +
+      '<circle cx="60" cy="106.3" r="3" fill="none" stroke="#e9ecf2" stroke-width="1.3"/>' +
+      '<path d="M62.8 110.2A5 5 0 1 0 62.8 118.6A4 4 0 1 1 62.8 110.2Z" fill="#e9ecf2" stroke="#666b75" stroke-width=".4"/>' +
+      [[99, 41, 4], [104.5, 33.5, 3.2], [95, 47.5, 2.6]].map(function (h) {
+        return '<circle cx="' + h[0] + '" cy="' + h[1] + '" r="' + h[2] + '" fill="none" stroke="#e9ecf2" stroke-width="1.3"/>';
+      }).join("") +
+      '<circle cx="107" cy="27.5" r="1.5" fill="#ff4f9a" stroke="#e9ecf2" stroke-width=".5"/>';
   }
 
   // Her Pearly Palomino ear chain: a fine gold chain between two studs, with
@@ -110,18 +133,19 @@
   function face() {
     coat = coat || paintCoat();
     return '<svg viewBox="-6 -14 132 134" role="img" aria-label="Mable the grizzly bear"><g class="bw-bear">' +
-      '<image href="' + coat + '" width="120" height="120"/>' + flannel() +
+      '<image href="' + coat + '" width="120" height="120"/>' + outfit() +
       [43, 77].map(function (x) {
         return '<g><ellipse cx="' + x + '" cy="58.5" rx="3.7" ry="2.8" fill="#0d0603"/><circle cx="' + x + '" cy="58.6" r="2.2" fill="#3d1d0b"/>' +
           '<circle cx="' + x + '" cy="58.6" r="1.2" fill="#050201"/><circle cx="' + (x + 1.1) + '" cy="57.4" r=".7" fill="#fff" opacity=".9"/>' +
           '<ellipse class="bw-lid" cx="' + x + '" cy="58.5" rx="4.1" ry="3.2" fill="#3a2414"/>' +
-          '<path d="M' + (x - 5) + " 57Q" + x + " 53 " + (x + 5) + ' 57" stroke="#1d1008" stroke-width="1.3" fill="none" stroke-linecap="round"/>' +
-          '<path d="' + (x < 60 ? "M39.5 56.5L36 53.5M38.8 58.3L34.8 57M41.5 55.4L39.6 51.8" : "M80.5 56.5L84 53.5M81.2 58.3L85.2 57M78.5 55.4L80.4 51.8") + '" stroke="#120804" stroke-width="1.1" fill="none" stroke-linecap="round"/>' +
+          '<g' + (x < 60 ? "" : ' transform="translate(120 0) scale(-1 1)"') + '>' +
+          '<path d="M34 51Q42 49 49.5 56Q43 53.5 37 55.5Z" fill="#a0428f" opacity=".75"/>' +
+          '<path d="M49 57.6Q43 52.6 37.6 56.4L31.5 51.5Q35.5 57 37.8 59.6Q43 54.6 49 57.6Z" fill="#0a0508"/>' +
+          '<path d="M39.5 55.6L37.6 52M42.5 54.4L41.6 50.8M45.6 55L46 51.6" stroke="#0a0508" stroke-width="1" fill="none" stroke-linecap="round"/></g>' +
           '<ellipse cx="' + (x < 60 ? 37 : 83) + '" cy="69" rx="6" ry="3.6" fill="#ff7b9c" opacity=".38"/></g>';
       }).join("") +
-      '<g class="bw-shades"></g>' +
-      '<g class="bw-hat"></g>' + earChain() +
-      '<g transform="translate(46 108) rotate(-6)" stroke="#9c2457" stroke-width=".8" stroke-linejoin="round"><path d="M0 0C-6 -10 -15 -8 -13 0C-15 8 -6 10 0 0Z" fill="#ff8fbd"/><path d="M0 0C6 -10 15 -8 13 0C15 8 6 10 0 0Z" fill="#ff8fbd"/><circle r="3.4" fill="#ffc1da"/></g>' +
+      '<g class="bw-shades"></g>' + bangs() +
+      '<g class="bw-hat"></g>' + jewels() + earChain() +
       '</g><g class="bw-prop"></g><g class="bw-air"></g></svg>';
   }
 
@@ -533,7 +557,7 @@
     function pick(list) { return list[day % list.length]; }
     var cold = ["snow", "beanie"], warm = ["mtb", "moto", "cap", "straw"];
     if (md >= 1227 || md <= 102) return { shades: "newyear", hat: hat("party"), air: drift("\u2726", "#ffd27a") };
-    if (md >= 1201) return { shades: "christmas", hat: hat(pick(["santa", "santagreen", "santaplaid", "santapink"])), air: drift("", "#eef5ff") };
+    if (md >= 1201) return { shades: "christmas", hat: hat("santapink"), air: drift("", "#eef5ff") };
     if (md >= 201 && md <= 214) return { shades: "valentine", hat: hat("flowers"), air: drift("\u2665", "#ff6fa5") };
     if (md >= 314 && md <= 317) return { shades: "stpatrick", hat: hat("flowers"), air: drift("\u2618", "#6fcf7c") };
     if (md >= 701 && md <= 704) return { shades: "july", hat: hat("straw"), air: drift("\u2605", "#ff6f6f") };
@@ -723,7 +747,6 @@
       var now = window.BearDate || new Date(), s = season(now);
       q(".bw-hat").innerHTML = s.hat;
       // a different pair on different days
-      q(".bw-shades").innerHTML = shades(s.shades, ["wrap", "aviator", "round"][Math.floor(now.getTime() / 864e5) % 3]);
       // Just her and her outfit: nothing beside her or floating around.
       
     }
@@ -822,7 +845,7 @@
     // Listing photos, looked up by title in the site's own product list.
     var listings = null;
     function photo(title) {
-      listings = listings || fetch("data/products.js").then(function (r) { return r.ok ? r.text() : ""; }).catch(function () { return ""; });
+      listings = listings || fetch("https://micknackstacks.com/data/products.js").then(function (r) { return r.ok ? r.text() : ""; }).catch(function () { return ""; });
       return listings.then(function (text) {
         var at = text.indexOf('"title": ' + JSON.stringify(title).slice(0, -1));
         var hit = at < 0 ? null : text.slice(at, at + 6000).match(/https:\/\/i\.etsystatic\.com\/[^"]+/);
@@ -857,9 +880,9 @@
         if (shipBy.getDay() % 6) left--;
       }
 
-      picture(page, "slip-banner", "assets/slip-banner.jpg");
+      picture(page, "slip-banner", "https://micknackstacks.com/assets/slip-banner.jpg");
       var brand = add(page, "div", "slip-brand");
-      picture(brand, "", "assets/slip-logo.jpg");
+      picture(brand, "", "https://micknackstacks.com/assets/slip-logo.jpg");
       var named = add(brand, "div");
       add(named, "h1", "", "MicknackStacks");
       add(named, "p", "", "micknackstacks.com");
