@@ -712,13 +712,15 @@
     host.className = "bear";
     host.innerHTML =
       '<div class="bear-todo" aria-live="polite"></div><div class="bear-cheer" hidden></div><nav class="bear-jump" aria-label="Jump to"></nav>' +
+      '<aside class="bear-side" aria-label="Pip"><button type="button" class="side-close" aria-label="Close Pip">\u2715</button>' +
       '<div class="bear-head">' + face() + '<div><b>Pip</b><span class="bear-date"></span><p class="bear-tip">Just waking up, honey\u2026</p></div></div>' +
       '<p class="bear-saying"></p>' +
       '<p class="bear-focus" hidden></p>' +
       '<div class="bear-chat" aria-live="polite"></div>' +
       '<div class="bear-ideas"></div>' +
       '<form class="bear-form"><textarea rows="2" maxlength="1200" aria-label="Talk to Pip" placeholder="What are you working on today, sweetie?"></textarea><button type="submit">Send</button></form>' +
-      '<p class="bear-small"><button type="button" class="bear-forget">Start a fresh chat</button></p>' +
+      '<p class="bear-small"><button type="button" class="bear-forget">Start a fresh chat</button></p></aside>' +
+      '<button type="button" class="side-open">\ud83d\udc36 Chat with Pip</button>' +
       '<h3>What people are saying</h3><div class="bear-said"></div>';
     // Orders have a tab of their own: what is open on top, the history under it.
     var shelf = document.getElementById("orders-host");
@@ -731,6 +733,14 @@
       window.scrollTo(0, 0);
     }
     var box = q("textarea"), log = q(".bear-chat"), send = q(".bear-form button");
+    // On a narrow screen the side bar slides in when asked for.
+    function side(open) {
+      q(".bear-side").classList.toggle("open", open);
+      if (open) log.scrollTop = log.scrollHeight;
+    }
+    q(".side-open").addEventListener("click", function () { side(true); });
+    q(".side-close").addEventListener("click", function () { side(false); });
+    host.addEventListener("keydown", function (e) { if (e.key === "Escape") side(false); });
     var state = null, busy = false;
 
     function dress(focus) {
@@ -1189,6 +1199,7 @@
         b.appendChild(el("small", "", p[1]));
         b.addEventListener("click", function () {
           if (p[1] === "Orders") return openOrders();
+          if (p[1] === "Pip") return side(true);
           var target = q(p[2]);
           if (target) window.scrollBy({ top: target.getBoundingClientRect().top - top - bar.offsetHeight - 10, behavior: "smooth" });
         });
