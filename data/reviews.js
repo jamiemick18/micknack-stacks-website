@@ -7,13 +7,20 @@
 // No names and no buyer photos: Etsy does not provide a name, and the photos
 // belong to the buyers who took them.
 //
-// Last read from Etsy: 2026-12-26T09:34:39.366Z
+// Last read from Etsy: 2026-12-26T16:06:30.156Z
 window.MICKNACK_REVIEWS = {
-  "count": 16,
+  "count": 17,
   "average": 4.94,
-  "five_star": 15,
+  "five_star": 16,
   "shop_reviews_url": "https://www.etsy.com/shop/MicknackStacks/reviews",
   "reviews": [
+    {
+      "rating": 5,
+      "text": "This chain is amazing! The crystals are perfect and I can’t wait to finish my ear stack to put this on. It’s been difficult finding rainbow topaz pieces, and this chain was an automatic must have. Amazing customer service, would buy from again and highly recommend. Thank you for such a beautiful piece!",
+      "listing_id": "4615037352",
+      "piece": "Moonstone AB Ear Chain, 40mm 18K Gold Plated Earring Connector, 6 Iridescent CZ Cartilage Chain, Ear Stack Jewelry",
+      "date": "2026-12-26"
+    },
     {
       "rating": 5,
       "text": "Loved so much I immediately placed another order ♥️",

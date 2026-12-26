@@ -986,7 +986,23 @@ window.MICKNACK_FAVORITES = {
    "gained": 1,
    "total": 10,
    "at": "2026-12-26T09:34:39.366Z"
+  },
+  {
+   "id": "4615185157",
+   "title": "Clear AB Ear Chain, 40mm 18K Gold Plated Earring Connector, 6 Iridescent CZ Cartilage Chain, Ear Stack Jewelry | Pearly Palomino",
+   "image": "https://i.etsystatic.com/67609393/r/il/d8ede2/8840852328/il_fullxfull.8840852328_m53s.jpg",
+   "gained": 1,
+   "total": 7,
+   "at": "2026-12-26T16:06:30.156Z"
+  },
+  {
+   "id": "4566277207",
+   "title": "Black CZ Ear Chain, 32mm Gold Earring Connector, 4mm Black CZ Dangle Cartilage Chain, Edgy Ear Stack Jewelry | Midnight Ember",
+   "image": "https://i.etsystatic.com/67609393/r/il/bc8166/8870820040/il_fullxfull.8870820040_88ej.jpg",
+   "gained": 1,
+   "total": 4,
+   "at": "2026-12-26T16:06:30.156Z"
   }
  ],
- "updated_at": "2026-12-26T09:34:39.366Z"
+ "updated_at": "2026-12-26T16:06:30.156Z"
 };
