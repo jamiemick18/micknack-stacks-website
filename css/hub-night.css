@@ -245,3 +245,30 @@ details.more .tiles { margin-top: 10px; }
 
 /* Mable sits off to the right, her words to her left. */
 .bear .bear-head { flex-direction: row-reverse; margin-right: -10px; }
+
+/* The slip is kept to one sheet of paper. */
+.slip-page { padding: 24px 26px; font-size: 12px; line-height: 1.35; }
+.slip-banner { margin-bottom: 14px; }
+.slip-brand { margin-bottom: 18px; }
+.slip-brand img { width: 52px; height: 52px; }
+.slip-part { margin-bottom: 10px; }
+.slip-ruled { padding-bottom: 10px; }
+.slip-item { padding: 10px 0; }
+.slip-item img { width: 54px; height: 54px; }
+.slip-sums { margin-top: 12px; }
+.slip-sums p { margin-bottom: 5px; }
+.slip-foot { margin-top: 22px; padding-top: 12px; }
+@media print {
+  @page { margin: 8mm; }
+  html, body:has(.slip-layer) { height: auto !important; min-height: 0 !important; margin: 0 !important; padding: 0 !important; }
+  body:has(.slip-layer)::before, body:has(.slip-layer)::after { display: none !important; }
+  .slip-page { padding: 0; zoom: .94 !important; }
+}
+
+@media print {
+  html:has(.slip-layer), body:has(.slip-layer) { background: #fff !important; background-image: none !important; }
+}
+@media print {
+  :root:has(.slip-layer) { color-scheme: light !important; }
+  @page { background: #fff; }
+}
