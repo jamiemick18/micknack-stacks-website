@@ -737,7 +737,7 @@
 
     // A new sale gets a party, and every order a checklist until it has shipped.
     var STEPS = [["label", "Buy the label on Pirate Ship"], ["tracking", "Add the tracking number"], ["slip", "Print the packing slip"],
-      ["pack", "Make the piece and pack it"], ["shipped", "Drop it off at the post office"]];
+      ["pack", "Make the piece and pack it"], ["shipped", "Drop it off at the post office and mark the order complete"]];
     var ticked = {};
     function remembered() { try { return JSON.parse(localStorage.getItem("walterCheered")) || []; } catch (e) { return []; } }
     function money(cents) { return "$" + (cents / 100).toFixed(2); }
@@ -885,7 +885,7 @@
         var ticks = {};
         function show() {
           count.textContent = done.length + "/" + STEPS.length;
-          note.textContent = done.length < STEPS.length ? "" : o.from === "Etsy" ? "All ticked. It stays here until Etsy shows it shipped." : "All done. Beautifully packed, sweetie!";
+          note.textContent = o.from !== "Etsy" && done.indexOf("shipped") >= 0 ? "Order complete! It\u2019s saved in your order history." : done.length < STEPS.length ? "" : o.from === "Etsy" ? "All ticked. It stays here until Etsy shows it shipped." : "All done. Beautifully packed, sweetie!";
         }
         function mark(id, on) {
           var at = done.indexOf(id);
