@@ -705,7 +705,7 @@
   window.Bear = function (host, ask) {
     host.className = "bear";
     host.innerHTML =
-      '<div class="bear-cheer" hidden></div><nav class="bear-jump" aria-label="Jump to"></nav><div class="bear-orders"></div>' +
+      '<div class="bear-cheer" hidden></div><nav class="bear-jump" aria-label="Jump to"></nav><div class="bear-orders"></div><div class="bear-tracked"></div>' +
       '<div class="bear-head">' + face() + '<div><b>Mable</b><span class="bear-date"></span><p class="bear-tip">Just waking up, honey\u2026</p></div></div>' +
       '<p class="bear-saying"></p>' +
       '<p class="bear-focus" hidden></p>' +
@@ -751,6 +751,75 @@
         c.appendChild(bit);
       }
     }
+    var numbers = {};
+    function uspsLink(n) { return "https://tools.usps.com/go/TrackConfirmAction?tLabels=" + encodeURIComponent(n); }
+    function link(words, href) {
+      var a = el("a", "", words);
+      a.href = href;
+      a.target = "_blank";
+      a.rel = "noopener";
+      return a;
+    }
+    // Buy the label at Pirate Ship, then keep its number here.
+    function trackingBox(o) {
+      var box = el("div", "track-box");
+      box.appendChild(link("\ud83c\udff4\u200d\u2620\ufe0f Buy label on Pirate Ship", "https://ship.pirateship.com/ship"));
+      var row = el("div", "track-row");
+      var input = el("input");
+      input.type = "text";
+      input.autocomplete = "off";
+      input.placeholder = "USPS tracking number";
+      input.setAttribute("aria-label", "USPS tracking number for " + o.name);
+      input.value = numbers[o.id] !== undefined ? numbers[o.id] : o.tracking || "";
+      var save = el("button", "", "Save");
+      save.type = "button";
+      row.appendChild(input);
+      row.appendChild(save);
+      box.appendChild(row);
+      var said = el("p", "bear-small");
+      var after = el("div", "track-row");
+      function links(n) {
+        after.textContent = "";
+        if (!n) return;
+        after.appendChild(link("Track it on USPS", uspsLink(n)));
+        if (o.email) after.appendChild(link("Email it to the buyer", "mailto:" + o.email + "?subject=" + encodeURIComponent("Your Micknack Stacks order is on its way") +
+          "&body=" + encodeURIComponent("Hi! Your order has shipped.\n\nUSPS tracking number: " + n + "\n" + uspsLink(n) + "\n\nThank you so much!\nMicknack Stacks")));
+      }
+      save.addEventListener("click", function () {
+        var n = input.value.replace(/\s+/g, "").toUpperCase();
+        if (n && !/^[0-9A-Z]{8,34}$/.test(n)) { said.textContent = "That doesn\u2019t look like a tracking number. Check it, honey."; return; }
+        save.disabled = true;
+        said.textContent = "Saving\u2026";
+        ask({ what: "tracking", id: o.id, number: n, name: o.name }).then(function () {
+          numbers[o.id] = n;
+          input.value = n;
+          links(n);
+          said.textContent = n ? "Saved." : "Cleared.";
+        }).catch(function () { said.textContent = "That didn\u2019t save. Tap Save again."; }).then(function () { save.disabled = false; });
+      });
+      links(input.value);
+      box.appendChild(said);
+      box.appendChild(after);
+      return box;
+    }
+
+    // Every number saved, so it can be found after the order has gone.
+    function paintTracked(list, open) {
+      var box = q(".bear-tracked");
+      box.textContent = "";
+      var waiting = (open || []).map(function (o) { return o.id; });
+      var gone = (list || []).filter(function (t) { return waiting.indexOf(t.id) < 0; });
+      if (!gone.length) return;
+      var card = el("section", "mail-card");
+      card.appendChild(el("h3", "", "\ud83d\udcee Shipped, with tracking"));
+      gone.forEach(function (t) {
+        var line = el("p", "bear-small", t.at + " \u00b7 " + t.name + " \u00b7 ");
+        line.appendChild(link(t.number, uspsLink(t.number)));
+        card.appendChild(line);
+      });
+      box.appendChild(card);
+    }
+
     function paintOrders(orders) {
       var box = q(".bear-orders");
       box.textContent = "";
@@ -790,6 +859,7 @@
         }
         card.insertBefore(to, card.children[2]);
         (o.choices || []).forEach(function (c) { card.insertBefore(el("p", "bear-small", "Buyer chose: " + c), to); });
+        card.insertBefore(trackingBox(o), to.nextSibling);
         var note = el("p", "mail-status");
         function show() {
           count.textContent = done.length + "/" + STEPS.length;
@@ -1096,6 +1166,7 @@
     function paint(d) {
       state = d;
       paintOrders(d.shop.orders);
+      paintTracked(d.shop.tracked, d.shop.orders);
       paintPlan(d.shop.videos);
       paintMail(d.shop.mail);
       paintJump();

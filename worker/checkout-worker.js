@@ -1832,6 +1832,22 @@ async function mailChange(env, body) {
 
 const ORDER_STEPS = ["make", "check", "pack", "label", "tracking", "shipped"];
 
+// The USPS number for each order, kept after the order has left the list.
+async function saveTracking(env, body) {
+  const id = cleanText(body.id, 120);
+  if (!id) return;
+  const number = String(body.number || "").replace(/\s+/g, "").toUpperCase();
+  if (!number) return env.STOCK.delete(`track:${id}`);
+  if (!/^[0-9A-Z]{8,34}$/.test(number)) return;
+  await env.STOCK.put(`track:${id}`, JSON.stringify({ id, number, name: cleanText(body.name, 80), at: new Date().toLocaleDateString("en-CA", { timeZone: "America/Denver" }) }));
+}
+
+async function trackingList(env) {
+  const { keys } = await env.STOCK.list({ prefix: "track:" });
+  const all = await Promise.all(keys.map((k) => env.STOCK.get(k.name, "json")));
+  return all.filter(Boolean).sort((a, b) => b.at.localeCompare(a.at));
+}
+
 async function saveSteps(env, body) {
   const id = cleanText(body.id, 120);
   if (!id) return;
@@ -1936,6 +1952,7 @@ async function handleBear(env, body) {
   shop.mail = await mailSummary(env);
   // Orders waiting to go out, with the steps already ticked on each.
   if (body.what === "steps") await saveSteps(env, body);
+  if (body.what === "tracking") await saveTracking(env, body);
   if (body.what === "plan") {
     try { await planVideos(env); } catch (err) { return { error: err.message }; }
   }
@@ -1945,7 +1962,8 @@ async function handleBear(env, body) {
   const weekAgo = new Date(now.getTime() - 7 * 864e5).toLocaleDateString("en-CA", { timeZone: "America/Denver" });
   shop.videos = (await videoList(env)).filter((v) => v.status !== "done" && v.date >= weekAgo).slice(0, 4);
   const orders = await hubOrders(env);
-  shop.orders = await Promise.all(orders.all.map(async (o) => ({ ...o, done: (await env.STOCK.get(`steps:${o.id}`, "json")) || [] })));
+  shop.orders = await Promise.all(orders.all.map(async (o) => ({ ...o, done: (await env.STOCK.get(`steps:${o.id}`, "json")) || [], tracking: ((await env.STOCK.get(`track:${o.id}`, "json")) || {}).number || "" })));
+  shop.tracked = (await trackingList(env)).slice(0, 25);
   const system = { role: "system", content: bearPrompt(memory, shop, today) };
   let trouble = "";
 

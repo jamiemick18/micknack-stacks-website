@@ -162,6 +162,11 @@ details.more .tiles { margin-top: 10px; }
 .bear .mail-card .mail-what { font-weight: 600; }
 .bear .ship-to { display: flex; flex-direction: column; gap: 2px; margin: 10px 0; padding: 12px 14px; border: 1px solid #f3c56b; border-radius: 12px; user-select: text; overflow-wrap: anywhere; }
 .bear .ship-to a { color: #ffc1da; margin-top: 6px; }
+.bear .track-box { margin: 10px 0; }
+.bear .track-box a, .bear-tracked a { color: #ffc1da; overflow-wrap: anywhere; }
+.bear .track-row { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; margin-top: 8px; }
+.bear .track-row input { flex: 1; min-width: 0; margin: 0; padding: 10px 12px; font-size: 16px; }
+.bear .track-row button { width: auto; margin: 0; padding: 10px 18px; }
 .bear .ship-to button { align-self: flex-start; width: auto; margin-top: 8px; padding: 7px 14px; font-size: .76rem; border-radius: 99px; }
 .bear .mail-card .mail-status { color: #ffd9a8; font-size: 14px; }
 .bear .mail-card .mail-carrier { font-size: 13px; color: #c9ccd4; user-select: all; }
@@ -195,3 +200,5 @@ details.more .tiles { margin-top: 10px; }
 .bear .bear-form .bear-mic { flex: 0 0 auto; width: 48px; height: 48px; padding: 0; border: 1px solid rgba(255,255,255,.18); border-radius: 50%; background: #131013; font-size: 22px; cursor: pointer; }
 .bear .bear-form .bear-mic.on { background: #ff9fc4; animation: bear-listen 1.2s ease-in-out infinite; }
 @keyframes bear-listen { 50% { box-shadow: 0 0 0 8px rgba(255,159,196,.25); } }
+
+.bear-tracked .mail-card { margin-bottom: 14px; }
