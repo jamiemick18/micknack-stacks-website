@@ -1,9 +1,9 @@
-// Mable, the sweet grandma bear on the HUB home page. Both HUBs use this file;
+// Pip, the Welsh corgi on the HUB home page. Both HUBs use this file;
 // each passes in its own way of asking the worker.
 (function () {
   // A grizzly, painted once on a canvas: soft shapes first, then thousands of
   // hairs that take their colour from what is under them. The seed is fixed so
-  // Mable looks the same every time.
+  // Pip looks the same every time.
   var coat = null;
   function paintCoat() {
     var S = 480, seed = 11;
@@ -17,19 +17,33 @@
       base.beginPath(); base.ellipse(x, y, rx, ry, 0, 0, 7); base.fill();
       base.restore();
     }
-    // ears, shoulders, then the wide ruff and the skull
-    blob(27, 30, 13, 13, "#4a2f1c", 3); blob(93, 30, 13, 13, "#4a2f1c", 3);
-    blob(28, 33, 6, 7, "#1f120a", 6); blob(92, 33, 6, 7, "#1f120a", 6);
-    blob(60, 116, 52, 22, "#2e1d11");
-    blob(60, 70, 44, 38, "#5a3b23"); blob(60, 52, 33, 30, "#76512f");
-    blob(60, 38, 22, 14, "#94703f", 12);
-    blob(30, 82, 15, 18, "#3a2515", 14); blob(90, 82, 15, 18, "#3a2515", 14);
-    // the dished face: dark round the eyes, a long pale muzzle
-    blob(43, 57, 11, 8, "#2d1b0f", 9); blob(77, 57, 11, 8, "#2d1b0f", 9);
-    blob(60, 57, 7, 16, "#8a6540", 10);
-    blob(60, 82, 20, 20, "#a98559", 10); blob(60, 90, 15, 13, "#c4a67c", 9);
-    blob(43, 49, 11, 4, "#a5845a", 7); blob(77, 49, 11, 4, "#a5845a", 7);
-    blob(60, 104, 14, 6, "#6b4a2d", 8);
+    // the big upright ears a corgi is known for
+    function ear(d) {
+      function px(v) { return d > 0 ? v : 120 - v; }
+      function shape(points, colour, soft) {
+        base.save();
+        base.filter = "blur(" + soft + "px)";
+        base.fillStyle = colour;
+        base.beginPath(); base.moveTo(px(points[0]), points[1]);
+        base.quadraticCurveTo(px(points[2]), points[3], px(points[4]), points[5]);
+        base.quadraticCurveTo(px(points[6]), points[7], px(points[8]), points[9]);
+        base.closePath(); base.fill();
+        base.restore();
+      }
+      shape([24, 60, 6, 30, 13, 3, 38, 12, 52, 36], "#bd6a28", 2);
+      shape([25, 46, 14, 26, 18, 11, 32, 18, 41, 34], "#f0c0ae", 5);
+    }
+    ear(1); ear(-1);
+    // white ruff, then the red-gold head
+    blob(60, 116, 48, 22, "#f3ebdd"); blob(31, 108, 16, 14, "#c9772f", 8); blob(89, 108, 16, 14, "#c9772f", 8);
+    blob(60, 62, 37, 33, "#cc7a2e", 3); blob(60, 46, 27, 19, "#d88a3a", 8);
+    blob(34, 74, 14, 14, "#d98d3f", 8); blob(86, 74, 14, 14, "#d98d3f", 8);
+    blob(43, 57, 10, 8, "#a95a20", 9); blob(77, 57, 10, 8, "#a95a20", 9);
+    // the white blaze, cheeks and muzzle
+    blob(60, 45, 4, 17, "#fbf6ec", 5); blob(60, 64, 6, 14, "#fbf6ec", 5);
+    blob(46, 86, 15, 12, "#f8f1e4", 6); blob(74, 86, 15, 12, "#f8f1e4", 6);
+    blob(60, 80, 16, 15, "#fdf9f1", 5); blob(60, 94, 16, 10, "#f8f1e4", 6);
+    blob(43, 49, 5, 2.5, "#e8a860", 5); blob(77, 49, 5, 2.5, "#e8a860", 5);
     var pix = base.getImageData(0, 0, S, S).data;
     var out = canvas();
     out.drawImage(base.canvas, 0, 0, 120, 120);
@@ -38,11 +52,10 @@
       var x = rnd() * 120, y = rnd() * 120, at = (Math.floor(y * 4) * S + Math.floor(x * 4)) * 4;
       if (pix[at + 3] < 40) continue;
       var onMuzzle = Math.pow((x - 60) / 21, 2) + Math.pow((y - 83) / 22, 2) < 1;
-      var len = (onMuzzle ? 1.3 : 3.4) * (0.6 + rnd()) * (y > 92 ? 1.5 : 1);
+      var len = (onMuzzle ? 1.1 : 2.3) * (0.6 + rnd()) * (y > 96 ? 1.6 : 1);
       var a = Math.atan2(y - 74, x - 60) + (rnd() - 0.5) * 0.55;
-      var light = 0.6 + rnd() * 0.8;
-      // silver tips are what make a grizzly grizzled
-      var silver = !onMuzzle && rnd() < 0.13 ? 70 : 0;
+      var light = 0.78 + rnd() * 0.44;
+      var silver = 0;
       out.strokeStyle = "rgba(" + Math.min(255, pix[at] * light + silver) + "," + Math.min(255, pix[at + 1] * light + silver) + "," +
         Math.min(255, pix[at + 2] * light + silver * 0.9) + "," + (0.55 + rnd() * 0.4) + ")";
       out.lineWidth = 0.22 + rnd() * 0.28;
@@ -51,71 +64,42 @@
       out.stroke();
     }
     // wet leather nose
-    var n = out.createRadialGradient(57, 73, 1, 60, 77, 13);
-    n.addColorStop(0, "#5a4a44"); n.addColorStop(0.45, "#1d1412"); n.addColorStop(1, "#070403");
+    // tongue first, so the mouth line sits over it
+    out.fillStyle = "#e8728c";
+    out.beginPath(); out.moveTo(54.5, 88.5); out.bezierCurveTo(54, 100, 66, 100, 65.5, 88.5); out.closePath(); out.fill();
+    out.strokeStyle = "rgba(150,40,70,.55)"; out.lineWidth = 0.6;
+    out.beginPath(); out.moveTo(60, 89); out.lineTo(60, 95); out.stroke();
+    var n = out.createRadialGradient(57.5, 74, 1, 60, 77, 9);
+    n.addColorStop(0, "#56504e"); n.addColorStop(0.45, "#1a1515"); n.addColorStop(1, "#060404");
     out.fillStyle = n;
-    out.beginPath(); out.moveTo(50, 76);
-    out.bezierCurveTo(50, 70, 70, 70, 70, 76); out.bezierCurveTo(70, 82, 64, 85, 60, 85); out.bezierCurveTo(56, 85, 50, 82, 50, 76); out.fill();
-    for (var j = 0; j < 240; j++) {
-      out.fillStyle = rnd() < 0.5 ? "rgba(255,255,255,.13)" : "rgba(0,0,0,.35)";
-      out.fillRect(51 + rnd() * 18, 72 + rnd() * 11, 0.5, 0.5);
-    }
+    out.beginPath(); out.moveTo(52.5, 75.5);
+    out.bezierCurveTo(52.5, 71, 67.5, 71, 67.5, 75.5); out.bezierCurveTo(67.5, 80, 63, 82.5, 60, 82.5); out.bezierCurveTo(57, 82.5, 52.5, 80, 52.5, 75.5); out.fill();
     out.fillStyle = "#000";
-    [[54.5, -0.5], [65.5, 0.5]].forEach(function (h) { out.beginPath(); out.ellipse(h[0], 78.5, 2.4, 1.5, h[1], 0, 7); out.fill(); });
-    out.strokeStyle = "#1a0e08"; out.lineWidth = 1.2;
-    out.beginPath(); out.moveTo(60, 85); out.lineTo(60, 92);
-    out.moveTo(48, 95); out.quadraticCurveTo(54, 97, 60, 92); out.quadraticCurveTo(66, 97, 72, 95); out.stroke();
+    [[55.8, -0.5], [64.2, 0.5]].forEach(function (h) { out.beginPath(); out.ellipse(h[0], 78, 1.6, 1.1, h[1], 0, 7); out.fill(); });
+    out.strokeStyle = "#2a130c"; out.lineWidth = 0.9;
+    out.beginPath(); out.moveTo(60, 82.5); out.lineTo(60, 87);
+    out.moveTo(49.5, 86); out.quadraticCurveTo(54.5, 91.5, 60, 87); out.quadraticCurveTo(65.5, 91.5, 70.5, 86); out.stroke();
     return out.canvas.toDataURL();
   }
 
-  // A pink plaid tee under a black moto jacket with silver studs.
+  // A rose bandana with a gold heart tag, and a little pink bow by one ear.
   function outfit() {
-    var tee = "M8 120Q18 103 40 101Q60 116 80 101Q102 103 112 120Z";
-    var checks = "";
-    for (var i = 30; i < 92; i += 8) checks += '<rect x="' + i + '" y="98" width="3.2" height="24" fill="#12060c" opacity=".7"/>';
-    for (var j = 106; j < 122; j += 6) checks += '<rect x="8" y="' + j + '" width="104" height="2.4" fill="#12060c" opacity=".7"/>';
-    var sides = [1, -1].map(function (d) {
-      var t = d > 0 ? "" : ' transform="translate(120 0) scale(-1 1)"';
-      var studs = [[16, 113], [21, 109], [27, 106], [34, 104], [46, 110], [49, 115]].map(function (p) {
-        return '<circle cx="' + p[0] + '" cy="' + p[1] + '" r="1.15" fill="#e9ecf2" stroke="#666b75" stroke-width=".4"/>';
-      }).join("");
-      return "<g" + t + '><path d="M6 122Q14 103 40 101L53 122Z" fill="#111014" stroke="#3d3a46" stroke-width=".8"/>' +
-        '<path d="M40 101L57 111L47 112L51 120L36 108Z" fill="#1d1b23" stroke="#4a4655" stroke-width=".7"/>' + studs + "</g>";
+    var dots = [[36, 104], [46, 108], [52, 115], [60, 110], [68, 115], [74, 108], [84, 104], [60, 120]].map(function (p) {
+      return '<circle cx="' + p[0] + '" cy="' + p[1] + '" r="1" fill="#ffe1ec" opacity=".85"/>';
     }).join("");
-    return '<defs><clipPath id="bw-tee"><path d="' + tee + '"/></clipPath></defs><path d="' + tee + '" fill="#d4367a"/><g clip-path="url(#bw-tee)">' + checks + "</g>" + sides;
+    return '<path d="M27 99Q60 111 93 99Q80 112 60 124Q40 112 27 99Z" fill="#d9587f" stroke="#a83a5e" stroke-width=".8"/>' + dots +
+      '<path d="M27 99Q60 111 93 99" fill="none" stroke="#a83a5e" stroke-width="3" stroke-linecap="round"/>' +
+      '<circle cx="60" cy="106.5" r="1.8" fill="none" stroke="#e8c66a" stroke-width=".9"/>' +
+      '<path d="M60 117C52 112 53.5 107.5 57 108C58.6 108.2 59.6 109.4 60 110.4C60.4 109.4 61.4 108.2 63 108C66.5 107.5 68 112 60 117Z" fill="#f2cf72" stroke="#9c7420" stroke-width=".6"/>';
   }
-
-  // Side-swept pink and black bangs.
-  function bangs() {
-    var lock = function (d, colour) { return '<path d="' + d + '" fill="' + colour + '"/>'; };
-    return '<g stroke-linejoin="round">' +
-      lock("M76 27C58 24 36 31 27 55C36 46 42 44 49 43C43 48 40 53 39 58C50 45 62 41 78 37Z", "#17101a") +
-      lock("M72 28C56 27 41 34 33 50C42 42 50 40 58 38C51 43 48 47 47 51C57 41 66 38 76 35Z", "#ff4f9a") +
-      '<path d="M66 31C54 32 45 37 39 45M72 33C64 35 57 38 52 44" fill="none" stroke="#ffc1da" stroke-width=".8" stroke-linecap="round"/></g>';
-  }
-
-  // Septum ring, berry lips, a spiked choker with a moon charm, and hoops.
-  function jewels() {
-    var spikes = [44, 50, 70, 76].map(function (x) {
-      var y = x === 44 || x === 76 ? 101.6 : 103.6;
-      return '<path d="M' + (x - 2.2) + " " + y + "L" + x + " " + (y + 6) + "L" + (x + 2.2) + " " + y + 'Z" fill="#e9ecf2" stroke="#666b75" stroke-width=".4"/>';
-    }).join("");
-    return '<path d="M52.5 90.5Q56.5 87.8 60 89.8Q63.5 87.8 67.5 90.5Q60 97 52.5 90.5Z" fill="#8e1747"/><path d="M53.5 90.6Q60 92.4 66.5 90.6" fill="none" stroke="#4f0a26" stroke-width=".8"/>' +
-      '<path d="M57.2 81.5C55.6 87.5 64.4 87.5 62.8 81.5" fill="none" stroke="#eef1f6" stroke-width="1.3" stroke-linecap="round"/>' +
-      '<circle cx="57.2" cy="81.6" r="1" fill="#eef1f6"/><circle cx="62.8" cy="81.6" r="1" fill="#eef1f6"/>' +
-      '<path d="M37 98.5Q60 110 83 98.5" fill="none" stroke="#08070a" stroke-width="5.2" stroke-linecap="round"/>' + spikes +
-      '<circle cx="60" cy="106.3" r="3" fill="none" stroke="#e9ecf2" stroke-width="1.3"/>' +
-      '<path d="M62.8 110.2A5 5 0 1 0 62.8 118.6A4 4 0 1 1 62.8 110.2Z" fill="#e9ecf2" stroke="#666b75" stroke-width=".4"/>' +
-      [[99, 41, 4], [104.5, 33.5, 3.2], [95, 47.5, 2.6]].map(function (h) {
-        return '<circle cx="' + h[0] + '" cy="' + h[1] + '" r="' + h[2] + '" fill="none" stroke="#e9ecf2" stroke-width="1.3"/>';
-      }).join("") +
-      '<circle cx="107" cy="27.5" r="1.5" fill="#ff4f9a" stroke="#e9ecf2" stroke-width=".5"/>';
+  function bow() {
+    return '<g transform="translate(92 34) rotate(24)" stroke="#b83f68" stroke-width=".7" stroke-linejoin="round"><path d="M0 0C-5 -8 -12 -6 -10.5 0C-12 6 -5 8 0 0Z" fill="#ff9fbd"/><path d="M0 0C5 -8 12 -6 10.5 0C12 6 5 8 0 0Z" fill="#ff9fbd"/><circle r="2.7" fill="#ffd0e0"/></g>';
   }
 
   // Her Pearly Palomino ear chain: a fine gold chain between two studs, with
   // six clear AB stones dangling from it.
   function earChain() {
-    var a = [17, 30], c = [9, 60], b = [33, 45];
+    var a = [15, 14], c = [3, 46], b = [26, 40];
     function at(t) { return [0, 1].map(function (i) { return ((1 - t) * (1 - t) * a[i] + 2 * (1 - t) * t * c[i] + t * t * b[i]).toFixed(1); }); }
     var line = "M" + a + "Q" + c + " " + b;
     var colours = ["#ffd6f2", "#cfe6ff", "#e6d2ff", "#f6c8ff", "#d4fff0", "#ffe9c4"];
@@ -132,20 +116,18 @@
 
   function face() {
     coat = coat || paintCoat();
-    return '<svg viewBox="-6 -14 132 134" role="img" aria-label="Mable the grizzly bear"><g class="bw-bear">' +
+    return '<svg viewBox="-6 -14 132 134" role="img" aria-label="Pip the Welsh corgi"><g class="bw-bear">' +
       '<image href="' + coat + '" width="120" height="120"/>' + outfit() +
       [43, 77].map(function (x) {
-        return '<g><ellipse cx="' + x + '" cy="58.5" rx="3.7" ry="2.8" fill="#0d0603"/><circle cx="' + x + '" cy="58.6" r="2.2" fill="#3d1d0b"/>' +
-          '<circle cx="' + x + '" cy="58.6" r="1.2" fill="#050201"/><circle cx="' + (x + 1.1) + '" cy="57.4" r=".7" fill="#fff" opacity=".9"/>' +
-          '<ellipse class="bw-lid" cx="' + x + '" cy="58.5" rx="4.1" ry="3.2" fill="#3a2414"/>' +
-          '<g' + (x < 60 ? "" : ' transform="translate(120 0) scale(-1 1)"') + '>' +
-          '<path d="M34 51Q42 49 49.5 56Q43 53.5 37 55.5Z" fill="#a0428f" opacity=".75"/>' +
-          '<path d="M49 57.6Q43 52.6 37.6 56.4L31.5 51.5Q35.5 57 37.8 59.6Q43 54.6 49 57.6Z" fill="#0a0508"/>' +
-          '<path d="M39.5 55.6L37.6 52M42.5 54.4L41.6 50.8M45.6 55L46 51.6" stroke="#0a0508" stroke-width="1" fill="none" stroke-linecap="round"/></g>' +
-          '<ellipse cx="' + (x < 60 ? 37 : 83) + '" cy="69" rx="6" ry="3.6" fill="#ff7b9c" opacity=".38"/></g>';
+        return '<g><ellipse cx="' + x + '" cy="58.5" rx="4" ry="3.5" fill="#160a05"/><circle cx="' + x + '" cy="58.6" r="2.9" fill="#4a2208"/>' +
+          '<circle cx="' + x + '" cy="58.6" r="1.7" fill="#070302"/><circle cx="' + (x + 1.1) + '" cy="57.4" r=".7" fill="#fff" opacity=".9"/>' +
+          '<ellipse class="bw-lid" cx="' + x + '" cy="58.5" rx="4.4" ry="3.9" fill="#bd6c27"/>' +
+          '<path d="M' + (x - 5) + " 57.4Q" + x + " 53.6 " + (x + 5) + ' 57.4" stroke="#140a05" stroke-width="1.2" fill="none" stroke-linecap="round"/>' +
+          '<path d="' + (x < 60 ? "M39.4 56.2L37.4 54.2M41.6 55L40.4 52.8" : "M80.6 56.2L82.6 54.2M78.4 55L79.6 52.8") + '" stroke="#140a05" stroke-width=".7" fill="none" stroke-linecap="round"/>' +
+          '<ellipse cx="' + (x < 60 ? 37 : 83) + '" cy="69" rx="6" ry="3.6" fill="#ff8a9c" opacity=".14"/></g>';
       }).join("") +
-      '<g class="bw-shades"></g>' + bangs() +
-      '<g class="bw-hat"></g>' + jewels() + earChain() +
+      '<g class="bw-shades"></g>' +
+      '<g class="bw-hat"></g>' + bow() + earChain() +
       '</g><g class="bw-prop"></g><g class="bw-air"></g></svg>';
   }
 
@@ -668,7 +650,7 @@
     return item === "mug" ? mug() : toy(item);
   }
 
-  // Mable's own sayings and jokes.
+  // Pip's own sayings and jokes.
   var SAYINGS = [
     "You’re doing better than you think, sweet pea.",
     "One little ring at a time. That’s how a whole stack happens.",
@@ -697,18 +679,18 @@
   var JOKES = [
     "Why did the ring go to school? It wanted to be a little more polished.",
     "I tried to write a joke about ear chains, but it just kept dangling.",
-    "What do you call a bear with no teeth? A gummy bear. I have all mine, thank you.",
+    "What do you call a corgi on a cold day? A warm loaf.",
     "Why don’t jewelers ever panic? They stay composed under pressure. So do diamonds.",
     "What did one stud say to the other? We make a great pair.",
     "Why was the snowboard so calm? It knew how to chill.",
     "I told my torch a secret. It got all fired up.",
-    "What’s a bear’s favorite accessory? Fur-ever jewelry.",
+    "What’s a corgi’s favorite accessory? Fur-ever jewelry.",
     "Why did the charm get invited everywhere? Well, it was charming.",
     "How do mountains stay warm? Snow caps.",
     "Why did the mountain bike lie down? It was two tired.",
     "What did the wax carving say to the kiln? You make me melt.",
     "I’d tell you a chain joke, but you’d just link it to the last one.",
-    "Why are bears so good at small business? They know how to bear the load.",
+    "Why are corgis so good at small business? They never come up short on heart. Just on legs.",
     "What do you call a sleeping bull? A bulldozer. I call it Tuesday nap.",
     "Why did the earring file a complaint? Its partner went missing in the dryer.",
     "What’s a jeweler’s favorite weather? A little drizzle of sterling.",
@@ -730,12 +712,12 @@
     host.className = "bear";
     host.innerHTML =
       '<div class="bear-cheer" hidden></div><nav class="bear-jump" aria-label="Jump to"></nav><div class="bear-orders"></div><div class="bear-tracked"></div>' +
-      '<div class="bear-head">' + face() + '<div><b>Mable</b><span class="bear-date"></span><p class="bear-tip">Just waking up, honey\u2026</p></div></div>' +
+      '<div class="bear-head">' + face() + '<div><b>Pip</b><span class="bear-date"></span><p class="bear-tip">Just waking up, honey\u2026</p></div></div>' +
       '<p class="bear-saying"></p>' +
       '<p class="bear-focus" hidden></p>' +
       '<div class="bear-chat" aria-live="polite"></div>' +
       '<div class="bear-ideas"></div>' +
-      '<form class="bear-form"><textarea rows="2" maxlength="1200" aria-label="Talk to Mable" placeholder="What are you working on today, sweetie?"></textarea><button type="submit">Send</button></form>' +
+      '<form class="bear-form"><textarea rows="2" maxlength="1200" aria-label="Talk to Pip" placeholder="What are you working on today, sweetie?"></textarea><button type="submit">Send</button></form>' +
       '<p class="bear-small"><button type="button" class="bear-forget">Start a fresh chat</button></p>' +
       '<div class="bear-mail"></div>' +
       '<h3>What people are saying</h3><div class="bear-said"></div>';
@@ -1085,7 +1067,7 @@
         pick.appendChild(btn);
       });
       card.appendChild(pick);
-      if (m.guessed) card.appendChild(el("p", "bear-small", "Mable\u2019s guess. Tap the other one if she got it wrong."));
+      if (m.guessed) card.appendChild(el("p", "bear-small", "Pip\u2019s guess. Tap the other one if she got it wrong."));
       // One receipt, partly personal: type what was for the business.
       if (list === "receipts" && m.use !== "personal") {
         var split = el("label", "mail-split", "Business part $");
@@ -1225,7 +1207,7 @@
     }
 
     // A row of shortcuts to each part of the page. Only parts with something in them.
-    var PARTS = [["\ud83d\udecd\ufe0f", "Orders", ".order-card"], ["\ud83d\udc3b", "Mable", ".bear-head"],
+    var PARTS = [["\ud83d\udecd\ufe0f", "Orders", ".order-card"], ["\ud83d\udc36", "Pip", ".bear-head"],
       ["\u2709\ufe0f", "Email", "[data-part=items], .mail-setup"], ["\ud83d\udce6", "Shipping", "[data-part=ships]"], ["\ud83e\uddfe", "Receipts", "[data-part=receipts]"]];
     function paintJump() {
       var bar = q(".bear-jump"), header = document.querySelector("header");
@@ -1335,7 +1317,7 @@
     if (Hear) {
       var mic = el("button", "bear-mic", "\ud83c\udfa4");
       mic.type = "button";
-      mic.setAttribute("aria-label", "Talk to Mable");
+      mic.setAttribute("aria-label", "Talk to Pip");
       var hearing = null;
       mic.addEventListener("click", function () {
         if (hearing) return hearing.stop();
@@ -1404,7 +1386,7 @@
       if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); say(box.value); }
     });
     q(".bear-forget").addEventListener("click", function () {
-      if (confirm("Clear the chat with Mable?")) call({ what: "forget" });
+      if (confirm("Clear the chat with Pip?")) call({ what: "forget" });
     });
 
     call({ what: "load" });
