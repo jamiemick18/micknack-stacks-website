@@ -864,21 +864,16 @@
         // Who it goes to, ready to copy onto a label.
         var to = el("div", "ship-to");
         to.appendChild(el("b", "", "\ud83d\udce6 Ship to"));
-        var label = [o.name].concat(o.address || []);
-        label.forEach(function (line) { to.appendChild(el("span", "", line)); });
-        if (o.email) {
-          var mailto = el("a", "", "\u2709\ufe0f " + o.email);
-          mailto.href = "mailto:" + o.email;
-          to.appendChild(mailto);
-        }
-        if ((o.address || []).length && navigator.clipboard) {
-          var copy = el("button", "", "Copy address");
-          copy.type = "button";
-          copy.addEventListener("click", function () {
-            navigator.clipboard.writeText(label.join("\n")).then(function () { copy.textContent = "Copied"; }, function () { copy.textContent = "Press and hold the address to copy"; });
-          });
-          to.appendChild(copy);
-        }
+        // One line for each box on Pirate Ship. A tap selects the whole value.
+        var a = o.ship || {};
+        [["Name", o.name], ["Address", a.line1], ["Address line 2", a.line2], ["City", a.city], ["State", a.state], ["ZIP", a.zip],
+          ["Country", a.country === "US" ? "" : a.country], ["Email", o.email]].forEach(function (f) {
+          if (!f[1]) return;
+          var row = el("div", "ship-field");
+          row.appendChild(el("small", "", f[0]));
+          row.appendChild(el("span", "", f[1]));
+          to.appendChild(row);
+        });
         card.insertBefore(to, card.children[2]);
         (o.choices || []).forEach(function (c) { card.insertBefore(el("p", "bear-small", "Buyer chose: " + c), to); });
         var note = el("p", "mail-status");

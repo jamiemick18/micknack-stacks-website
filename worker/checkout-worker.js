@@ -1250,6 +1250,7 @@ async function hubOrders(env) {
             name: receipt.name || "",
             where: [receipt.city, receipt.state, receipt.country_iso].filter(Boolean).join(", "),
             email: receipt.buyer_email || "",
+            ship: { line1: receipt.first_line || "", line2: receipt.second_line || "", city: receipt.city || "", state: receipt.state || "", zip: receipt.zip || "", country: receipt.country_iso || "" },
             address: [receipt.first_line, receipt.second_line, [[receipt.city, receipt.state].filter(Boolean).join(", "), receipt.zip].filter(Boolean).join(" ")].filter(Boolean),
             cents:
               receipt.grandtotal && receipt.grandtotal.divisor
@@ -1305,6 +1306,7 @@ async function hubOrders(env) {
               where: [address.city, address.state, address.country].filter(Boolean).join(", "),
               email: (session.customer_details && session.customer_details.email) || "",
               address: [address.line1, address.line2, [[address.city, address.state].filter(Boolean).join(", "), address.postal_code].filter(Boolean).join(" ")].filter(Boolean),
+              ship: { line1: address.line1 || "", line2: address.line2 || "", city: address.city || "", state: address.state || "", zip: address.postal_code || "", country: address.country || "" },
               // What the buyer chose on a made-to-order piece.
               choices: Object.entries(session.metadata || {}).filter(([k]) => k.startsWith("opt_")).map(([, v]) => v),
               cents: session.amount_total || 0,

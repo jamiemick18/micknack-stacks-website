@@ -280,3 +280,7 @@ details.more .tiles { margin-top: 10px; }
 
 .history-row { padding: 10px 0; border-top: 1px solid var(--line); overflow-wrap: anywhere; }
 .history-row p { margin: 2px 0; }
+
+.bear .ship-field { display: flex; gap: 10px; align-items: baseline; padding: 3px 0; }
+.bear .ship-field small { flex: 0 0 92px; opacity: .65; }
+.bear .ship-field span { user-select: all; -webkit-user-select: all; }
