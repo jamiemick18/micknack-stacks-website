@@ -859,23 +859,28 @@
         var count = el("span", "mail-count");
         h.appendChild(count);
         card.appendChild(h);
-        card.appendChild(el("p", "mail-what", o.items.map(function (i) { return i.qty + " \u00d7 " + i.title; }).join(", ")));
         card.appendChild(el("p", "bear-small", o.from + " \u00b7 " + o.at + " \u00b7 " + money(o.cents) + " \u00b7 " + o.where));
         // Who it goes to, ready to copy onto a label.
         var to = el("div", "ship-to");
         to.appendChild(el("b", "", "\ud83d\udce6 Ship to"));
         // One line for each box on Pirate Ship. A tap selects the whole value.
         var a = o.ship || {};
-        [["Name", o.name], ["Address", a.line1], ["Address line 2", a.line2], ["City", a.city], ["State", a.state], ["ZIP", a.zip],
-          ["Country", a.country === "US" ? "" : a.country], ["Email", o.email]].forEach(function (f) {
+        // Should the separate fields ever be missing, the address still shows, line by line.
+        var whole = a.line1 ? [] : (o.address || []).map(function (l) { return ["Address", l]; });
+        [["Name", o.name]].concat(whole, [["Address", a.line1], ["Address line 2", a.line2], ["City", a.city], ["State", a.state], ["ZIP", a.zip],
+          ["Country", a.country === "US" ? "" : a.country], ["Email", o.email]]).forEach(function (f) {
           if (!f[1]) return;
           var row = el("div", "ship-field");
           row.appendChild(el("small", "", f[0]));
           row.appendChild(el("span", "", f[1]));
           to.appendChild(row);
         });
-        card.insertBefore(to, card.children[2]);
-        (o.choices || []).forEach(function (c) { card.insertBefore(el("p", "bear-small", "Buyer chose: " + c), to); });
+        card.insertBefore(to, card.children[1]);
+        var bought = el("div", "ship-to");
+        bought.appendChild(el("b", "", "\ud83d\udc8e Purchased"));
+        o.items.forEach(function (i) { bought.appendChild(el("span", "", i.qty + " \u00d7 " + (i.full || i.title))); });
+        (o.choices || []).forEach(function (c) { bought.appendChild(el("span", "", "Buyer chose: " + c)); });
+        card.insertBefore(bought, to.nextSibling);
         var note = el("p", "mail-status");
         var ticks = {};
         function show() {
