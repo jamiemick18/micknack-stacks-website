@@ -242,3 +242,6 @@ details.more .tiles { margin-top: 10px; }
   .slip-bar { display: none; }
   .slip-page { width: 100%; padding: 0; zoom: 1 !important; }
 }
+
+/* Mable sits off to the right, her words to her left. */
+.bear .bear-head { flex-direction: row-reverse; margin-right: -10px; }
