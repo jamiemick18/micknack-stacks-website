@@ -711,7 +711,7 @@
   window.Bear = function (host, ask) {
     host.className = "bear";
     host.innerHTML =
-      '<div class="bear-cheer" hidden></div><nav class="bear-jump" aria-label="Jump to"></nav><div class="bear-orders"></div><div class="bear-tracked"></div>' +
+      '<div class="bear-todo" aria-live="polite"></div><div class="bear-cheer" hidden></div><nav class="bear-jump" aria-label="Jump to"></nav><div class="bear-orders"></div><div class="bear-tracked"></div>' +
       '<div class="bear-head">' + face() + '<div><b>Pip</b><span class="bear-date"></span><p class="bear-tip">Just waking up, honey\u2026</p></div></div>' +
       '<p class="bear-saying"></p>' +
       '<p class="bear-focus" hidden></p>' +
@@ -741,6 +741,28 @@
     var ticked = {};
     function remembered() { try { return JSON.parse(localStorage.getItem("walterCheered")) || []; } catch (e) { return []; } }
     function money(cents) { return "$" + (cents / 100).toFixed(2); }
+    // First thing on the page: what needs doing today.
+    function paintTodo() {
+      var box = q(".bear-todo");
+      box.textContent = "";
+      if (!state || !state.shop) return;
+      var left = (state.shop.orders || []).filter(function (o) { return (ticked[o.id] || o.done || []).indexOf("shipped") < 0; }).length;
+      var words = ["no", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine"];
+      var head = el("button", "todo-head", left ? "\ud83c\udf89 You have " + (words[left] || left) + (left === 1 ? " order" : " orders") + " to fill! Celebrate!" : "\u2728 No orders to fill right now.");
+      head.type = "button";
+      head.addEventListener("click", function () { var card = q(".order-card"); if (card) card.scrollIntoView({ behavior: "smooth", block: "start" }); });
+      box.appendChild(head);
+      var mail = ((state.shop.mail || {}).items || []).filter(function (m) { return m.use !== "personal"; }).length;
+      if (!mail) return;
+      var more = el("button", "todo-mail", "\u2709\ufe0f " + mail + (mail === 1 ? " email needs you" : " emails need you"));
+      more.type = "button";
+      more.addEventListener("click", function () {
+        var tab = document.querySelector('[data-view="email"]');
+        if (tab) { tab.click(); window.scrollTo(0, 0); }
+      });
+      box.appendChild(more);
+    }
+
     function cheer(words) {
       var c = q(".bear-cheer");
       c.hidden = false;
@@ -893,6 +915,7 @@
           if (!on && at >= 0) done.splice(at, 1);
           ticks[id].checked = on;
           show();
+          paintTodo();
           if (STEPS.every(function (s) { return done.indexOf(s[0]) >= 0; })) cheer("\ud83d\ude4c Order packed and gone. " + o.name + " is gonna love it!");
           ask({ what: "steps", id: o.id, done: done }).then(function (d) { if (d && d.shop) paintHistory(d.shop.history); }, function () { note.textContent = "That tick didn\u2019t save. Tap it again."; });
         }
@@ -1168,6 +1191,7 @@
       paintOrders(d.shop.orders);
       paintHistory(d.shop.history);
       paintMail(d.shop.mail);
+      paintTodo();
       paintJump();
       dress(d.focus);
       q(".bear-date").textContent = d.today;
