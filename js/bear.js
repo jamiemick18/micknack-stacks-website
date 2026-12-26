@@ -719,7 +719,6 @@
       '<div class="bear-ideas"></div>' +
       '<form class="bear-form"><textarea rows="2" maxlength="1200" aria-label="Talk to Pip" placeholder="What are you working on today, sweetie?"></textarea><button type="submit">Send</button></form>' +
       '<p class="bear-small"><button type="button" class="bear-forget">Start a fresh chat</button></p>' +
-      '<div class="bear-mail"></div>' +
       '<h3>What people are saying</h3><div class="bear-said"></div>';
     var q = function (s) { return host.querySelector(s); };
     var box = q("textarea"), log = q(".bear-chat"), send = q(".bear-form button");
@@ -1069,9 +1068,17 @@
       URL.revokeObjectURL(a.href);
     }
     function paintMail(mail) {
-      var box = q(".bear-mail");
+      // Email has a tab of its own, not a place on the front page.
+      var box = document.getElementById("email-host");
+      if (!box) return;
       box.textContent = "";
       if (!mail) return;
+      var dot = document.getElementById("dot-email");
+      if (dot) {
+        var waiting = (mail.items || []).filter(function (m) { return m.use !== "personal"; }).length;
+        dot.hidden = !waiting;
+        dot.textContent = waiting;
+      }
       if (mail.accounts.length) {
         var mailCard = filled("\u2709\ufe0f", "From your email", mail.items, "items", "Nothing needs you right now. Go have a snack.");
         mailCard.setAttribute("data-part", "items");
@@ -1135,8 +1142,7 @@
     }
 
     // A row of shortcuts to each part of the page. Only parts with something in them.
-    var PARTS = [["\ud83d\udecd\ufe0f", "Orders", ".order-card"], ["\ud83d\udc36", "Pip", ".bear-head"],
-      ["\u2709\ufe0f", "Email", "[data-part=items], .mail-setup"], ["\ud83d\udce6", "Shipping", "[data-part=ships]"], ["\ud83e\uddfe", "Receipts", "[data-part=receipts]"]];
+    var PARTS = [["\ud83d\udecd\ufe0f", "Orders", ".order-card"], ["\ud83d\udc36", "Pip", ".bear-head"]];
     function paintJump() {
       var bar = q(".bear-jump"), header = document.querySelector("header");
       var top = header && getComputedStyle(header).position === "sticky" ? header.offsetHeight : 0;
