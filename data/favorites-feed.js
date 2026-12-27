@@ -962,7 +962,39 @@ window.MICKNACK_FAVORITES = {
    "gained": 1,
    "total": 8,
    "at": "2026-12-27T00:27:17.164Z"
+  },
+  {
+   "id": "4623368643",
+   "title": "Vertical Helix Earring, G23 Titanium Threadless Labret, 4mm AB CZ Dangle, 6mm or 8mm Post, Cartilage Jewelry | Snowy Smooch",
+   "image": "https://i.etsystatic.com/67609393/r/il/16a271/8908587310/il_fullxfull.8908587310_k0cu.jpg",
+   "gained": 2,
+   "total": 12,
+   "at": "2026-12-27T06:56:33.618Z"
+  },
+  {
+   "id": "4613628567",
+   "title": "Hummingbird Threadless Flatback Earring 18G, G23 ASTM F136 Titanium CZ Cartilage Stud, 6mm or 8mm Post | Tiny Hummingbird",
+   "image": "https://i.etsystatic.com/67609393/r/il/4df252/8875945257/il_fullxfull.8875945257_tj6f.jpg",
+   "gained": 1,
+   "total": 12,
+   "at": "2026-12-27T06:56:33.618Z"
+  },
+  {
+   "id": "4601282092",
+   "title": "Lavender CZ Ear Chain, 40mm Dainty Gold Earring Connector, Gemstone Dangle Cartilage Chain, Ear Stack Accessory | Lavender",
+   "image": "https://i.etsystatic.com/67609393/r/il/6e7507/8773404145/il_fullxfull.8773404145_5r4b.jpg",
+   "gained": 1,
+   "total": 2,
+   "at": "2026-12-27T06:56:33.618Z"
+  },
+  {
+   "id": "4573594151",
+   "title": "Gold Lotus Threadless Flatback Earring, Lotus Cartilage Stud, Titanium Labret Post, Dainty Marquise CZ Jewelry | Lotus Glow",
+   "image": "https://i.etsystatic.com/67609393/r/il/c181d3/8558805011/il_fullxfull.8558805011_n75x.jpg",
+   "gained": 1,
+   "total": 7,
+   "at": "2026-12-27T06:56:33.618Z"
   }
  ],
- "updated_at": "2026-12-27T00:27:17.164Z"
+ "updated_at": "2026-12-27T06:56:33.618Z"
 };
