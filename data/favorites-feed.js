@@ -1002,7 +1002,47 @@ window.MICKNACK_FAVORITES = {
    "gained": 1,
    "total": 14,
    "at": "2026-12-27T19:30:28.106Z"
+  },
+  {
+   "id": "4575212975",
+   "title": "G23 Titanium Clicker Hoop, 18G 6mm Silver Cartilage Ring, Tiny Hinged Hoop for Helix, Tragus, Daith or Septum Piercing",
+   "image": "https://i.etsystatic.com/67609393/r/il/89cd3e/8570981975/il_fullxfull.8570981975_bgd0.jpg",
+   "gained": 1,
+   "total": 3,
+   "at": "2026-12-27T23:35:18.658Z"
+  },
+  {
+   "id": "4628479771",
+   "title": "Silver Paw Print Threadless Flatback Earring, Clear CZ Paw Stud, G23 ASTM F136 Titanium Cartilage Stud, Pet Lover Gift | Pawfect",
+   "image": "https://i.etsystatic.com/67609393/r/il/9e6cc0/8950759916/il_fullxfull.8950759916_gkkm.jpg",
+   "gained": 1,
+   "total": 3,
+   "at": "2026-12-27T23:35:18.658Z"
+  },
+  {
+   "id": "4571571883",
+   "title": "Gold Ear Chain, 3x5mm Pear CZ Earring Connector, 2mm Dainty Cartilage Chain, Helix Conch Lobe Ear Stack Jewelry | Sprinkle",
+   "image": "https://i.etsystatic.com/67609393/r/il/b6fe06/8496164574/il_fullxfull.8496164574_o4lp.jpg",
+   "gained": 1,
+   "total": 13,
+   "at": "2026-12-27T23:35:18.658Z"
+  },
+  {
+   "id": "4623368643",
+   "title": "Vertical Helix Earring, G23 Titanium Threadless Labret, 4mm AB CZ Dangle, 6mm or 8mm Post, Cartilage Jewelry | Snowy Smooch",
+   "image": "https://i.etsystatic.com/67609393/r/il/16a271/8908587310/il_fullxfull.8908587310_k0cu.jpg",
+   "gained": 2,
+   "total": 14,
+   "at": "2026-12-27T23:35:18.658Z"
+  },
+  {
+   "id": "4615880970",
+   "title": "Heart Threadless Flatback Earring, Tiny Heart CZ Titanium Stud, Silver or 18K Gold Plated Cartilage Earring, Single | Love Bug",
+   "image": "https://i.etsystatic.com/67609393/r/il/f76125/8894437871/il_fullxfull.8894437871_6kve.jpg",
+   "gained": 1,
+   "total": 5,
+   "at": "2026-12-27T23:35:18.658Z"
   }
  ],
- "updated_at": "2026-12-27T19:30:28.106Z"
+ "updated_at": "2026-12-27T23:35:18.658Z"
 };
