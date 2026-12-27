@@ -4,14 +4,6 @@
 window.MICKNACK_FAVORITES = {
  "events": [
   {
-   "id": "4613628567",
-   "title": "Tiny Hummingbird Threadless Flatback Earring | 18G - G23 ASTM F136 Titanium | Dainty CZ Cartilage Stud | 6mm 8mm",
-   "image": "https://i.etsystatic.com/67609393/r/il/4df252/8875945257/il_fullxfull.8875945257_tj6f.jpg",
-   "gained": 1,
-   "total": 8,
-   "at": "2026-11-27T17:57:30.384Z"
-  },
-  {
    "id": "4566919003",
    "title": "Triple Drip Earring Connector Chain, 18K Gold Plated Tarnish Resistant Ear Chain, 40mm",
    "image": "https://i.etsystatic.com/67609393/r/il/f4861b/8463678850/il_fullxfull.8463678850_svri.jpg",
@@ -986,7 +978,31 @@ window.MICKNACK_FAVORITES = {
    "gained": 1,
    "total": 7,
    "at": "2026-12-27T06:56:33.618Z"
+  },
+  {
+   "id": "4579868601",
+   "title": "Labret to Earring Connector Chain, ASTM F136 G23 Titanium Flatback, Iridescent AB Stone Gold Cartilage Ear Chain | Unicorn Chaos",
+   "image": "https://i.etsystatic.com/67609393/r/il/8841bd/8557802610/il_fullxfull.8557802610_oea8.jpg",
+   "gained": 1,
+   "total": 33,
+   "at": "2026-12-27T19:30:28.106Z"
+  },
+  {
+   "id": "4601255929",
+   "title": "Pink CZ Ear Chain, 40mm Dainty Gold Earring Connector, Gemstone Dangle Cartilage Chain, Ear Stack Accessory | Baby Pink",
+   "image": "https://i.etsystatic.com/67609393/r/il/387ab7/8870084295/il_fullxfull.8870084295_ekyd.jpg",
+   "gained": 1,
+   "total": 9,
+   "at": "2026-12-27T19:30:28.106Z"
+  },
+  {
+   "id": "4608450426",
+   "title": "Gold Huggie Earrings Pair, 18K Gold Plated Hoops with Clear Marquise CZ Dangle, Everyday Ear Stack Earrings | Stack Staple",
+   "image": "https://i.etsystatic.com/67609393/r/il/124e06/8834008575/il_fullxfull.8834008575_1z3i.jpg",
+   "gained": 1,
+   "total": 14,
+   "at": "2026-12-27T19:30:28.106Z"
   }
  ],
- "updated_at": "2026-12-27T14:20:25.046Z"
+ "updated_at": "2026-12-27T19:30:28.106Z"
 };
