@@ -2,7 +2,7 @@
 window.MICKNACK_PRODUCTS = {
   "shop_name": "MicknackStacks",
   "shop_url": "https://www.etsy.com/shop/MicknackStacks",
-  "synced_at": "2026-12-27T06:56:33.618Z",
+  "synced_at": "2026-12-27T14:20:25.046Z",
   "listings": [
     {
       "listing_id": "4576033359",
@@ -101,7 +101,7 @@ window.MICKNACK_PRODUCTS = {
       ],
       "quantity": 5,
       "created": "2026-11-11T22:39:37.000Z",
-      "views": 44,
+      "views": 46,
       "num_favorers": 8,
       "etsy_active": true,
       "added_at": "2026-11-12T01:24:08.882Z"
@@ -135,7 +135,7 @@ window.MICKNACK_PRODUCTS = {
       ],
       "quantity": 100,
       "created": "2026-10-08T17:47:55.000Z",
-      "views": 142,
+      "views": 143,
       "num_favorers": 11,
       "etsy_active": true,
       "added_at": "2026-10-08T19:10:48.816Z"
@@ -272,7 +272,7 @@ window.MICKNACK_PRODUCTS = {
       ],
       "quantity": 3,
       "created": "2026-11-29T21:36:15.000Z",
-      "views": 59,
+      "views": 61,
       "num_favorers": 2,
       "etsy_active": true,
       "added_at": "2026-11-29T22:08:51.464Z"
@@ -476,7 +476,7 @@ window.MICKNACK_PRODUCTS = {
       ],
       "quantity": 1,
       "created": "2026-09-21T19:48:13.000Z",
-      "views": 252,
+      "views": 253,
       "num_favorers": 32,
       "etsy_active": true,
       "added_at": "2026-09-30T19:35:47.289Z"
@@ -782,7 +782,7 @@ window.MICKNACK_PRODUCTS = {
       ],
       "quantity": 4,
       "created": "2026-11-22T21:15:38.000Z",
-      "views": 110,
+      "views": 118,
       "num_favorers": 12,
       "etsy_active": true,
       "added_at": "2026-11-22T21:30:13.545Z"
@@ -1128,7 +1128,7 @@ window.MICKNACK_PRODUCTS = {
       ],
       "quantity": 3,
       "created": "2026-11-09T23:42:00.000Z",
-      "views": 154,
+      "views": 159,
       "num_favorers": 12,
       "etsy_active": true,
       "added_at": "2026-11-10T01:55:33.616Z"
@@ -1712,7 +1712,7 @@ window.MICKNACK_PRODUCTS = {
       ],
       "quantity": 1,
       "created": "2026-09-24T17:00:41.000Z",
-      "views": 58,
+      "views": 59,
       "num_favorers": 0,
       "etsy_active": true,
       "added_at": "2026-09-30T19:35:47.289Z"

@@ -4,14 +4,6 @@
 window.MICKNACK_FAVORITES = {
  "events": [
   {
-   "id": "4596333038",
-   "title": "Golden Hour Ear Chain | Champagne & Clear CZ Earring Connector | Gold Cartilage Chain | Dainty Curated Ear Jewelry",
-   "image": "https://i.etsystatic.com/67609393/r/il/7af1d9/8685010060/il_fullxfull.8685010060_6un0.jpg",
-   "gained": 1,
-   "total": 32,
-   "at": "2026-11-27T07:32:35.048Z"
-  },
-  {
    "id": "4613628567",
    "title": "Tiny Hummingbird Threadless Flatback Earring | 18G - G23 ASTM F136 Titanium | Dainty CZ Cartilage Stud | 6mm 8mm",
    "image": "https://i.etsystatic.com/67609393/r/il/4df252/8875945257/il_fullxfull.8875945257_tj6f.jpg",
@@ -996,5 +988,5 @@ window.MICKNACK_FAVORITES = {
    "at": "2026-12-27T06:56:33.618Z"
   }
  ],
- "updated_at": "2026-12-27T06:56:33.618Z"
+ "updated_at": "2026-12-27T14:20:25.046Z"
 };
