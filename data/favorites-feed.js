@@ -8,38 +8,6 @@ window.MICKNACK_FAVORITES = {
    "title": "Triple Drip Earring Connector Chain, 18K Gold Plated Tarnish Resistant Ear Chain, 40mm",
    "image": "https://i.etsystatic.com/67609393/r/il/f4861b/8463678850/il_fullxfull.8463678850_svri.jpg",
    "gained": 1,
-   "total": 23,
-   "at": "2026-11-28T01:20:48.430Z"
-  },
-  {
-   "id": "4571571883",
-   "title": "Sprinkle Chain | 3×5mm Pear CZ Ear Connector Chain | 2mm Dainty Gold Earring Chain | Helix Conch Lobe Ear Stack Jewelry",
-   "image": "https://i.etsystatic.com/67609393/r/il/b6fe06/8496164574/il_fullxfull.8496164574_o4lp.jpg",
-   "gained": 1,
-   "total": 10,
-   "at": "2026-11-28T01:20:48.430Z"
-  },
-  {
-   "id": "4615037352",
-   "title": "Moonlit Mischief Moonstone AB Ear Chain | 40mm 18K Gold Plated Chain | 6 Iridescent CZ Earring Connector | Curated Ear Jewelry",
-   "image": "https://i.etsystatic.com/67609393/r/il/c64912/8839526634/il_fullxfull.8839526634_6ji8.jpg",
-   "gained": 1,
-   "total": 3,
-   "at": "2026-11-28T01:20:48.430Z"
-  },
-  {
-   "id": "4573616908",
-   "title": "Little Orbit Threadless Flatback Earring | Gold Celestial Cartilage Stud | ASTM F136 G23 Implant Grade Titanium  | Dainty CZ Helix Jewelry",
-   "image": "https://i.etsystatic.com/67609393/r/il/12b397/8558847219/il_fullxfull.8558847219_78so.jpg",
-   "gained": 1,
-   "total": 24,
-   "at": "2026-11-28T01:20:48.430Z"
-  },
-  {
-   "id": "4566919003",
-   "title": "Triple Drip Earring Connector Chain, 18K Gold Plated Tarnish Resistant Ear Chain, 40mm",
-   "image": "https://i.etsystatic.com/67609393/r/il/f4861b/8463678850/il_fullxfull.8463678850_svri.jpg",
-   "gained": 1,
    "total": 24,
    "at": "2026-11-28T09:58:23.883Z"
   },
@@ -1042,7 +1010,15 @@ window.MICKNACK_FAVORITES = {
    "gained": 1,
    "total": 5,
    "at": "2026-12-27T23:35:18.658Z"
+  },
+  {
+   "id": "4613628567",
+   "title": "Hummingbird Threadless Flatback Earring 18G, G23 ASTM F136 Titanium CZ Cartilage Stud, 6mm or 8mm Post | Tiny Hummingbird",
+   "image": "https://i.etsystatic.com/67609393/r/il/4df252/8875945257/il_fullxfull.8875945257_tj6f.jpg",
+   "gained": 1,
+   "total": 13,
+   "at": "2026-12-28T05:29:02.664Z"
   }
  ],
- "updated_at": "2026-12-27T23:35:18.658Z"
+ "updated_at": "2026-12-28T05:29:02.664Z"
 };
