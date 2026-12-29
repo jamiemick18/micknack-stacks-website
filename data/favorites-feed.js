@@ -4,22 +4,6 @@
 window.MICKNACK_FAVORITES = {
  "events": [
   {
-   "id": "4591313547",
-   "title": "Everyday 18g G23 ASTM F136 Titanium Gold Clicker Hoop | 18K PVD Implant Grade Cartilage Ring | Helix Conch Lobe 5mm–12mm",
-   "image": "https://i.etsystatic.com/67609393/r/il/bda76b/8645133202/il_fullxfull.8645133202_7t5g.jpg",
-   "gained": 1,
-   "total": 10,
-   "at": "2026-11-29T08:26:38.420Z"
-  },
-  {
-   "id": "4573472494",
-   "title": "Barely There Threadless Flatback Earring | Minimal Gold Cartilage Stud | ASTM F136 G23 Implant Grade Titanium | Dainty Two Stone Earring",
-   "image": "https://i.etsystatic.com/67609393/r/il/3e57de/8557813877/il_fullxfull.8557813877_cfpb.jpg",
-   "gained": 1,
-   "total": 17,
-   "at": "2026-11-29T08:26:38.420Z"
-  },
-  {
    "id": "4573616908",
    "title": "Little Orbit Threadless Flatback Earring | Gold Celestial Cartilage Stud | ASTM F136 G23 Implant Grade Titanium  | Dainty CZ Helix Jewelry",
    "image": "https://i.etsystatic.com/67609393/r/il/12b397/8558847219/il_fullxfull.8558847219_78so.jpg",
@@ -1034,7 +1018,15 @@ window.MICKNACK_FAVORITES = {
    "gained": 1,
    "total": 8,
    "at": "2026-12-29T00:33:03.397Z"
+  },
+  {
+   "id": "4628507262",
+   "title": "Gold Horse Threadless Flatback Earring 18G, G23 ASTM F136 Titanium Tiny Horse Stud, Equestrian Cartilage Jewelry | Free Rein",
+   "image": "https://i.etsystatic.com/67609393/r/il/b9e0f9/8998698265/il_fullxfull.8998698265_pq5l.jpg",
+   "gained": 1,
+   "total": 7,
+   "at": "2026-12-29T16:25:36.661Z"
   }
  ],
- "updated_at": "2026-12-29T07:58:02.828Z"
+ "updated_at": "2026-12-29T16:25:36.661Z"
 };
