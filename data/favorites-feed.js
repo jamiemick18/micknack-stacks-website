@@ -4,14 +4,6 @@
 window.MICKNACK_FAVORITES = {
  "events": [
   {
-   "id": "4573616908",
-   "title": "Little Orbit Threadless Flatback Earring | Gold Celestial Cartilage Stud | ASTM F136 G23 Implant Grade Titanium  | Dainty CZ Helix Jewelry",
-   "image": "https://i.etsystatic.com/67609393/r/il/12b397/8558847219/il_fullxfull.8558847219_78so.jpg",
-   "gained": 1,
-   "total": 25,
-   "at": "2026-11-29T00:17:36.961Z"
-  },
-  {
    "id": "4591313547",
    "title": "Everyday 18g G23 ASTM F136 Titanium Gold Clicker Hoop | 18K PVD Implant Grade Cartilage Ring | Helix Conch Lobe 5mm–12mm",
    "image": "https://i.etsystatic.com/67609393/r/il/bda76b/8645133202/il_fullxfull.8645133202_7t5g.jpg",
@@ -1026,7 +1018,23 @@ window.MICKNACK_FAVORITES = {
    "gained": 1,
    "total": 6,
    "at": "2026-12-28T15:56:09.049Z"
+  },
+  {
+   "id": "4571571883",
+   "title": "Gold Ear Chain, 3x5mm Pear CZ Earring Connector, 2mm Dainty Cartilage Chain, Helix Conch Lobe Ear Stack Jewelry | Sprinkle",
+   "image": "https://i.etsystatic.com/67609393/r/il/b6fe06/8496164574/il_fullxfull.8496164574_o4lp.jpg",
+   "gained": 1,
+   "total": 14,
+   "at": "2026-12-29T00:33:03.397Z"
+  },
+  {
+   "id": "4573443165",
+   "title": "Gold Starburst Threadless Flatback Earring, Celestial Cartilage Stud, ASTM F136 G23 Implant Grade Titanium | Cosmic Supernova",
+   "image": "https://i.etsystatic.com/67609393/r/il/ec8a54/8509879106/il_fullxfull.8509879106_hrg2.jpg",
+   "gained": 1,
+   "total": 8,
+   "at": "2026-12-29T00:33:03.397Z"
   }
  ],
- "updated_at": "2026-12-28T15:56:09.049Z"
+ "updated_at": "2026-12-29T00:33:03.397Z"
 };
