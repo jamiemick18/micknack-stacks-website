@@ -978,7 +978,15 @@ window.MICKNACK_FAVORITES = {
    "gained": 1,
    "total": 3,
    "at": "2026-12-30T11:39:54.385Z"
+  },
+  {
+   "id": "4601255929",
+   "title": "Pink CZ Ear Chain, 40mm Dainty Gold Earring Connector, Gemstone Dangle Cartilage Chain, Ear Stack Accessory | Baby Pink",
+   "image": "https://i.etsystatic.com/67609393/r/il/387ab7/8870084295/il_fullxfull.8870084295_ekyd.jpg",
+   "gained": 1,
+   "total": 10,
+   "at": "2026-12-30T19:14:04.904Z"
   }
  ],
- "updated_at": "2026-12-30T11:39:54.385Z"
+ "updated_at": "2026-12-30T19:14:04.904Z"
 };
