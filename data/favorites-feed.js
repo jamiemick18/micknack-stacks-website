@@ -4,14 +4,6 @@
 window.MICKNACK_FAVORITES = {
  "events": [
   {
-   "id": "4596333038",
-   "title": "Golden Hour Ear Chain | Champagne & Clear CZ Earring Connector | Gold Cartilage Chain | Dainty Curated Ear Jewelry",
-   "image": "https://i.etsystatic.com/67609393/r/il/7af1d9/8685010060/il_fullxfull.8685010060_6un0.jpg",
-   "gained": 1,
-   "total": 33,
-   "at": "2026-11-30T07:11:01.672Z"
-  },
-  {
    "id": "4615037352",
    "title": "Moonlit Mischief Moonstone AB Ear Chain | 40mm 18K Gold Plated Chain | 6 Iridescent CZ Earring Connector | Curated Ear Jewelry",
    "image": "https://i.etsystatic.com/67609393/r/il/c64912/8839526634/il_fullxfull.8839526634_6ji8.jpg",
@@ -978,7 +970,15 @@ window.MICKNACK_FAVORITES = {
    "gained": 1,
    "total": 9,
    "at": "2026-12-29T22:37:54.804Z"
+  },
+  {
+   "id": "4633123478",
+   "title": "Pink Ear Chain with G23 Titanium Star Flatback, 35mm Pink Corundum and Clear AB CZ Gold Labret Connector, Cartilage Chain | Cloud Candy",
+   "image": "https://i.etsystatic.com/67609393/r/il/e1f9ef/8987481552/il_fullxfull.8987481552_5iwe.jpg",
+   "gained": 1,
+   "total": 3,
+   "at": "2026-12-30T11:39:54.385Z"
   }
  ],
- "updated_at": "2026-12-30T03:20:20.575Z"
+ "updated_at": "2026-12-30T11:39:54.385Z"
 };
