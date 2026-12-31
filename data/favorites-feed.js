@@ -4,30 +4,6 @@
 window.MICKNACK_FAVORITES = {
  "events": [
   {
-   "id": "4615037352",
-   "title": "Moonlit Mischief Moonstone AB Ear Chain | 40mm 18K Gold Plated Chain | 6 Iridescent CZ Earring Connector | Curated Ear Jewelry",
-   "image": "https://i.etsystatic.com/67609393/r/il/c64912/8839526634/il_fullxfull.8839526634_6ji8.jpg",
-   "gained": 1,
-   "total": 5,
-   "at": "2026-12-01T09:51:57.474Z"
-  },
-  {
-   "id": "4608450426",
-   "title": "Stack Staple - 18K Gold Plated Huggie Earrings Pair | Clear Marquise CZ Dangles | Everyday Ear Stack Earrings | Dainty Stacking Jewelry",
-   "image": "https://i.etsystatic.com/67609393/r/il/124e06/8834008575/il_fullxfull.8834008575_1z3i.jpg",
-   "gained": 1,
-   "total": 9,
-   "at": "2026-12-01T09:51:57.474Z"
-  },
-  {
-   "id": "4574722466",
-   "title": "Pink Poppies 18K Gold-Plated Ear Chain | Pink Synthetic Corundum Sapphire Connector Chain | Dainty Gold Ear Stack Jewelry",
-   "image": "https://i.etsystatic.com/67609393/r/il/b9c543/8519229418/il_fullxfull.8519229418_4nel.jpg",
-   "gained": 1,
-   "total": 26,
-   "at": "2026-12-01T09:51:57.474Z"
-  },
-  {
    "id": "4613628567",
    "title": "Tiny Hummingbird Threadless Flatback Earring | 18G - G23 ASTM F136 Titanium | Dainty CZ Cartilage Stud | 6mm 8mm",
    "image": "https://i.etsystatic.com/67609393/r/il/4df252/8875945257/il_fullxfull.8875945257_tj6f.jpg",
@@ -1002,7 +978,15 @@ window.MICKNACK_FAVORITES = {
    "gained": 1,
    "total": 14,
    "at": "2026-12-31T07:48:27.505Z"
+  },
+  {
+   "id": "4640243591",
+   "title": "Vertical Helix Earring 18G Threadless Flatback, G23 ASTM F136 Titanium, 3mm and 4mm Clear AB CZ Dangle, 6mm or 8mm Post | Bubbles",
+   "image": "https://i.etsystatic.com/67609393/r/il/e2f2c5/9040227218/il_fullxfull.9040227218_h78d.jpg",
+   "gained": 1,
+   "total": 6,
+   "at": "2026-12-31T16:07:24.206Z"
   }
  ],
- "updated_at": "2026-12-31T07:48:27.505Z"
+ "updated_at": "2026-12-31T16:07:24.206Z"
 };
