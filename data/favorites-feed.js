@@ -8,14 +8,6 @@ window.MICKNACK_FAVORITES = {
    "title": "Moonlit Mischief Moonstone AB Ear Chain | 40mm 18K Gold Plated Chain | 6 Iridescent CZ Earring Connector | Curated Ear Jewelry",
    "image": "https://i.etsystatic.com/67609393/r/il/c64912/8839526634/il_fullxfull.8839526634_6ji8.jpg",
    "gained": 1,
-   "total": 4,
-   "at": "2026-11-30T20:59:04.668Z"
-  },
-  {
-   "id": "4615037352",
-   "title": "Moonlit Mischief Moonstone AB Ear Chain | 40mm 18K Gold Plated Chain | 6 Iridescent CZ Earring Connector | Curated Ear Jewelry",
-   "image": "https://i.etsystatic.com/67609393/r/il/c64912/8839526634/il_fullxfull.8839526634_6ji8.jpg",
-   "gained": 1,
    "total": 5,
    "at": "2026-12-01T09:51:57.474Z"
   },
@@ -988,5 +980,5 @@ window.MICKNACK_FAVORITES = {
    "at": "2026-12-30T19:14:04.904Z"
   }
  ],
- "updated_at": "2026-12-30T19:14:04.904Z"
+ "updated_at": "2026-12-31T00:56:28.322Z"
 };
