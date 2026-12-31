@@ -978,7 +978,31 @@ window.MICKNACK_FAVORITES = {
    "gained": 1,
    "total": 10,
    "at": "2026-12-30T19:14:04.904Z"
+  },
+  {
+   "id": "4566919003",
+   "title": "Triple Drip Earring Connector Chain, 18K Gold Plated Tarnish Resistant Ear Chain, 40mm",
+   "image": "https://i.etsystatic.com/67609393/r/il/f4861b/8463678850/il_fullxfull.8463678850_svri.jpg",
+   "gained": 1,
+   "total": 29,
+   "at": "2026-12-31T07:48:27.505Z"
+  },
+  {
+   "id": "4571571883",
+   "title": "Gold Ear Chain, 3x5mm Pear CZ Earring Connector, 2mm Dainty Cartilage Chain, Helix Conch Lobe Ear Stack Jewelry | Sprinkle",
+   "image": "https://i.etsystatic.com/67609393/r/il/b6fe06/8496164574/il_fullxfull.8496164574_o4lp.jpg",
+   "gained": 1,
+   "total": 15,
+   "at": "2026-12-31T07:48:27.505Z"
+  },
+  {
+   "id": "4613628567",
+   "title": "Hummingbird Threadless Flatback Earring 18G, G23 ASTM F136 Titanium CZ Cartilage Stud, 6mm or 8mm Post | Tiny Hummingbird",
+   "image": "https://i.etsystatic.com/67609393/r/il/4df252/8875945257/il_fullxfull.8875945257_tj6f.jpg",
+   "gained": 1,
+   "total": 14,
+   "at": "2026-12-31T07:48:27.505Z"
   }
  ],
- "updated_at": "2026-12-31T00:56:28.322Z"
+ "updated_at": "2026-12-31T07:48:27.505Z"
 };
