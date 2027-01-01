@@ -4,14 +4,6 @@
 window.MICKNACK_FAVORITES = {
  "events": [
   {
-   "id": "4613628567",
-   "title": "Tiny Hummingbird Threadless Flatback Earring | 18G - G23 ASTM F136 Titanium | Dainty CZ Cartilage Stud | 6mm 8mm",
-   "image": "https://i.etsystatic.com/67609393/r/il/4df252/8875945257/il_fullxfull.8875945257_tj6f.jpg",
-   "gained": 1,
-   "total": 9,
-   "at": "2026-12-01T23:17:25.925Z"
-  },
-  {
    "id": "4628507262",
    "title": "Free Rein Horse 18G Threadless Flatback Earring | G23 ASTM F136 Titanium | Tiny Gold Horse Stud | Equestrian Cartilage Jewelry",
    "image": "https://i.etsystatic.com/67609393/r/il/b9e0f9/8998698265/il_fullxfull.8998698265_pq5l.jpg",
@@ -986,7 +978,39 @@ window.MICKNACK_FAVORITES = {
    "gained": 1,
    "total": 6,
    "at": "2026-12-31T16:07:24.206Z"
+  },
+  {
+   "id": "4591313547",
+   "title": "Gold Titanium Clicker Hoop 18G, G23 ASTM F136 18K PVD Implant Grade Cartilage Ring, Helix Conch Lobe Hoop 5mm to 12mm | Everyday",
+   "image": "https://i.etsystatic.com/67609393/r/il/93fb41/8988349080/il_fullxfull.8988349080_tu2b.jpg",
+   "gained": 1,
+   "total": 12,
+   "at": "2027-01-01T03:37:30.256Z"
+  },
+  {
+   "id": "4640243591",
+   "title": "Vertical Helix Earring 18G Threadless Flatback, G23 ASTM F136 Titanium, 3mm and 4mm Clear AB CZ Dangle, 6mm or 8mm Post | Bubbles",
+   "image": "https://i.etsystatic.com/67609393/r/il/e2f2c5/9040227218/il_fullxfull.9040227218_h78d.jpg",
+   "gained": 1,
+   "total": 7,
+   "at": "2027-01-01T03:37:30.256Z"
+  },
+  {
+   "id": "4623368643",
+   "title": "Vertical Helix Earring, G23 Titanium Threadless Labret, 4mm AB CZ Dangle, 6mm or 8mm Post, Cartilage Jewelry | Snowy Smooch",
+   "image": "https://i.etsystatic.com/67609393/r/il/16a271/8908587310/il_fullxfull.8908587310_k0cu.jpg",
+   "gained": 1,
+   "total": 14,
+   "at": "2027-01-01T03:37:30.256Z"
+  },
+  {
+   "id": "4608450426",
+   "title": "Gold Huggie Earrings Pair, 18K Gold Plated Hoops with Clear Marquise CZ Dangle, Everyday Ear Stack Earrings | Stack Staple",
+   "image": "https://i.etsystatic.com/67609393/r/il/124e06/8834008575/il_fullxfull.8834008575_1z3i.jpg",
+   "gained": 1,
+   "total": 15,
+   "at": "2027-01-01T03:37:30.256Z"
   }
  ],
- "updated_at": "2026-12-31T22:32:00.439Z"
+ "updated_at": "2027-01-01T03:37:30.256Z"
 };

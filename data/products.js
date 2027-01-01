@@ -2,7 +2,7 @@
 window.MICKNACK_PRODUCTS = {
   "shop_name": "MicknackStacks",
   "shop_url": "https://www.etsy.com/shop/MicknackStacks",
-  "synced_at": "2026-12-31T22:32:00.439Z",
+  "synced_at": "2027-01-01T03:37:30.256Z",
   "listings": [
     {
       "listing_id": "4576033359",
@@ -136,7 +136,7 @@ window.MICKNACK_PRODUCTS = {
       "quantity": 100,
       "created": "2026-10-08T17:47:55.000Z",
       "views": 146,
-      "num_favorers": 11,
+      "num_favorers": 12,
       "etsy_active": true,
       "added_at": "2026-10-08T19:10:48.816Z"
     },
@@ -171,7 +171,7 @@ window.MICKNACK_PRODUCTS = {
       "quantity": 4,
       "created": "2026-12-14T18:50:30.000Z",
       "views": 21,
-      "num_favorers": 6,
+      "num_favorers": 7,
       "etsy_active": true,
       "added_at": "2026-12-14T22:07:14.599Z"
     },
@@ -783,7 +783,7 @@ window.MICKNACK_PRODUCTS = {
       "quantity": 4,
       "created": "2026-11-22T21:15:38.000Z",
       "views": 148,
-      "num_favorers": 13,
+      "num_favorers": 14,
       "etsy_active": true,
       "added_at": "2026-11-22T21:30:13.545Z"
     },
@@ -1235,7 +1235,7 @@ window.MICKNACK_PRODUCTS = {
       "quantity": 9,
       "created": "2026-11-02T19:50:28.000Z",
       "views": 115,
-      "num_favorers": 14,
+      "num_favorers": 15,
       "etsy_active": true,
       "added_at": "2026-11-02T20:06:49.958Z"
     },
