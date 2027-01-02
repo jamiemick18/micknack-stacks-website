@@ -1010,7 +1010,15 @@ window.MICKNACK_FAVORITES = {
    "gained": 1,
    "total": 15,
    "at": "2027-01-01T03:37:30.256Z"
+  },
+  {
+   "id": "4640243591",
+   "title": "Vertical Helix Earring 18G Threadless Flatback, G23 ASTM F136 Titanium, 3mm and 4mm Clear AB CZ Dangle, 6mm or 8mm Post | Bubbles",
+   "image": "https://i.etsystatic.com/67609393/r/il/e2f2c5/9040227218/il_fullxfull.9040227218_h78d.jpg",
+   "gained": 1,
+   "total": 7,
+   "at": "2027-01-02T08:54:44.494Z"
   }
  ],
- "updated_at": "2027-01-02T01:52:23.804Z"
+ "updated_at": "2027-01-02T08:54:44.494Z"
 };

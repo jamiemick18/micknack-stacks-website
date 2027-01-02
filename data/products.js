@@ -2,7 +2,7 @@
 window.MICKNACK_PRODUCTS = {
   "shop_name": "MicknackStacks",
   "shop_url": "https://www.etsy.com/shop/MicknackStacks",
-  "synced_at": "2027-01-02T01:52:23.804Z",
+  "synced_at": "2027-01-02T08:54:44.494Z",
   "listings": [
     {
       "listing_id": "4576033359",
@@ -170,8 +170,8 @@ window.MICKNACK_PRODUCTS = {
       ],
       "quantity": 4,
       "created": "2026-12-14T18:50:30.000Z",
-      "views": 28,
-      "num_favorers": 6,
+      "views": 34,
+      "num_favorers": 7,
       "etsy_active": true,
       "added_at": "2026-12-14T22:07:14.599Z"
     },
@@ -272,7 +272,7 @@ window.MICKNACK_PRODUCTS = {
       ],
       "quantity": 3,
       "created": "2026-11-29T21:36:15.000Z",
-      "views": 61,
+      "views": 63,
       "num_favorers": 2,
       "etsy_active": true,
       "added_at": "2026-11-29T22:08:51.464Z"
@@ -305,7 +305,7 @@ window.MICKNACK_PRODUCTS = {
       ],
       "quantity": 4,
       "created": "2026-12-05T18:10:25.000Z",
-      "views": 27,
+      "views": 32,
       "num_favorers": 3,
       "etsy_active": true,
       "added_at": "2026-12-05T19:16:32.034Z"
@@ -339,7 +339,7 @@ window.MICKNACK_PRODUCTS = {
       ],
       "quantity": 3,
       "created": "2026-11-11T18:55:30.000Z",
-      "views": 114,
+      "views": 119,
       "num_favorers": 6,
       "etsy_active": true,
       "added_at": "2026-11-12T01:24:08.882Z"
@@ -373,7 +373,7 @@ window.MICKNACK_PRODUCTS = {
       ],
       "quantity": 4,
       "created": "2026-09-21T16:04:05.000Z",
-      "views": 54,
+      "views": 56,
       "num_favorers": 2,
       "etsy_active": true,
       "added_at": "2026-09-30T19:35:47.289Z"
@@ -476,7 +476,7 @@ window.MICKNACK_PRODUCTS = {
       ],
       "quantity": 1,
       "created": "2026-09-21T19:48:13.000Z",
-      "views": 268,
+      "views": 270,
       "num_favorers": 33,
       "etsy_active": true,
       "added_at": "2026-09-30T19:35:47.289Z"
@@ -543,7 +543,7 @@ window.MICKNACK_PRODUCTS = {
       ],
       "quantity": 4,
       "created": "2026-11-29T21:50:19.000Z",
-      "views": 80,
+      "views": 82,
       "num_favorers": 7,
       "etsy_active": true,
       "added_at": "2026-11-29T22:08:51.464Z"
@@ -714,7 +714,7 @@ window.MICKNACK_PRODUCTS = {
       ],
       "quantity": 1,
       "created": "2026-09-01T21:11:50.000Z",
-      "views": 334,
+      "views": 335,
       "num_favorers": 29,
       "etsy_active": true,
       "added_at": "2026-09-30T19:35:47.289Z"
@@ -782,7 +782,7 @@ window.MICKNACK_PRODUCTS = {
       ],
       "quantity": 4,
       "created": "2026-11-22T21:15:38.000Z",
-      "views": 151,
+      "views": 155,
       "num_favorers": 14,
       "etsy_active": true,
       "added_at": "2026-11-22T21:30:13.545Z"
@@ -1128,7 +1128,7 @@ window.MICKNACK_PRODUCTS = {
       ],
       "quantity": 3,
       "created": "2026-11-09T23:42:00.000Z",
-      "views": 169,
+      "views": 173,
       "num_favorers": 14,
       "etsy_active": true,
       "added_at": "2026-11-10T01:55:33.616Z"
@@ -1164,7 +1164,7 @@ window.MICKNACK_PRODUCTS = {
       ],
       "quantity": 2,
       "created": "2026-10-22T21:24:04.000Z",
-      "views": 41,
+      "views": 43,
       "num_favorers": 8,
       "etsy_active": true,
       "added_at": "2026-10-22T21:34:24.555Z"
@@ -1198,7 +1198,7 @@ window.MICKNACK_PRODUCTS = {
       ],
       "quantity": 3,
       "created": "2026-10-20T23:20:39.000Z",
-      "views": 56,
+      "views": 57,
       "num_favorers": 6,
       "etsy_active": true,
       "added_at": "2026-10-21T14:19:56.913Z"
@@ -1234,7 +1234,7 @@ window.MICKNACK_PRODUCTS = {
       ],
       "quantity": 9,
       "created": "2026-11-02T19:50:28.000Z",
-      "views": 115,
+      "views": 116,
       "num_favorers": 15,
       "etsy_active": true,
       "added_at": "2026-11-02T20:06:49.958Z"
@@ -1474,7 +1474,7 @@ window.MICKNACK_PRODUCTS = {
       ],
       "quantity": 3,
       "created": "2026-10-22T21:41:06.000Z",
-      "views": 33,
+      "views": 34,
       "num_favorers": 2,
       "etsy_active": true,
       "added_at": "2026-10-22T22:07:53.714Z"
@@ -1977,7 +1977,7 @@ window.MICKNACK_PRODUCTS = {
       ],
       "quantity": 1,
       "created": "2026-09-11T22:44:39.000Z",
-      "views": 45,
+      "views": 46,
       "num_favorers": 4,
       "etsy_active": true,
       "added_at": "2026-09-30T19:35:47.289Z"
